@@ -1,6 +1,6 @@
 # Anaximander
 
-> Named for [Anaximander of Miletus](https://en.wikipedia.org/wiki/Anaximander),
+> Named for <a href="https://en.wikipedia.org/wiki/Anaximander" target="_blank" rel="noopener noreferrer">Anaximander of Miletus</a>,
 > the 6th-century BCE Greek philosopher traditionally credited as the first
 > person to draw a map of the known world.
 
