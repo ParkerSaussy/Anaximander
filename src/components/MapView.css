@@ -21,3 +21,21 @@
 .map-view__overlay > * {
   pointer-events: auto;
 }
+
+/* Country borders toggle: a dashed-outline icon that recolors (grey when
+   off, accent-blue when on) to mirror MapLibre's own control conventions. */
+.country-borders-ctrl {
+  -webkit-mask-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect x='3' y='3' width='14' height='14' rx='1' fill='none' stroke='%23000' stroke-width='1.6' stroke-dasharray='3 2'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect x='3' y='3' width='14' height='14' rx='1' fill='none' stroke='%23000' stroke-width='1.6' stroke-dasharray='3 2'/%3E%3C/svg%3E");
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: 16px 16px;
+  mask-size: 16px 16px;
+  background-color: #333;
+}
+
+.country-borders-ctrl[aria-pressed='true'] {
+  background-color: #33b5e5;
+}
