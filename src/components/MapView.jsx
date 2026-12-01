@@ -1,5 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
-import { Map as MapLibreMap, NavigationControl, ScaleControl, setWorkerUrl } from 'maplibre-gl'
+import {
+  Map as MapLibreMap,
+  NavigationControl,
+  ScaleControl,
+  AttributionControl,
+  setWorkerUrl,
+} from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import { LayerToggleControl } from './layerToggleControl'
@@ -220,6 +226,10 @@ function MapView({
       style,
       center,
       zoom,
+      // Managed manually below: MapLibre's default auto-added attribution
+      // control starts expanded even with `compact: true` set (that option
+      // only controls its *styling*, not its initial open/closed state).
+      attributionControl: false,
     })
 
     instance.addControl(new NavigationControl(), 'top-right')
@@ -248,8 +258,18 @@ function MapView({
       'top-right',
     )
     instance.addControl(new ScaleControl(), 'bottom-left')
+    instance.addControl(new AttributionControl({ compact: true }))
 
     instance.on('load', () => {
+      // Collapse the attribution control to its small icon on load; by
+      // default it opens expanded even with `compact: true` (that option
+      // only forces the compact *pill* styling, not a closed initial
+      // state — this mirrors a user manually clicking it closed once).
+      const attribContainer = instance.getContainer().querySelector('.maplibregl-ctrl-attrib')
+      if (attribContainer?.classList.contains('maplibregl-compact-show')) {
+        attribContainer.querySelector('.maplibregl-ctrl-attrib-button')?.click()
+      }
+
       setMap(instance)
       onLoad?.(instance)
     })

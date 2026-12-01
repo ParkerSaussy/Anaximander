@@ -28,11 +28,12 @@
 
 .site-footer {
   position: absolute;
-  /* Clears MapLibre's own scale/attribution controls, which occupy the
-     bottom strip of the viewport and can grow to a full-width bar (their
-     attribution text is long), rather than sitting at the very bottom
-     edge where it would overlap them. */
-  bottom: 40px;
+  /* Lines up with MapLibre's own scale/attribution row at the very
+     bottom of the viewport. The attribution control is usually collapsed
+     to a small icon (leaving the horizontal center, where this sits,
+     completely clear); if it's ever left expanded to its full text, that
+     text can stretch across the center and briefly overlap this. */
+  bottom: 8px;
   left: 50%;
   z-index: 1;
   transform: translateX(-50%);
