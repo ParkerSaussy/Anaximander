@@ -150,6 +150,8 @@ const DEFAULT_STYLE = {
       layout: {
         'line-cap': 'round',
         'line-join': 'round',
+        // Off by default; toggled on via the modern-borders control below.
+        visibility: 'none',
       },
     },
     {
@@ -163,6 +165,8 @@ const DEFAULT_STYLE = {
         'text-font': ['Open Sans Semibold'],
         'text-size': ['interpolate', ['linear'], ['zoom'], 2, 10, 4, 12, 6, 16],
         'text-max-width': 10,
+        // Off by default; toggled on via the modern-borders control below.
+        visibility: 'none',
       },
       paint: {
         'text-color': '#1a1a1a',
@@ -207,6 +211,7 @@ function MapView({
     instance.addControl(new NavigationControl(), 'top-right')
     instance.addControl(
       new LayerToggleControl(COUNTRY_BORDER_LAYER_IDS, {
+        initiallyVisible: false,
         label: 'Toggle Modern Borders',
         iconClassName: 'country-borders-ctrl',
         onAriaLabel: 'Hide modern country borders & names',
