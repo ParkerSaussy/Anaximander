@@ -3,9 +3,35 @@ import { Map as MapLibreMap, NavigationControl, ScaleControl } from 'maplibre-gl
 import 'maplibre-gl/dist/maplibre-gl.css'
 import './MapView.css'
 
-// Free, no-API-key-required demo style/tiles from the MapLibre project.
-// Swap for a hosted style (e.g. MapTiler, Stadia Maps) when one is available.
-const DEFAULT_STYLE = 'https://demotiles.maplibre.org/style.json'
+// Topographic raster basemap (hillshading, elevation, contours) served by
+// OpenTopoMap, a free community tile service that requires no API key.
+// Swap for a hosted style (e.g. MapTiler, Stadia Maps) for production use,
+// since OpenTopoMap's public servers are rate-limited and ask for an
+// identifying User-Agent/Referer, which browsers supply automatically.
+const DEFAULT_STYLE = {
+  version: 8,
+  sources: {
+    'opentopomap': {
+      type: 'raster',
+      tiles: [
+        'https://a.tile.opentopomap.org/{z}/{x}/{y}.png',
+        'https://b.tile.opentopomap.org/{z}/{x}/{y}.png',
+        'https://c.tile.opentopomap.org/{z}/{x}/{y}.png',
+      ],
+      tileSize: 256,
+      maxzoom: 17,
+      attribution:
+        'Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM | Map style &copy; <a href="https://opentopomap.org">OpenTopoMap</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>)',
+    },
+  },
+  layers: [
+    {
+      id: 'opentopomap',
+      type: 'raster',
+      source: 'opentopomap',
+    },
+  ],
+}
 const DEFAULT_CENTER = [-98.5795, 39.8283] // geographic center of the contiguous US
 const DEFAULT_ZOOM = 3
 
