@@ -4,14 +4,30 @@
  * NavigationControl/ScaleControl so it stacks correctly when added via
  * `map.addControl(control, 'top-right')`.
  *
- * Used to show/hide the modern-day country borders & name labels overlay
- * independently of the base map, so other overlays (e.g. historical
- * boundaries) aren't obscured by current-day context.
+ * Generic over which layers it toggles and how the button looks, so the
+ * same control powers both the modern-day country borders overlay and
+ * historical-boundary overlays (e.g. the Achaemenid Empire) without
+ * duplicating the show/hide + hover-label + accessibility wiring.
  */
-export class CountryBordersControl {
-  constructor(layerIds, { initiallyVisible = true } = {}) {
+export class LayerToggleControl {
+  constructor(
+    layerIds,
+    {
+      initiallyVisible = true,
+      label,
+      iconSvg,
+      iconClassName,
+      onAriaLabel,
+      offAriaLabel,
+    } = {},
+  ) {
     this._layerIds = layerIds
     this._visible = initiallyVisible
+    this._label = label
+    this._iconSvg = iconSvg
+    this._iconClassName = iconClassName
+    this._onAriaLabel = onAriaLabel
+    this._offAriaLabel = offAriaLabel
     this._onClick = this._onClick.bind(this)
   }
 
@@ -19,28 +35,25 @@ export class CountryBordersControl {
     this._map = map
 
     this._container = document.createElement('div')
-    this._container.className = 'maplibregl-ctrl maplibregl-ctrl-group country-borders-ctrl-group'
+    this._container.className = `maplibregl-ctrl maplibregl-ctrl-group layer-toggle-ctrl-group ${this._iconClassName}-group`
 
     this._button = document.createElement('button')
     this._button.type = 'button'
-    this._button.className = 'maplibregl-ctrl-icon country-borders-ctrl'
+    this._button.className = `maplibregl-ctrl-icon layer-toggle-ctrl ${this._iconClassName}`
     // Rendered as an inline SVG (colored via `currentColor`/the `color`
     // property) rather than a CSS mask painted through `background-color`,
     // since MapLibre's own `.maplibregl-ctrl button:hover` rule sets
     // `background-color` with higher specificity and would otherwise wash
     // out the icon's color while hovered.
-    this._button.innerHTML =
-      '<svg viewBox="0 0 20 20" width="16" height="16" focusable="false" aria-hidden="true">' +
-      '<rect x="3" y="3" width="14" height="14" rx="1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2" />' +
-      '</svg>'
+    this._button.innerHTML = this._iconSvg
     this._button.addEventListener('click', this._onClick)
     this._updateButton()
     this._container.appendChild(this._button)
 
-    this._label = document.createElement('span')
-    this._label.className = 'country-borders-ctrl-label'
-    this._label.textContent = 'Toggle Modern Borders'
-    this._container.appendChild(this._label)
+    this._labelEl = document.createElement('span')
+    this._labelEl.className = 'layer-toggle-ctrl-label'
+    this._labelEl.textContent = this._label
+    this._container.appendChild(this._labelEl)
 
     if (map.isStyleLoaded()) {
       this._applyVisibility()
@@ -73,13 +86,11 @@ export class CountryBordersControl {
   }
 
   _updateButton() {
-    // No `title` attribute: the always-present "Toggle Modern Borders" label
-    // already functions as the hover tooltip, and stacking a native title
-    // tooltip on top of it would be redundant.
-    const label = this._visible
-      ? 'Hide modern country borders & names'
-      : 'Show modern country borders & names'
-    this._button.setAttribute('aria-label', label)
+    // No `title` attribute: the always-present hover label already
+    // functions as the tooltip, and stacking a native title tooltip on top
+    // of it would be redundant.
+    const ariaLabel = this._visible ? this._onAriaLabel : this._offAriaLabel
+    this._button.setAttribute('aria-label', ariaLabel)
     this._button.setAttribute('aria-pressed', String(this._visible))
   }
 }

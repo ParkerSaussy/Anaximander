@@ -22,45 +22,39 @@
   pointer-events: auto;
 }
 
-/* Country borders toggle: a dashed-outline icon that recolors (grey when
-   off, accent when on) to mirror MapLibre's own control conventions. The
-   icon is colored via `color`/`currentColor` on an inline SVG rather than
-   `background-color` on the button, since MapLibre's own
-   `.maplibregl-ctrl button:hover` rule sets `background-color` with higher
-   specificity and would otherwise override a mask-painted icon on hover. */
-.country-borders-ctrl {
+/* Shared layer-toggle control styling: a recoloring icon (grey when off,
+   an accent color when on) plus a hover glow and hover-reveal label,
+   reused by every LayerToggleControl instance (modern borders, historical
+   overlays, etc). The icon is colored via `color`/`currentColor` on an
+   inline SVG rather than `background-color` on the button, since
+   MapLibre's own `.maplibregl-ctrl button:hover` rule sets
+   `background-color` with higher specificity and would otherwise override
+   a mask-painted icon on hover. */
+.layer-toggle-ctrl {
   position: relative;
 }
 
-.country-borders-ctrl svg {
+.layer-toggle-ctrl svg {
   position: absolute;
   inset: 0;
   margin: auto;
-  color: #333;
 }
 
-.country-borders-ctrl[aria-pressed='true'] svg {
-  /* A bolder, higher-contrast color than the hover-glow blue, matching the
-     app's accent color so the "on" state reads clearly against the white
-     control background. */
-  color: var(--accent);
-}
-
-.country-borders-ctrl:hover,
-.country-borders-ctrl:focus-visible {
+.layer-toggle-ctrl:hover,
+.layer-toggle-ctrl:focus-visible {
   border-radius: 3px;
   box-shadow: 0 0 6px 2px rgba(51, 181, 229, 0.7);
 }
 
-/* Anchors the hover label; positioned to the button's left (rather than
-   its right) since the control sits flush against the map's right edge
-   and `.maplibregl-map` clips overflow, which would otherwise hide a
+/* Anchors the hover label; positioned to each button's left (rather than
+   its right) since the control stack sits flush against the map's right
+   edge and `.maplibregl-map` clips overflow, which would otherwise hide a
    right-anchored label entirely. */
-.country-borders-ctrl-group {
+.layer-toggle-ctrl-group {
   position: relative;
 }
 
-.country-borders-ctrl-label {
+.layer-toggle-ctrl-label {
   position: absolute;
   top: 50%;
   right: 100%;
@@ -80,8 +74,31 @@
   transition: opacity 0.15s ease;
 }
 
-.country-borders-ctrl:hover ~ .country-borders-ctrl-label,
-.country-borders-ctrl:focus-visible ~ .country-borders-ctrl-label {
+.layer-toggle-ctrl:hover ~ .layer-toggle-ctrl-label,
+.layer-toggle-ctrl:focus-visible ~ .layer-toggle-ctrl-label {
   opacity: 1;
   visibility: visible;
+}
+
+/* Modern country borders toggle: grey when off, app accent when on. */
+.country-borders-ctrl svg {
+  color: #333;
+}
+
+.country-borders-ctrl[aria-pressed='true'] svg {
+  /* A bolder, higher-contrast color than the hover-glow blue, matching the
+     app's accent color so the "on" state reads clearly against the white
+     control background. */
+  color: var(--accent);
+}
+
+/* Historical overlay toggle: grey when off, a warm bronze/amber tone when
+   on (distinct from the modern-borders accent, and matching the overlay's
+   own fill/line colors on the map). */
+.historical-overlay-ctrl svg {
+  color: #333;
+}
+
+.historical-overlay-ctrl[aria-pressed='true'] svg {
+  color: #8a5a2b;
 }

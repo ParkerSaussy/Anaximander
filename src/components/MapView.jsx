@@ -1,12 +1,16 @@
 import { useEffect, useRef, useState } from 'react'
 import { Map as MapLibreMap, NavigationControl, ScaleControl } from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
-import { CountryBordersControl } from './countryBordersControl'
+import { LayerToggleControl } from './layerToggleControl'
 import './MapView.css'
 
 // Style layer ids for the modern-day country borders & name labels overlay,
-// toggled on/off via the CountryBordersControl in the top-right corner.
+// toggled on/off via its LayerToggleControl in the top-right corner.
 const COUNTRY_BORDER_LAYER_IDS = ['country-boundaries', 'country-labels']
+
+// Style layer ids for the Achaemenid Empire (c. 500 BCE) historical
+// boundary overlay, toggled on/off via its own LayerToggleControl.
+const HISTORICAL_ACHAEMENID_LAYER_IDS = ['historical-achaemenid-fill', 'historical-achaemenid-line']
 
 // Topographic basemap rendered client-side from raw elevation data (the
 // free, public-domain "Terrarium" DEM tiles), rather than from pre-rendered
@@ -31,10 +35,18 @@ const DEFAULT_STYLE = {
         'Terrain data &copy; <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen, SRTM, and OpenStreetMap contributors</a>',
     },
     // Modern-day country boundaries/centroids, used for the toggleable
-    // borders & labels overlay (see CountryBordersControl).
+    // borders & labels overlay (see the first LayerToggleControl below).
     'country-borders': {
       type: 'vector',
       url: 'https://demotiles.maplibre.org/tiles/tiles.json',
+    },
+    // Achaemenid Empire boundary, c. 500 BCE, from the community-maintained
+    // "historical-basemaps" project (GPLv3; see public/data/ATTRIBUTION.md).
+    'historical-achaemenid': {
+      type: 'geojson',
+      data: '/data/achaemenid-empire-bc500.geojson',
+      attribution:
+        'Historical boundaries (c. 500 BCE) &copy; <a href="https://github.com/aourednik/historical-basemaps">historical-basemaps</a> contributors (GPLv3)',
     },
   },
   layers: [
@@ -77,6 +89,28 @@ const DEFAULT_STYLE = {
         'hillshade-illumination-direction': 315,
         'hillshade-shadow-color': '#1a1a1a',
         'hillshade-highlight-color': '#ffffff',
+      },
+    },
+    {
+      id: 'historical-achaemenid-fill',
+      type: 'fill',
+      source: 'historical-achaemenid',
+      paint: {
+        'fill-color': '#c9a227',
+        'fill-opacity': 0.35,
+      },
+    },
+    {
+      id: 'historical-achaemenid-line',
+      type: 'line',
+      source: 'historical-achaemenid',
+      paint: {
+        'line-color': '#8a5a2b',
+        'line-width': 2,
+        // Dashed to signal an approximate historical boundary, matching
+        // this feature's BORDERPRECISION: 1 ("approximate") in the source
+        // dataset, as opposed to the solid modern-border lines above.
+        'line-dasharray': [2, 1.5],
       },
     },
     {
@@ -147,7 +181,32 @@ function MapView({
     })
 
     instance.addControl(new NavigationControl(), 'top-right')
-    instance.addControl(new CountryBordersControl(COUNTRY_BORDER_LAYER_IDS), 'top-right')
+    instance.addControl(
+      new LayerToggleControl(COUNTRY_BORDER_LAYER_IDS, {
+        label: 'Toggle Modern Borders',
+        iconClassName: 'country-borders-ctrl',
+        onAriaLabel: 'Hide modern country borders & names',
+        offAriaLabel: 'Show modern country borders & names',
+        iconSvg:
+          '<svg viewBox="0 0 20 20" width="16" height="16" focusable="false" aria-hidden="true">' +
+          '<rect x="3" y="3" width="14" height="14" rx="1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2" />' +
+          '</svg>',
+      }),
+      'top-right',
+    )
+    instance.addControl(
+      new LayerToggleControl(HISTORICAL_ACHAEMENID_LAYER_IDS, {
+        label: 'Toggle Achaemenid Empire (c. 500 BCE)',
+        iconClassName: 'historical-overlay-ctrl',
+        onAriaLabel: 'Hide Achaemenid Empire overlay (c. 500 BCE)',
+        offAriaLabel: 'Show Achaemenid Empire overlay (c. 500 BCE)',
+        iconSvg:
+          '<svg viewBox="0 0 20 20" width="16" height="16" focusable="false" aria-hidden="true">' +
+          '<path d="M3 16h14M5 16V9M15 16V9M3 9 10 4l7 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />' +
+          '</svg>',
+      }),
+      'top-right',
+    )
     instance.addControl(new ScaleControl(), 'bottom-left')
 
     instance.on('load', () => {
