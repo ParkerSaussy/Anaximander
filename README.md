@@ -1,16 +1,98 @@
-# React + Vite
+# Themistocles
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Themistocles is a map for exploring how political borders have shifted over
+human history. The goal is to plot the historical boundaries of as many
+empires, cities, kingdoms, and other historical political bodies as there is
+usable data for, and — more importantly — to make it easy to view several of
+them **at the same time**, layered over one another, so you can directly
+compare how different powers' territories overlapped, bordered, or
+superseded each other across time.
 
-Currently, two official plugins are available:
+It's built on a modern, label-free topographic basemap so that historical
+overlays are never fighting modern place names and borders baked into the
+map tiles themselves; every border and label you see — modern or historical
+— is an independent, toggleable layer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Current state
 
-## React Compiler
+The map currently supports:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **A topographic basemap with no borders or labels of its own.** Terrain
+  shading and elevation tinting are computed client-side from raw elevation
+  data (MapLibre's `hillshade` + `color-relief` layers), rather than from
+  pre-rendered map tiles, so there's nothing baked in for historical overlays
+  to compete with.
+- **A modern-day country borders & labels overlay**, toggleable
+  independently of everything else, for orienting against today's political
+  map.
+- **One historical overlay so far**: the Achaemenid (Persian) Empire at its
+  approximate extent around 500 BCE, shown as a filled, labeled region with
+  a dashed border (dashed to flag that the underlying data marks this
+  boundary as approximate, not precise).
+- A reusable toggle-button control (hover label, keyboard-accessible,
+  visually consistent styling) that powers both the modern and historical
+  overlays, so adding another historical entity means adding a source/layer
+  and a new toggle instance — not new UI plumbing.
 
-## Expanding the Oxlint configuration
+## Roadmap
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The near-term goal is breadth and comparability, roughly in this order:
+
+1. **Add more historical entities** — more empires, city-states, kingdoms,
+   and cultural regions across different eras, as data becomes available.
+2. **Make many overlays comparable at once** — move beyond one-off toggle
+   buttons (a dropdown or multi-select for choosing which entities to
+   display) so multiple historical borders can be shown simultaneously, each
+   visually distinguishable (fill color, hatching, etc.), to compare extent
+   and overlap directly on the map.
+3. **Time awareness** — since most historical boundaries are tied to a
+   specific year or range, a time slider/filter is a likely next step for
+   comparing "what existed in year X" across many polities at once, rather
+   than toggling them one at a time.
+
+## Tech stack
+
+- [React](https://react.dev/) + [Vite](https://vite.dev/)
+- [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/) for the map
+  itself — basemap rendering, vector/GeoJSON overlays, and custom controls
+- [Oxlint](https://oxc.rs/) for linting
+
+## Getting started
+
+```bash
+npm install
+npm run dev      # start the dev server
+npm run build    # production build
+npm run lint     # lint
+npm run preview  # preview a production build locally
+```
+
+## Project structure
+
+- [src/components/MapView.jsx](./src/components/MapView.jsx) — the map
+  itself: basemap style, overlay sources/layers, and controls. Also exposes
+  an overlay slot (`children`, optionally a render-prop that receives the
+  live MapLibre `Map` instance) for composing arbitrary React content on top
+  of the map.
+- [src/components/layerToggleControl.js](./src/components/layerToggleControl.js)
+  — a generic MapLibre control that shows/hides a given set of style layers;
+  reused for every on/off toggle button in the top-right corner.
+- [public/data/](./public/data/) — bundled historical boundary data (GeoJSON)
+  and its attribution/licensing notes.
+
+## Data sources & attribution
+
+- **Terrain**: AWS's public "Terrarium" elevation tiles (Mapzen/SRTM-derived,
+  free, no API key).
+- **Modern country borders & labels**: MapLibre's public demo vector tiles
+  (Natural Earth data).
+- **Historical boundaries**: the community-maintained
+  [historical-basemaps](https://github.com/aourednik/historical-basemaps)
+  project. **Note:** this dataset is GPLv3-licensed — a copyleft license,
+  distinct from the permissive/attribution-only sources above. See
+  [public/data/ATTRIBUTION.md](./public/data/ATTRIBUTION.md) before adding
+  more data from it or redistributing this app.
+
+As more historical entities are added, prefer sourcing them the same way
+(an open dataset where possible, with its license and attribution recorded
+alongside the extracted data) so provenance stays clear as the map grows.
