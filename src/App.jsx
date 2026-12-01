@@ -6,7 +6,7 @@ function App() {
     <div className="app">
       <MapView>
         <div className="info-panel">
-          <h1>Themistocles</h1>
+          <h1>Anaximander</h1>
           <p>MapLibre GL JS base map, ready for overlays.</p>
         </div>
       </MapView>

@@ -1,6 +1,6 @@
-# Themistocles
+# Anaximander
 
-Themistocles is a map for exploring how political borders have shifted over
+Anaximander is a map for exploring how political borders have shifted over
 human history. The goal is to plot the historical boundaries of as many
 empires, cities, kingdoms, and other historical political bodies as there is
 usable data for, and — more importantly — to make it easy to view several of
