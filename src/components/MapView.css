@@ -1,0 +1,23 @@
+.map-view {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.map-view__canvas {
+  position: absolute;
+  inset: 0;
+}
+
+/* Sits above the map canvas so overlay content can be composed on top of
+   it. Pointer events pass through to the map by default; individual
+   overlay children opt back in so the map stays pannable/zoomable. */
+.map-view__overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.map-view__overlay > * {
+  pointer-events: auto;
+}
