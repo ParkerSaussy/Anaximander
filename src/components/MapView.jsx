@@ -1,8 +1,20 @@
 import { useEffect, useRef, useState } from 'react'
-import { Map as MapLibreMap, NavigationControl, ScaleControl } from 'maplibre-gl'
+import { Map as MapLibreMap, NavigationControl, ScaleControl, setWorkerUrl } from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
+import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import { LayerToggleControl } from './layerToggleControl'
 import './MapView.css'
+
+// MapLibre loads its own worker script at runtime by constructing a URL
+// relative to its own module location. That resolves fine in dev (where
+// the module graph is left un-bundled), but production builds bundle
+// everything into a single file, so there's no `maplibre-gl-worker.mjs`
+// sitting next to it to resolve against — the worker silently 404s and
+// the map never renders. Importing the worker with Vite's `?url` suffix
+// makes Vite copy it into the build output with a resolvable hashed path,
+// and `setWorkerUrl` points MapLibre at that exact path instead of
+// guessing.
+setWorkerUrl(maplibreWorkerUrl)
 
 // Style layer ids for the modern-day country borders & name labels overlay,
 // toggled on/off via its LayerToggleControl in the top-right corner.
