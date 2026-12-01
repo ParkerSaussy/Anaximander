@@ -24,12 +24,12 @@
 
 /* Shared layer-toggle control styling: a recoloring icon (grey when off,
    an accent color when on) plus a hover glow and hover-reveal label,
-   reused by every LayerToggleControl instance (modern borders, historical
-   overlays, etc). The icon is colored via `color`/`currentColor` on an
-   inline SVG rather than `background-color` on the button, since
-   MapLibre's own `.maplibregl-ctrl button:hover` rule sets
-   `background-color` with higher specificity and would otherwise override
-   a mask-painted icon on hover. */
+   reused by every LayerToggleControl AND EmpireOverlayMenuControl instance
+   (modern borders, the historical-empires menu button, etc). The icon is
+   colored via `color`/`currentColor` on an inline SVG rather than
+   `background-color` on the button, since MapLibre's own
+   `.maplibregl-ctrl button:hover` rule sets `background-color` with higher
+   specificity and would otherwise override a mask-painted icon on hover. */
 .layer-toggle-ctrl {
   position: relative;
 }
@@ -92,13 +92,61 @@
   color: var(--accent);
 }
 
-/* Historical overlay toggle: grey when off, a warm bronze/amber tone when
-   on (distinct from the modern-borders accent, and matching the overlay's
-   own fill/line colors on the map). */
-.historical-overlay-ctrl svg {
+/* Historical empires dropdown: the button reuses the same icon/hover/glow
+   treatment as the toggle above, recoloring to the app accent while the
+   menu is open. The panel opens downward, right-aligned to the button
+   (rather than extending further right), since the control stack sits
+   flush against the map's right edge and `.maplibregl-map` clips
+   overflow — extending right would clip the panel entirely. */
+.empire-menu-ctrl svg {
   color: #333;
 }
 
-.historical-overlay-ctrl[aria-pressed='true'] svg {
-  color: #8a5a2b;
+.empire-menu-ctrl[aria-expanded='true'] svg {
+  color: var(--accent);
+}
+
+.empire-menu-panel {
+  position: absolute;
+  z-index: 10;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  min-width: 220px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  box-shadow: var(--shadow);
+}
+
+.empire-menu-panel__heading {
+  margin-bottom: 4px;
+  padding: 2px 6px 6px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.empire-menu-panel__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 4px;
+  font-size: 14px;
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.empire-menu-panel__item:hover {
+  background: var(--code-bg);
+}
+
+.empire-menu-panel__item input[type='checkbox'] {
+  margin: 0;
+  accent-color: var(--accent);
 }

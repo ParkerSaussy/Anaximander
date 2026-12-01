@@ -3,6 +3,7 @@ import { Map as MapLibreMap, NavigationControl, ScaleControl, setWorkerUrl } fro
 import 'maplibre-gl/dist/maplibre-gl.css'
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import { LayerToggleControl } from './layerToggleControl'
+import { EmpireOverlayMenuControl } from './empireOverlayMenuControl'
 import './MapView.css'
 
 // MapLibre loads its own worker script at runtime by constructing a URL
@@ -21,7 +22,8 @@ setWorkerUrl(maplibreWorkerUrl)
 const COUNTRY_BORDER_LAYER_IDS = ['country-boundaries', 'country-labels']
 
 // Style layer ids for the Achaemenid Empire (c. 500 BCE) historical
-// boundary overlay, toggled on/off via its own LayerToggleControl.
+// boundary overlay — one checkable item in the "Historical Empires"
+// dropdown menu (see EmpireOverlayMenuControl) below.
 const HISTORICAL_ACHAEMENID_LAYER_IDS = [
   'historical-achaemenid-fill',
   'historical-achaemenid-line',
@@ -236,16 +238,13 @@ function MapView({
       'top-right',
     )
     instance.addControl(
-      new LayerToggleControl(HISTORICAL_ACHAEMENID_LAYER_IDS, {
-        label: 'Toggle Achaemenid Empire (c. 500 BCE)',
-        iconClassName: 'historical-overlay-ctrl',
-        onAriaLabel: 'Hide Achaemenid Empire overlay (c. 500 BCE)',
-        offAriaLabel: 'Show Achaemenid Empire overlay (c. 500 BCE)',
-        iconSvg:
-          '<svg viewBox="0 0 20 20" width="16" height="16" focusable="false" aria-hidden="true">' +
-          '<path d="M3 16h14M5 16V9M15 16V9M3 9 10 4l7 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />' +
-          '</svg>',
-      }),
+      new EmpireOverlayMenuControl([
+        {
+          id: 'achaemenid',
+          label: 'Achaemenid Empire (c. 500 BCE)',
+          layerIds: HISTORICAL_ACHAEMENID_LAYER_IDS,
+        },
+      ]),
       'top-right',
     )
     instance.addControl(new ScaleControl(), 'bottom-left')
