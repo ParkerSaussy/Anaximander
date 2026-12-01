@@ -8,27 +8,27 @@ import './MapView.css'
 // toggled on/off via the CountryBordersControl in the top-right corner.
 const COUNTRY_BORDER_LAYER_IDS = ['country-boundaries', 'country-labels']
 
-// Topographic raster basemap (hillshading, elevation, contours) served by
-// OpenTopoMap, a free community tile service that requires no API key.
-// Swap for a hosted style (e.g. MapTiler, Stadia Maps) for production use,
-// since OpenTopoMap's public servers are rate-limited and ask for an
-// identifying User-Agent/Referer, which browsers supply automatically.
+// Topographic basemap rendered client-side from raw elevation data (the
+// free, public-domain "Terrarium" DEM tiles), rather than from pre-rendered
+// map images. Unlike a raster tile service (e.g. OpenTopoMap), nothing here
+// is baked in as pixels: elevation tinting (`color-relief`) and relief
+// shading (`hillshade`) are both computed by MapLibre from the DEM source,
+// so the basemap carries no place names or borders of its own — all
+// labeling comes exclusively from the toggleable country-borders overlay
+// below, making it fully removable.
 const DEFAULT_STYLE = {
   version: 8,
   // Glyphs are required to render the country-labels symbol layer below.
   glyphs: 'https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf',
   sources: {
-    'opentopomap': {
-      type: 'raster',
-      tiles: [
-        'https://a.tile.opentopomap.org/{z}/{x}/{y}.png',
-        'https://b.tile.opentopomap.org/{z}/{x}/{y}.png',
-        'https://c.tile.opentopomap.org/{z}/{x}/{y}.png',
-      ],
+    'terrain-dem': {
+      type: 'raster-dem',
+      tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'],
       tileSize: 256,
-      maxzoom: 17,
+      encoding: 'terrarium',
+      maxzoom: 15,
       attribution:
-        'Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM | Map style &copy; <a href="https://opentopomap.org">OpenTopoMap</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>)',
+        'Terrain data &copy; <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen, SRTM, and OpenStreetMap contributors</a>',
     },
     // Modern-day country boundaries/centroids, used for the toggleable
     // borders & labels overlay (see CountryBordersControl).
@@ -39,9 +39,45 @@ const DEFAULT_STYLE = {
   },
   layers: [
     {
-      id: 'opentopomap',
-      type: 'raster',
-      source: 'opentopomap',
+      id: 'background',
+      type: 'background',
+      paint: { 'background-color': '#b6d6e8' },
+    },
+    {
+      id: 'terrain-color',
+      type: 'color-relief',
+      source: 'terrain-dem',
+      paint: {
+        'color-relief-color': [
+          'interpolate',
+          ['linear'],
+          ['elevation'],
+          -1000, '#0a3d6b',
+          0, '#2a8fd1',
+          1, '#2f6627',
+          200, '#4f8c3b',
+          500, '#8cb34f',
+          1000, '#d9c66b',
+          1500, '#c9a05a',
+          2000, '#b97b4b',
+          3000, '#9c5a3c',
+          4000, '#7a4a3a',
+          5000, '#8a7266',
+          6000, '#b0a99f',
+          8849, '#ffffff',
+        ],
+      },
+    },
+    {
+      id: 'terrain-hillshade',
+      type: 'hillshade',
+      source: 'terrain-dem',
+      paint: {
+        'hillshade-exaggeration': 0.35,
+        'hillshade-illumination-direction': 315,
+        'hillshade-shadow-color': '#1a1a1a',
+        'hillshade-highlight-color': '#ffffff',
+      },
     },
     {
       id: 'country-boundaries',
