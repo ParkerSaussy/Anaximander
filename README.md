@@ -1,5 +1,9 @@
 # Anaximander
 
+> Named for [Anaximander of Miletus](https://en.wikipedia.org/wiki/Anaximander),
+> the 6th-century BCE Greek philosopher traditionally credited as the first
+> person to draw a map of the known world.
+
 Anaximander is a map for exploring how political borders have shifted over
 human history. The goal is to plot the historical boundaries of as many
 empires, cities, kingdoms, and other historical political bodies as there is
