@@ -10,7 +10,11 @@ const COUNTRY_BORDER_LAYER_IDS = ['country-boundaries', 'country-labels']
 
 // Style layer ids for the Achaemenid Empire (c. 500 BCE) historical
 // boundary overlay, toggled on/off via its own LayerToggleControl.
-const HISTORICAL_ACHAEMENID_LAYER_IDS = ['historical-achaemenid-fill', 'historical-achaemenid-line']
+const HISTORICAL_ACHAEMENID_LAYER_IDS = [
+  'historical-achaemenid-fill',
+  'historical-achaemenid-line',
+  'historical-achaemenid-label',
+]
 
 // Topographic basemap rendered client-side from raw elevation data (the
 // free, public-domain "Terrarium" DEM tiles), rather than from pre-rendered
@@ -96,8 +100,10 @@ const DEFAULT_STYLE = {
       type: 'fill',
       source: 'historical-achaemenid',
       paint: {
-        'fill-color': '#c9a227',
-        'fill-opacity': 0.35,
+        // Darker/more saturated bronze + higher opacity than the initial
+        // pass, which was hard to make out against the terrain basemap.
+        'fill-color': '#8a5a17',
+        'fill-opacity': 0.5,
       },
     },
     {
@@ -105,12 +111,30 @@ const DEFAULT_STYLE = {
       type: 'line',
       source: 'historical-achaemenid',
       paint: {
-        'line-color': '#8a5a2b',
-        'line-width': 2,
+        'line-color': '#5c3a0f',
+        'line-width': 2.2,
         // Dashed to signal an approximate historical boundary, matching
         // this feature's BORDERPRECISION: 1 ("approximate") in the source
         // dataset, as opposed to the solid modern-border lines above.
         'line-dasharray': [2, 1.5],
+      },
+    },
+    {
+      id: 'historical-achaemenid-label',
+      type: 'symbol',
+      source: 'historical-achaemenid',
+      layout: {
+        // MapLibre places one label per (multi)polygon feature at its
+        // visual center by default, so this renders inside the shape.
+        'text-field': ['get', 'NAME'],
+        'text-font': ['Open Sans Semibold'],
+        'text-size': ['interpolate', ['linear'], ['zoom'], 2, 12, 5, 16, 8, 20],
+        'text-max-width': 8,
+      },
+      paint: {
+        'text-color': '#4a2e0c',
+        'text-halo-color': 'rgba(255, 255, 255, 0.85)',
+        'text-halo-width': 1.4,
       },
     },
     {
