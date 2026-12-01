@@ -1,4 +1,5 @@
 {
+  // © Parker Saussy 2026. Built with React, Vite & MapLibre GL JS.
   "$schema": "./node_modules/oxlint/configuration_schema.json",
   "plugins": ["react", "oxc"],
   "rules": {

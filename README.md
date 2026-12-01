@@ -100,3 +100,7 @@ npm run preview  # preview a production build locally
 As more historical entities are added, prefer sourcing them the same way
 (an open dataset where possible, with its license and attribution recorded
 alongside the extracted data) so provenance stays clear as the map grows.
+
+## Copyright
+
+© Parker Saussy 2026. Built with React, Vite & MapLibre GL JS.

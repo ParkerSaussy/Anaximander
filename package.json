@@ -1,5 +1,6 @@
 {
   "name": "anaximander",
+  "copyright": "© Parker Saussy 2026. Built with React, Vite & MapLibre GL JS.",
   "private": true,
   "version": "0.0.0",
   "type": "module",

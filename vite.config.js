@@ -1,3 +1,4 @@
+// © Parker Saussy 2026. Built with React, Vite & MapLibre GL JS.
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 

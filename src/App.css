@@ -25,3 +25,26 @@
 .info-panel p {
   margin: 0;
 }
+
+.site-footer {
+  position: absolute;
+  /* Clears MapLibre's own scale/attribution controls, which occupy the
+     bottom strip of the viewport and can grow to a full-width bar (their
+     attribution text is long), rather than sitting at the very bottom
+     edge where it would overlap them. */
+  bottom: 40px;
+  left: 50%;
+  z-index: 1;
+  transform: translateX(-50%);
+  color: #fff;
+  /* Very slightly transparent so the map shows through a touch, rather
+     than sitting fully opaque on top of it. */
+  opacity: 0.85;
+  /* No background box behind the text; a dark text-shadow keeps it
+     legible over the map's varying terrain colors instead. */
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+  font-size: 12px;
+  font-style: italic;
+  white-space: nowrap;
+  pointer-events: none;
+}
