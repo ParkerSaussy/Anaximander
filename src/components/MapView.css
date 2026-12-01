@@ -23,19 +23,65 @@
 }
 
 /* Country borders toggle: a dashed-outline icon that recolors (grey when
-   off, accent-blue when on) to mirror MapLibre's own control conventions. */
+   off, accent when on) to mirror MapLibre's own control conventions. The
+   icon is colored via `color`/`currentColor` on an inline SVG rather than
+   `background-color` on the button, since MapLibre's own
+   `.maplibregl-ctrl button:hover` rule sets `background-color` with higher
+   specificity and would otherwise override a mask-painted icon on hover. */
 .country-borders-ctrl {
-  -webkit-mask-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect x='3' y='3' width='14' height='14' rx='1' fill='none' stroke='%23000' stroke-width='1.6' stroke-dasharray='3 2'/%3E%3C/svg%3E");
-  mask-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect x='3' y='3' width='14' height='14' rx='1' fill='none' stroke='%23000' stroke-width='1.6' stroke-dasharray='3 2'/%3E%3C/svg%3E");
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  -webkit-mask-position: center;
-  mask-position: center;
-  -webkit-mask-size: 16px 16px;
-  mask-size: 16px 16px;
-  background-color: #333;
+  position: relative;
 }
 
-.country-borders-ctrl[aria-pressed='true'] {
-  background-color: #33b5e5;
+.country-borders-ctrl svg {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  color: #333;
+}
+
+.country-borders-ctrl[aria-pressed='true'] svg {
+  /* A bolder, higher-contrast color than the hover-glow blue, matching the
+     app's accent color so the "on" state reads clearly against the white
+     control background. */
+  color: var(--accent);
+}
+
+.country-borders-ctrl:hover,
+.country-borders-ctrl:focus-visible {
+  border-radius: 3px;
+  box-shadow: 0 0 6px 2px rgba(51, 181, 229, 0.7);
+}
+
+/* Anchors the hover label; positioned to the button's left (rather than
+   its right) since the control sits flush against the map's right edge
+   and `.maplibregl-map` clips overflow, which would otherwise hide a
+   right-anchored label entirely. */
+.country-borders-ctrl-group {
+  position: relative;
+}
+
+.country-borders-ctrl-label {
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  margin-right: 8px;
+  padding: 4px 10px;
+  transform: translateY(-50%);
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  box-shadow: var(--shadow);
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s ease;
+}
+
+.country-borders-ctrl:hover ~ .country-borders-ctrl-label,
+.country-borders-ctrl:focus-visible ~ .country-borders-ctrl-label {
+  opacity: 1;
+  visibility: visible;
 }

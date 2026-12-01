@@ -19,14 +19,28 @@ export class CountryBordersControl {
     this._map = map
 
     this._container = document.createElement('div')
-    this._container.className = 'maplibregl-ctrl maplibregl-ctrl-group'
+    this._container.className = 'maplibregl-ctrl maplibregl-ctrl-group country-borders-ctrl-group'
 
     this._button = document.createElement('button')
     this._button.type = 'button'
     this._button.className = 'maplibregl-ctrl-icon country-borders-ctrl'
+    // Rendered as an inline SVG (colored via `currentColor`/the `color`
+    // property) rather than a CSS mask painted through `background-color`,
+    // since MapLibre's own `.maplibregl-ctrl button:hover` rule sets
+    // `background-color` with higher specificity and would otherwise wash
+    // out the icon's color while hovered.
+    this._button.innerHTML =
+      '<svg viewBox="0 0 20 20" width="16" height="16" focusable="false" aria-hidden="true">' +
+      '<rect x="3" y="3" width="14" height="14" rx="1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2" />' +
+      '</svg>'
     this._button.addEventListener('click', this._onClick)
     this._updateButton()
     this._container.appendChild(this._button)
+
+    this._label = document.createElement('span')
+    this._label.className = 'country-borders-ctrl-label'
+    this._label.textContent = 'Toggle Modern Borders'
+    this._container.appendChild(this._label)
 
     if (map.isStyleLoaded()) {
       this._applyVisibility()
@@ -59,10 +73,12 @@ export class CountryBordersControl {
   }
 
   _updateButton() {
+    // No `title` attribute: the always-present "Toggle Modern Borders" label
+    // already functions as the hover tooltip, and stacking a native title
+    // tooltip on top of it would be redundant.
     const label = this._visible
       ? 'Hide modern country borders & names'
       : 'Show modern country borders & names'
-    this._button.title = label
     this._button.setAttribute('aria-label', label)
     this._button.setAttribute('aria-pressed', String(this._visible))
   }
