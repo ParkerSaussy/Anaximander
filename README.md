@@ -96,6 +96,9 @@ npm run preview  # preview a production build locally
   distinct from the permissive/attribution-only sources above. See
   [public/data/ATTRIBUTION.md](./public/data/ATTRIBUTION.md) before adding
   more data from it or redistributing this app.
+- **Favicon**: the "globe-alt" icon from
+  [Heroicons](https://heroicons.com/) (MIT License), recolored to a dark
+  navy.
 
 As more historical entities are added, prefer sourcing them the same way
 (an open dataset where possible, with its license and attribution recorded
