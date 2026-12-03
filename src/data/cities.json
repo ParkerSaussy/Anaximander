@@ -178,5 +178,25 @@
     "name": "Alesia",
     "coordinates": [4.3833, 47.3833],
     "size": 2
+  },
+  {
+    "name": "Dal Riàta",
+    "coordinates": [-5.0, 56.0],
+    "size": 2
+  },
+  {
+    "name": "Gwynedd",
+    "coordinates": [-4.1, 53.2],
+    "size": 2
+  },
+  {
+    "name": "Dublin",
+    "coordinates": [-6.2603, 53.3498],
+    "size": 3
+  },
+  {
+    "name": "Carthago Nova",
+    "coordinates": [-0.8667, 37.6167],
+    "size": 2
   }
 ]
