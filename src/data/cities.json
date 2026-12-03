@@ -98,5 +98,30 @@
     "name": "L'Anse aux Meadows",
     "coordinates": [-55.608, 51.599],
     "size": 2
+  },
+  {
+    "name": "Trondheim",
+    "coordinates": [10.3951, 63.4305],
+    "size": 3
+  },
+  {
+    "name": "Reykjavik",
+    "coordinates": [-21.8277, 64.1355],
+    "size": 2
+  },
+  {
+    "name": "Bergen",
+    "coordinates": [5.3221, 60.3913],
+    "size": 2
+  },
+  {
+    "name": "Kiel",
+    "coordinates": [10.1228, 54.3233],
+    "size": 2
+  },
+  {
+    "name": "Mecca",
+    "coordinates": [39.8262, 21.4225],
+    "size": 4
   }
 ]
