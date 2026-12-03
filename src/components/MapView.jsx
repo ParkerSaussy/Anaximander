@@ -13,6 +13,8 @@ import { EmpireOverlayMenuControl } from './empireOverlayMenuControl'
 import { DrawModeControl } from './DrawModeControl'
 import { buildHistoricalSourcesAndLayers, historicalLayerIds } from './historicalOverlayStyle'
 import { HISTORICAL_ENTITIES } from '../data/historicalEntities'
+import cities from '../data/cities.json'
+import { citiesToGeoJSON } from '../data/cities'
 import './MapView.css'
 
 // MapLibre loads its own worker script at runtime by constructing a URL
@@ -29,6 +31,7 @@ setWorkerUrl(maplibreWorkerUrl)
 // Style layer ids for the modern-day country borders & name labels overlay,
 // toggled on/off via its LayerToggleControl in the top-right corner.
 const COUNTRY_BORDER_LAYER_IDS = ['country-boundaries', 'country-labels']
+const CITY_LAYER_IDS = ['city-circles', 'city-labels']
 
 // Sources/layers for every historical overlay listed in
 // src/data/historicalEntities.js — one checkable item per entity in the
@@ -63,6 +66,10 @@ const DEFAULT_STYLE = {
     'country-borders': {
       type: 'vector',
       url: 'https://demotiles.maplibre.org/tiles/tiles.json',
+    },
+    cities: {
+      type: 'geojson',
+      data: citiesToGeoJSON(cities),
     },
     // One geojson source per entry in src/data/historicalEntities.js.
     ...historicalSources,
@@ -149,6 +156,34 @@ const DEFAULT_STYLE = {
         'text-halo-width': 1.4,
       },
     },
+    {
+      id: 'city-circles',
+      type: 'circle',
+      source: 'cities',
+      paint: {
+        'circle-radius': ['*', ['get', 'size'], 2],
+        'circle-color': '#1a1a1a',
+        'circle-stroke-color': '#ffffff',
+        'circle-stroke-width': 1,
+      },
+    },
+    {
+      id: 'city-labels',
+      type: 'symbol',
+      source: 'cities',
+      layout: {
+        'text-field': ['get', 'name'],
+        'text-font': ['Open Sans Semibold'],
+        'text-size': 12,
+        'text-anchor': 'top',
+        'text-offset': [0, 1.1],
+      },
+      paint: {
+        'text-color': '#1a1a1a',
+        'text-halo-color': 'rgba(255, 255, 255, 0.9)',
+        'text-halo-width': 1.4,
+      },
+    },
   ],
 }
 const DEFAULT_CENTER = [-98.5795, 39.8283] // geographic center of the contiguous US
@@ -200,6 +235,21 @@ function MapView({
         iconSvg:
           '<svg viewBox="0 0 20 20" width="16" height="16" focusable="false" aria-hidden="true">' +
           '<rect x="3" y="3" width="14" height="14" rx="1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2" />' +
+          '</svg>',
+      }),
+      'top-right',
+    )
+    instance.addControl(
+      new LayerToggleControl(CITY_LAYER_IDS, {
+        initiallyVisible: true,
+        label: 'Toggle Cities',
+        iconClassName: 'city-ctrl',
+        onAriaLabel: 'Hide cities',
+        offAriaLabel: 'Show cities',
+        iconSvg:
+          '<svg viewBox="0 0 20 20" width="16" height="16" focusable="false" aria-hidden="true">' +
+          '<circle cx="10" cy="10" r="5" fill="none" stroke="currentColor" stroke-width="1.6" />' +
+          '<circle cx="10" cy="10" r="1.5" fill="currentColor" />' +
           '</svg>',
       }),
       'top-right',

@@ -88,12 +88,14 @@
   visibility: visible;
 }
 
-/* Modern country borders toggle: grey when off, app accent when on. */
-.country-borders-ctrl svg {
+/* City and modern country border toggles: grey when off, accent when on. */
+.country-borders-ctrl svg,
+.city-ctrl svg {
   color: #333;
 }
 
-.country-borders-ctrl[aria-pressed='true'] svg {
+.country-borders-ctrl[aria-pressed='true'] svg,
+.city-ctrl[aria-pressed='true'] svg {
   /* A bolder, higher-contrast color than the hover-glow blue, matching the
      app's accent color so the "on" state reads clearly against the white
      control background. */

@@ -29,6 +29,8 @@ The map currently supports:
 - **A modern-day country borders & labels overlay**, toggleable
   independently of everything else, for orienting against today's political
   map.
+- **City markers and names**, initially visible and independently toggleable,
+  currently including Rome and Ctesiphon.
 - **One historical overlay so far**: the Achaemenid (Persian) Empire at its
   approximate extent around 500 BCE, shown as a filled, labeled region with
   a dashed border (dashed to flag that the underlying data marks this
@@ -59,6 +61,13 @@ file needs to change:
 generates the matching MapLibre source and fill/line/label layers, and
 `MapView.jsx` generates the dropdown's checkbox, for every entry in that
 index automatically.
+
+## Adding a city
+
+Add a record to [src/data/cities.json](./src/data/cities.json) with a name,
+`coordinates` in `[longitude, latitude]` order, and an integer `size` from 1
+to 5. The size controls the circle's radius, from 2 to 10 pixels. City
+locations are approximate; verify coordinates against your sources.
 
 ## Drawing a new boundary in-app
 
