@@ -153,5 +153,30 @@
     "name": "Cahokia",
     "coordinates": [-90.062, 38.655],
     "size": 3
+  },
+  {
+    "name": "Kyoto",
+    "coordinates": [135.7681, 35.0116],
+    "size": 3
+  },
+  {
+    "name": "Angkor",
+    "coordinates": [103.8667, 13.4125],
+    "size": 3
+  },
+  {
+    "name": "Harappa",
+    "coordinates": [71.5236, 29.5833],
+    "size": 2
+  },
+  {
+    "name": "Mohenjo-daro",
+    "coordinates": [68.135, 27.3294],
+    "size": 2
+  },
+  {
+    "name": "Alesia",
+    "coordinates": [4.3833, 47.3833],
+    "size": 2
   }
 ]
