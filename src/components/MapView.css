@@ -9,6 +9,14 @@
   inset: 0;
 }
 
+/* MapLibre hardcodes its own font-family on this element (overriding
+   inheritance from the page), so its controls' visible text — the
+   attribution and scale control labels — need it set again here to pick
+   up the app's font instead. */
+.maplibregl-map {
+  font-family: var(--sans);
+}
+
 /* Sits above the map canvas so overlay content can be composed on top of
    it. Pointer events pass through to the map by default; individual
    overlay children opt back in so the map stays pannable/zoomable. */

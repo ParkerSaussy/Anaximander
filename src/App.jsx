@@ -9,10 +9,11 @@ function App() {
   return (
     <div className="app">
       <MapView>
-        <div className="info-panel">
-          <h1>Anaximander</h1>
-          <p>MapLibre GL JS base map, ready for overlays.</p>
-        </div>
+        <header className="site-header">
+          <a href="/" className="site-logo">
+            Anaximander
+          </a>
+        </header>
         <footer className="site-footer">
           <small>&copy; Parker Saussy {currentYear}. Built with React, Vite &amp; MapLibre GL JS.</small>
         </footer>
