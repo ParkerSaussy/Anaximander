@@ -1,4 +1,5 @@
 import MapView from './components/MapView'
+import DrawPanel from './components/DrawPanel'
 import './App.css'
 
 // Computed once at module load (not during render) so oxlint's react
@@ -9,14 +10,19 @@ function App() {
   return (
     <div className="app">
       <MapView>
-        <header className="site-header">
-          <a href="/" className="site-logo">
-            Anaximander
-          </a>
-        </header>
-        <footer className="site-footer">
-          <small>&copy; Parker Saussy {currentYear}. Built with React, Vite &amp; MapLibre GL JS.</small>
-        </footer>
+        {(map, { isDrawMode, closeDrawMode }) => (
+          <>
+            <header className="site-header">
+              <a href="/" className="site-logo">
+                Anaximander
+              </a>
+            </header>
+            <footer className="site-footer">
+              <small>&copy; Parker Saussy {currentYear}. Built with React, Vite &amp; MapLibre GL JS.</small>
+            </footer>
+            {isDrawMode && map && <DrawPanel map={map} onClose={closeDrawMode} />}
+          </>
+        )}
       </MapView>
     </div>
   )

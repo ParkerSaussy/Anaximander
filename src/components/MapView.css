@@ -100,6 +100,16 @@
   color: var(--accent);
 }
 
+/* Draw-mode toggle: grey when off, app accent when active, matching the
+   other single-purpose toggle buttons. */
+.draw-mode-ctrl svg {
+  color: #333;
+}
+
+.draw-mode-ctrl[aria-pressed='true'] svg {
+  color: var(--accent);
+}
+
 /* Historical empires dropdown: the button reuses the same icon/hover/glow
    treatment as the toggle above, recoloring to the app accent while the
    menu is open. The panel opens downward, right-aligned to the button

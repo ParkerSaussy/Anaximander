@@ -36,13 +36,20 @@ The map currently supports:
 - A **"Historical Empires" dropdown menu** with one checkable item per
   entity, generated from a small metadata index rather than hand-written
   per entity — see "Adding a new historical entity" below.
+- An **in-app "Draw a new map" mode** for sketching new historical
+  boundaries directly on the live basemap and exporting them in the exact
+  format this app expects — see "Drawing a new boundary in-app" below.
 
 ## Adding a new historical entity
 
 Adding another empire/city/polity to the map takes two steps, no other
 file needs to change:
 
-1. Add its GeoJSON geometry file to [public/data/](./public/data/).
+1. Add its GeoJSON geometry file to [public/data/](./public/data/). You can
+   source this from an existing historical dataset, trace it yourself in an
+   external tool like [geojson.io](https://geojson.io/) or
+   [QGIS](https://qgis.org/), or draw it directly in the app — see
+   "Drawing a new boundary in-app" below.
 2. Add one entry to
    [src/data/historicalEntities.js](./src/data/historicalEntities.js) —
    name, approximate year, colors, and source/license — pointing at that
@@ -52,6 +59,27 @@ file needs to change:
 generates the matching MapLibre source and fill/line/label layers, and
 `MapView.jsx` generates the dropdown's checkbox, for every entry in that
 index automatically.
+
+## Drawing a new boundary in-app
+
+Click the pencil ("Draw a new map") control at the top right to sketch a
+shape directly on the basemap instead of using an external tool:
+
+- Click the map to place vertices; double-click (or press Enter) to finish
+  the current shape.
+- Draw more than one shape in the same session for a multi-part boundary
+  (e.g. an empire with islands or exclaves) — they're combined into a
+  single `MultiPolygon` feature on export.
+- Set a name, an approximate year (negative for BCE), and fill/border
+  colors; both update the live preview as you draw.
+- **Export** generates a GeoJSON file (download it straight into
+  [public/data/](./public/data/)) and a ready-to-paste entry for
+  [src/data/historicalEntities.js](./src/data/historicalEntities.js) — copy
+  it in and the new entity shows up in the "Historical Empires" dropdown.
+
+This is a drawing/export tool only, not a persistence layer: there's no
+backend, so "saving" means downloading a file and committing it like any
+other historical entity.
 
 ## Roadmap
 
@@ -74,6 +102,8 @@ The near-term goal is breadth and comparability, roughly in this order:
 - [React](https://react.dev/) + [Vite](https://vite.dev/)
 - [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/) for the map
   itself — basemap rendering, vector/GeoJSON overlays, and custom controls
+- [Terra Draw](https://terradraw.io/) for in-app shape drawing (the "Draw a
+  new map" mode)
 - [Oxlint](https://oxc.rs/) for linting
 
 ## Getting started

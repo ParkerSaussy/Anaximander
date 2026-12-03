@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import {
   Map as MapLibreMap,
   NavigationControl,
@@ -10,6 +10,7 @@ import 'maplibre-gl/dist/maplibre-gl.css'
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import { LayerToggleControl } from './layerToggleControl'
 import { EmpireOverlayMenuControl } from './empireOverlayMenuControl'
+import { DrawModeControl } from './DrawModeControl'
 import { buildHistoricalSourcesAndLayers, historicalLayerIds } from './historicalOverlayStyle'
 import { HISTORICAL_ENTITIES } from '../data/historicalEntities'
 import './MapView.css'
@@ -172,7 +173,9 @@ function MapView({
 }) {
   const containerRef = useRef(null)
   const mapRef = useRef(null)
+  const drawControlRef = useRef(null)
   const [map, setMap] = useState(null)
+  const [isDrawMode, setIsDrawMode] = useState(false)
 
   useEffect(() => {
     const instance = new MapLibreMap({
@@ -212,6 +215,9 @@ function MapView({
       ),
       'top-right',
     )
+    const drawControl = new DrawModeControl({ onToggle: setIsDrawMode })
+    drawControlRef.current = drawControl
+    instance.addControl(drawControl, 'top-right')
     instance.addControl(new ScaleControl(), 'bottom-left')
     instance.addControl(new AttributionControl({ compact: true }))
 
@@ -234,6 +240,7 @@ function MapView({
     return () => {
       instance.remove()
       mapRef.current = null
+      drawControlRef.current = null
       setMap(null)
     }
     // Map is created once on mount; style/center/zoom changes are intentionally
@@ -241,11 +248,18 @@ function MapView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
+  const closeDrawMode = useCallback(() => drawControlRef.current?.setActive(false), [])
+
   return (
     <div className="map-view">
       <div ref={containerRef} className="map-view__canvas" />
       <div className="map-view__overlay">
-        {typeof children === 'function' ? children(map) : children}
+        {/* `closeDrawMode` only dereferences `drawControlRef.current` when
+            the callback actually *runs* (from DrawPanel's close button),
+            not while this render-prop call is being evaluated -- the
+            linter can't see that distinction, hence the disable below. */}
+        {/* eslint-disable-next-line react/refs */}
+        {typeof children === 'function' ? children(map, { isDrawMode, closeDrawMode }) : children}
       </div>
     </div>
   )
