@@ -9,14 +9,14 @@ const currentYear = new Date().getFullYear()
 function App() {
   return (
     <div className="app">
+      <header className="site-header">
+        <a href="/" className="site-logo">
+          Anaximander
+        </a>
+      </header>
       <MapView>
         {(map, { isDrawMode, closeDrawMode }) => (
           <>
-            <header className="site-header">
-              <a href="/" className="site-logo">
-                Anaximander
-              </a>
-            </header>
             <footer className="site-footer">
               <small>&copy; Parker Saussy {currentYear}. Built with React, Vite &amp; MapLibre GL JS.</small>
             </footer>
