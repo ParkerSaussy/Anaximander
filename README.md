@@ -66,7 +66,7 @@ index automatically.
 
 Add a record to [src/data/cities.json](./src/data/cities.json) with a name,
 `coordinates` in `[longitude, latitude]` order, and an integer `size` from 1
-to 5. The size controls the circle's radius, from 2 to 10 pixels. City
+to 5. The size controls the circle's radius, from 1.8 to 9 pixels. City
 locations are approximate; verify coordinates against your sources.
 
 ## Drawing a new boundary in-app

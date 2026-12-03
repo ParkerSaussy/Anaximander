@@ -58,5 +58,15 @@
     "name": "Knossos",
     "coordinates": [25.159, 35.298],
     "size": 2
+  },
+  {
+    "name": "Karakorum",
+    "coordinates": [103.617, 47.918],
+    "size": 3
+  },
+  {
+    "name": "Samarkand",
+    "coordinates": [66.972, 39.654],
+    "size": 3
   }
 ]

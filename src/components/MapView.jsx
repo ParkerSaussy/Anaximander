@@ -161,7 +161,7 @@ const DEFAULT_STYLE = {
       type: 'circle',
       source: 'cities',
       paint: {
-        'circle-radius': ['*', ['get', 'size'], 2],
+        'circle-radius': ['*', ['get', 'size'], 1.8],
         'circle-color': '#1a1a1a',
         'circle-stroke-color': '#ffffff',
         'circle-stroke-width': 1,
