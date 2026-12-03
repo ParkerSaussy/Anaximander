@@ -8,5 +8,20 @@
     "name": "Ctesiphon",
     "coordinates": [44.575, 33.093],
     "size": 4
+  },
+  {
+    "name": "Persepolis",
+    "coordinates": [53.196, 29.935],
+    "size": 4
+  },
+  {
+    "name": "Babylon",
+    "coordinates": [44.423, 32.536],
+    "size": 4
+  },
+  {
+    "name": "Carthage",
+    "coordinates": [10.3308, 36.853],
+    "size": 4
   }
 ]
