@@ -11,6 +11,7 @@ function App() {
     <div className="app">
       <header className="site-header">
         <a href="/" className="site-logo">
+          <img src="/favicon.svg" className="site-logo__icon" alt="" />
           Anaximander
         </a>
       </header>
