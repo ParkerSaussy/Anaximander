@@ -23,5 +23,40 @@
     "name": "Carthage",
     "coordinates": [10.3308, 36.853],
     "size": 4
+  },
+  {
+    "name": "Alexandria",
+    "coordinates": [29.9187, 31.2001],
+    "size": 3
+  },
+  {
+    "name": "Athens",
+    "coordinates": [23.7275, 37.9838],
+    "size": 4
+  },
+  {
+    "name": "Constantinople",
+    "coordinates": [28.9784, 41.0082],
+    "size": 4
+  },
+  {
+    "name": "Leptis Magna",
+    "coordinates": [14.2906, 32.6392],
+    "size": 3
+  },
+  {
+    "name": "Troy",
+    "coordinates": [26.238, 39.957],
+    "size": 3
+  },
+  {
+    "name": "Miletus",
+    "coordinates": [27.277, 37.529],
+    "size": 2
+  },
+  {
+    "name": "Knossos",
+    "coordinates": [25.159, 35.298],
+    "size": 2
   }
 ]
