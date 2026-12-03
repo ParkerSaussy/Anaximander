@@ -123,5 +123,35 @@
     "name": "Mecca",
     "coordinates": [39.8262, 21.4225],
     "size": 4
+  },
+  {
+    "name": "Tenochtitlan",
+    "coordinates": [-99.1332, 19.4326],
+    "size": 4
+  },
+  {
+    "name": "Chichen Itza",
+    "coordinates": [-88.5678, 20.6843],
+    "size": 4
+  },
+  {
+    "name": "Timbuktu",
+    "coordinates": [-3.0026, 16.7666],
+    "size": 3
+  },
+  {
+    "name": "Great Zimbabwe",
+    "coordinates": [30.9333, -20.2667],
+    "size": 3
+  },
+  {
+    "name": "Cuzco",
+    "coordinates": [-71.9675, -13.5319],
+    "size": 3
+  },
+  {
+    "name": "Cahokia",
+    "coordinates": [-90.062, 38.655],
+    "size": 3
   }
 ]
