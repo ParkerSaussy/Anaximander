@@ -68,5 +68,35 @@
     "name": "Samarkand",
     "coordinates": [66.972, 39.654],
     "size": 3
+  },
+  {
+    "name": "Trapezus",
+    "coordinates": [39.720, 41.005],
+    "size": 3
+  },
+  {
+    "name": "Kiev",
+    "coordinates": [30.5234, 50.4501],
+    "size": 3
+  },
+  {
+    "name": "Baghdad",
+    "coordinates": [44.3661, 33.3152],
+    "size": 3
+  },
+  {
+    "name": "Damascus",
+    "coordinates": [36.291, 33.5138],
+    "size": 3
+  },
+  {
+    "name": "Jerusalem",
+    "coordinates": [35.2137, 31.7683],
+    "size": 3
+  },
+  {
+    "name": "L'Anse aux Meadows",
+    "coordinates": [-55.608, 51.599],
+    "size": 2
   }
 ]
