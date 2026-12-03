@@ -84,3 +84,51 @@ export function buildHistoricalSourcesAndLayers(entities) {
 
   return { sources, layers }
 }
+
+/** Highlights the topmost visible historical entity under the pointer. */
+export function enableHistoricalHover(map, entities, initiallyEnabled = true) {
+  const overlays = new Map(entities.map((entity) => {
+    const [fill, line] = historicalLayerIds(entity.id)
+    return [fill, { fill, line, style: entity.style }]
+  }))
+  let hovered = null
+  let enabled = initiallyEnabled
+
+  function setHovered(next) {
+    if (hovered === next) return
+    if (hovered) {
+      if (map.getLayer(hovered.fill)) map.setPaintProperty(hovered.fill, 'fill-opacity', hovered.style.fillOpacity)
+      if (map.getLayer(hovered.line)) map.setPaintProperty(hovered.line, 'line-width', hovered.style.lineWidth)
+    }
+    hovered = next
+    if (hovered) {
+      map.setPaintProperty(hovered.fill, 'fill-opacity', Math.min(1, hovered.style.fillOpacity + 0.12))
+      if (map.getLayer(hovered.line)) map.setPaintProperty(hovered.line, 'line-width', hovered.style.lineWidth + 0.6)
+    }
+  }
+
+  function onMouseMove(event) {
+    if (!enabled) return
+    const layers = [...overlays.keys()].filter((id) => map.getLayer(id))
+    const feature = layers.length ? map.queryRenderedFeatures(event.point, { layers })[0] : null
+    setHovered(feature ? overlays.get(feature.layer.id) : null)
+  }
+
+  const clear = () => setHovered(null)
+  map.on('mousemove', onMouseMove)
+  map.on('movestart', clear)
+  map.getCanvas().addEventListener('mouseleave', clear)
+
+  return {
+    setEnabled(value) {
+      enabled = value
+      if (!enabled) clear()
+    },
+    remove() {
+      clear()
+      map.off('mousemove', onMouseMove)
+      map.off('movestart', clear)
+      map.getCanvas().removeEventListener('mouseleave', clear)
+    },
+  }
+}

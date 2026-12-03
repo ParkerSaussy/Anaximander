@@ -11,7 +11,7 @@ import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import { LayerToggleControl } from './layerToggleControl'
 import { EmpireOverlayMenuControl } from './empireOverlayMenuControl'
 import { DrawModeControl } from './DrawModeControl'
-import { buildHistoricalSourcesAndLayers, historicalLayerIds } from './historicalOverlayStyle'
+import { buildHistoricalSourcesAndLayers, enableHistoricalHover, historicalLayerIds } from './historicalOverlayStyle'
 import { HISTORICAL_ENTITIES } from '../data/historicalEntities'
 import cities from '../data/cities.json'
 import { citiesToGeoJSON } from '../data/cities'
@@ -213,6 +213,8 @@ function MapView({
   const [isDrawMode, setIsDrawMode] = useState(false)
 
   useEffect(() => {
+    let historicalHover = null
+    let isDrawing = false
     const instance = new MapLibreMap({
       container: containerRef.current,
       style,
@@ -265,13 +267,20 @@ function MapView({
       ),
       'top-right',
     )
-    const drawControl = new DrawModeControl({ onToggle: setIsDrawMode })
+    const drawControl = new DrawModeControl({
+      onToggle: (active) => {
+        isDrawing = active
+        historicalHover?.setEnabled(!active)
+        setIsDrawMode(active)
+      },
+    })
     drawControlRef.current = drawControl
     instance.addControl(drawControl, 'top-right')
     instance.addControl(new ScaleControl(), 'bottom-left')
     instance.addControl(new AttributionControl({ compact: true }))
 
     instance.on('load', () => {
+      historicalHover = enableHistoricalHover(instance, HISTORICAL_ENTITIES, !isDrawing)
       // Collapse the attribution control to its small icon on load; by
       // default it opens expanded even with `compact: true` (that option
       // only forces the compact *pill* styling, not a closed initial
@@ -288,6 +297,7 @@ function MapView({
     mapRef.current = instance
 
     return () => {
+      historicalHover?.remove()
       instance.remove()
       mapRef.current = null
       drawControlRef.current = null

@@ -34,7 +34,8 @@ The map currently supports:
 - **One historical overlay so far**: the Achaemenid (Persian) Empire at its
   approximate extent around 500 BCE, shown as a filled, labeled region with
   a dashed border (dashed to flag that the underlying data marks this
-  boundary as approximate, not precise).
+  boundary as approximate, not precise). Hovering over a visible historical
+  boundary subtly highlights it.
 - A **"Historical Empires" dropdown menu** with one checkable item per
   entity, generated from a small metadata index rather than hand-written
   per entity — see "Adding a new historical entity" below.
