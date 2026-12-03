@@ -33,10 +33,25 @@ The map currently supports:
   approximate extent around 500 BCE, shown as a filled, labeled region with
   a dashed border (dashed to flag that the underlying data marks this
   boundary as approximate, not precise).
-- A reusable toggle-button control (hover label, keyboard-accessible,
-  visually consistent styling) that powers both the modern and historical
-  overlays, so adding another historical entity means adding a source/layer
-  and a new toggle instance — not new UI plumbing.
+- A **"Historical Empires" dropdown menu** with one checkable item per
+  entity, generated from a small metadata index rather than hand-written
+  per entity — see "Adding a new historical entity" below.
+
+## Adding a new historical entity
+
+Adding another empire/city/polity to the map takes two steps, no other
+file needs to change:
+
+1. Add its GeoJSON geometry file to [public/data/](./public/data/).
+2. Add one entry to
+   [src/data/historicalEntities.js](./src/data/historicalEntities.js) —
+   name, approximate year, colors, and source/license — pointing at that
+   file.
+
+[src/components/historicalOverlayStyle.js](./src/components/historicalOverlayStyle.js)
+generates the matching MapLibre source and fill/line/label layers, and
+`MapView.jsx` generates the dropdown's checkbox, for every entry in that
+index automatically.
 
 ## Roadmap
 
@@ -78,9 +93,16 @@ npm run preview  # preview a production build locally
   an overlay slot (`children`, optionally a render-prop that receives the
   live MapLibre `Map` instance) for composing arbitrary React content on top
   of the map.
+- [src/data/historicalEntities.js](./src/data/historicalEntities.js) — the
+  metadata index for historical overlays (see "Adding a new historical
+  entity" above).
+- [src/components/historicalOverlayStyle.js](./src/components/historicalOverlayStyle.js)
+  — generates MapLibre sources/layers from that index.
 - [src/components/layerToggleControl.js](./src/components/layerToggleControl.js)
   — a generic MapLibre control that shows/hides a given set of style layers;
-  reused for every on/off toggle button in the top-right corner.
+  powers the modern-borders toggle button.
+- [src/components/empireOverlayMenuControl.js](./src/components/empireOverlayMenuControl.js)
+  — the "Historical Empires" dropdown, with one checkable item per entity.
 - [public/data/](./public/data/) — bundled historical boundary data (GeoJSON)
   and its attribution/licensing notes.
 

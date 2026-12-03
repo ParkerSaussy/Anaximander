@@ -10,6 +10,8 @@ import 'maplibre-gl/dist/maplibre-gl.css'
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import { LayerToggleControl } from './layerToggleControl'
 import { EmpireOverlayMenuControl } from './empireOverlayMenuControl'
+import { buildHistoricalSourcesAndLayers, historicalLayerIds } from './historicalOverlayStyle'
+import { HISTORICAL_ENTITIES } from '../data/historicalEntities'
 import './MapView.css'
 
 // MapLibre loads its own worker script at runtime by constructing a URL
@@ -27,14 +29,11 @@ setWorkerUrl(maplibreWorkerUrl)
 // toggled on/off via its LayerToggleControl in the top-right corner.
 const COUNTRY_BORDER_LAYER_IDS = ['country-boundaries', 'country-labels']
 
-// Style layer ids for the Achaemenid Empire (c. 500 BCE) historical
-// boundary overlay — one checkable item in the "Historical Empires"
-// dropdown menu (see EmpireOverlayMenuControl) below.
-const HISTORICAL_ACHAEMENID_LAYER_IDS = [
-  'historical-achaemenid-fill',
-  'historical-achaemenid-line',
-  'historical-achaemenid-label',
-]
+// Sources/layers for every historical overlay listed in
+// src/data/historicalEntities.js — one checkable item per entity in the
+// "Historical Empires" dropdown menu (see EmpireOverlayMenuControl) below.
+const { sources: historicalSources, layers: historicalLayers } =
+  buildHistoricalSourcesAndLayers(HISTORICAL_ENTITIES)
 
 // Topographic basemap rendered client-side from raw elevation data (the
 // free, public-domain "Terrarium" DEM tiles), rather than from pre-rendered
@@ -64,14 +63,8 @@ const DEFAULT_STYLE = {
       type: 'vector',
       url: 'https://demotiles.maplibre.org/tiles/tiles.json',
     },
-    // Achaemenid Empire boundary, c. 500 BCE, from the community-maintained
-    // "historical-basemaps" project (GPLv3; see public/data/ATTRIBUTION.md).
-    'historical-achaemenid': {
-      type: 'geojson',
-      data: '/data/achaemenid-empire-bc500.geojson',
-      attribution:
-        'Historical boundaries (c. 500 BCE) &copy; <a href="https://github.com/aourednik/historical-basemaps">historical-basemaps</a> contributors (GPLv3)',
-    },
+    // One geojson source per entry in src/data/historicalEntities.js.
+    ...historicalSources,
   },
   layers: [
     {
@@ -115,48 +108,9 @@ const DEFAULT_STYLE = {
         'hillshade-highlight-color': '#ffffff',
       },
     },
-    {
-      id: 'historical-achaemenid-fill',
-      type: 'fill',
-      source: 'historical-achaemenid',
-      paint: {
-        // Darker/more saturated bronze + higher opacity than the initial
-        // pass, which was hard to make out against the terrain basemap.
-        'fill-color': '#8a5a17',
-        'fill-opacity': 0.5,
-      },
-    },
-    {
-      id: 'historical-achaemenid-line',
-      type: 'line',
-      source: 'historical-achaemenid',
-      paint: {
-        'line-color': '#5c3a0f',
-        'line-width': 2.2,
-        // Dashed to signal an approximate historical boundary, matching
-        // this feature's BORDERPRECISION: 1 ("approximate") in the source
-        // dataset, as opposed to the solid modern-border lines above.
-        'line-dasharray': [2, 1.5],
-      },
-    },
-    {
-      id: 'historical-achaemenid-label',
-      type: 'symbol',
-      source: 'historical-achaemenid',
-      layout: {
-        // MapLibre places one label per (multi)polygon feature at its
-        // visual center by default, so this renders inside the shape.
-        'text-field': ['get', 'NAME'],
-        'text-font': ['Open Sans Semibold'],
-        'text-size': ['interpolate', ['linear'], ['zoom'], 2, 12, 5, 16, 8, 20],
-        'text-max-width': 8,
-      },
-      paint: {
-        'text-color': '#4a2e0c',
-        'text-halo-color': 'rgba(255, 255, 255, 0.85)',
-        'text-halo-width': 1.4,
-      },
-    },
+    // Fill/line/label layers for every entry in
+    // src/data/historicalEntities.js (see historicalOverlayStyle.js).
+    ...historicalLayers,
     {
       id: 'country-boundaries',
       type: 'line',
@@ -248,13 +202,14 @@ function MapView({
       'top-right',
     )
     instance.addControl(
-      new EmpireOverlayMenuControl([
-        {
-          id: 'achaemenid',
-          label: 'Achaemenid Empire (c. 500 BCE)',
-          layerIds: HISTORICAL_ACHAEMENID_LAYER_IDS,
-        },
-      ]),
+      new EmpireOverlayMenuControl(
+        HISTORICAL_ENTITIES.map((entity) => ({
+          id: entity.id,
+          label: `${entity.name} (${entity.yearLabel})`,
+          layerIds: historicalLayerIds(entity.id),
+          initiallyVisible: entity.initiallyVisible,
+        })),
+      ),
       'top-right',
     )
     instance.addControl(new ScaleControl(), 'bottom-left')
