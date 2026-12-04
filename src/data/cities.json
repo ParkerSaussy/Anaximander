@@ -734,5 +734,93 @@
     "long": 35.0818,
     "size": 2,
     "founded": null
+  },
+  {
+    "name": "Messina",
+    "description": "Messina is a city in Sicily, Italy, known for its strategic location and historical significance as a port city.",
+    "lat": 38.1938,
+    "long": 15.554,
+    "size": 2,
+    "founded": null
+  },
+  {
+    "name": "Neapolis",
+    "description": "Neapolis was an ancient city located in present-day Naples, Italy, known for its strategic coastal location and cultural significance.",
+    "lat": 40.8518,
+    "long": 14.2681,
+    "size": 3,
+    "founded": "6th century BCE"
+  },
+  {
+    "name": "Byblos",
+    "description": "Byblos is an ancient city in present-day Lebanon, known for its historical significance and as one of the oldest continuously inhabited cities in the world.",
+    "lat": 34.1234,
+    "long": 35.6512,
+    "size": 3,
+    "founded": "5000 BCE - 3000 BCE"
+  },
+  {
+    "name": "Tyre",
+    "description": "Tyre is an ancient city in present-day Lebanon, known for its historical significance and as a major Phoenician port.",
+    "lat": 33.2704,
+    "long": 35.2034,
+    "size": 3,
+    "founded": "2750 BCE - 2500 BCE"
+  },
+  {
+    "name": "Sidon",
+    "description": "Sidon is an ancient city in present-day Lebanon, known for its historical significance and as a major Phoenician port.",
+    "lat": 33.5604,
+    "long": 35.3729,
+    "size": 3,
+    "founded": "4000 BCE - 3000 BCE"
+  },
+  {
+    "name": "Beirut",
+    "description": "Beirut is the capital and largest city of Lebanon, known for its historical significance and as a major cultural and economic center.",
+    "lat": 33.8938,
+    "long": 35.5018,
+    "size": 3,
+    "founded": "3000 BCE - 2000 BCE"
+  },
+  {
+    "name": "Medina",
+    "description": "Medina is a city in present-day Saudi Arabia, known for its historical and religious significance in Islam.",
+    "lat": 24.5247,
+    "long": 39.5692,
+    "size": 3,
+    "founded": "622 CE"
+  },
+  {
+    "name": "Muscat",
+    "description": "Muscat is the capital and largest city of Oman, known for its historical significance and as a major port city.",
+    "lat": 23.588,
+    "long": 58.3829,
+    "size": 3,
+    "founded": "1st century CE"
+  },
+  {
+    "name": "Oran",
+    "description": "Oran is a city in present-day Algeria, known for its historical significance and as a major port city.",
+    "lat": 35.6971,
+    "long": -0.6308,
+    "size": 2,
+    "founded": "10th century CE"
+  },
+  {
+    "name": "Napata",
+    "description": "Napata was an ancient city located in present-day Sudan, known for its historical significance as a center of the Kingdom of Kush.",
+    "lat": 18.5556,
+    "long": 31.8333,
+    "size": 3,
+    "founded": "1000 BCE"
+  },
+  {
+    "name": "Meroë",
+    "description": "Meroë was an ancient city located in present-day Sudan, known for its historical significance as a center of the Kingdom of Kush.",
+    "lat": 16.9375,
+    "long": 33.7492,
+    "size": 3,
+    "founded": "800 BCE"
   }
 ]
