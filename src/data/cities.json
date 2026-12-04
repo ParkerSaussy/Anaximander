@@ -177,7 +177,7 @@
   {
     "name": "Alesia",
     "coordinates": [4.3833, 47.3833],
-    "size": 2
+    "size": 3
   },
   {
     "name": "Dal Riàta",
@@ -317,6 +317,51 @@
   {
     "name": "Chaco Canyon",
     "coordinates": [-106.057, 36.057],
+    "size": 2
+  },
+  {
+    "name": "Mesa Verde",
+    "coordinates": [-108.4618, 37.2309],
+    "size": 2
+  },
+  {
+    "name": "Volubilis",
+    "coordinates": [-5.537, 34.073],
+    "size": 1
+  },
+  {
+    "name": "Londinium",
+    "coordinates": [-0.1276, 51.5074],
+    "size": 3
+  },
+  {
+    "name": "Eboracum",
+    "coordinates": [-1.0827, 53.959],
+    "size": 2
+  },
+  {
+    "name": "Pompeii",
+    "coordinates": [14.4875, 40.7497],
+    "size": 2
+  },
+  {
+    "name": "Herculaneum",
+    "coordinates": [14.426, 40.8006],
+    "size": 1
+  },
+  {
+    "name": "Lutetia",
+    "coordinates": [2.3522, 48.8566],
+    "size": 3
+  },
+  {
+    "name": "Olbia",
+    "coordinates": [9.5167, 40.9167],
+    "size": 2
+  },
+  {
+    "name": "Caralis",
+    "coordinates": [9.1167, 39.2167],
     "size": 2
   }
 ]
