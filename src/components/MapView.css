@@ -18,6 +18,19 @@
   font-family: var(--sans);
 }
 
+.city-popup .maplibregl-popup-content {
+  padding: 8px 28px 8px 10px;
+  color: #1a1a1a;
+  font-size: 13px;
+}
+
+.city-popup .maplibregl-popup-close-button {
+  padding: 0 7px;
+  color: #1a1a1a;
+  font: inherit;
+  font-size: 18px;
+}
+
 /* Sits above the map canvas so overlay content can be composed on top of
    it. Pointer events pass through to the map by default; individual
    overlay children opt back in so the map stays pannable/zoomable. */

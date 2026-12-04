@@ -4,6 +4,7 @@ import {
   NavigationControl,
   ScaleControl,
   AttributionControl,
+  Popup,
   setWorkerUrl,
 } from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
@@ -11,6 +12,7 @@ import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import { LayerToggleControl } from './layerToggleControl'
 import { EmpireOverlayMenuControl } from './empireOverlayMenuControl'
 import { DrawModeControl } from './DrawModeControl'
+import { enableCityInteractions } from './cityInteractions'
 import { buildHistoricalSourcesAndLayers, enableHistoricalHover, historicalLayerIds } from './historicalOverlayStyle'
 import { HISTORICAL_ENTITIES } from '../data/historicalEntities'
 import cities from '../data/cities.json'
@@ -69,6 +71,7 @@ const DEFAULT_STYLE = {
     },
     cities: {
       type: 'geojson',
+      generateId: true,
       data: citiesToGeoJSON(cities),
     },
     // One geojson source per entry in src/data/historicalEntities.js.
@@ -214,7 +217,9 @@ function MapView({
 
   useEffect(() => {
     let historicalHover = null
+    let cityInteractions = null
     let isDrawing = false
+    let citiesVisible = true
     const instance = new MapLibreMap({
       container: containerRef.current,
       style,
@@ -248,6 +253,10 @@ function MapView({
         iconClassName: 'city-ctrl',
         onAriaLabel: 'Hide cities',
         offAriaLabel: 'Show cities',
+        onVisibilityChange: (visible) => {
+          citiesVisible = visible
+          cityInteractions?.setEnabled(visible && !isDrawing)
+        },
         iconSvg:
           '<svg viewBox="0 0 20 20" width="16" height="16" focusable="false" aria-hidden="true">' +
           '<circle cx="10" cy="10" r="5" fill="none" stroke="currentColor" stroke-width="1.6" />' +
@@ -271,6 +280,7 @@ function MapView({
       onToggle: (active) => {
         isDrawing = active
         historicalHover?.setEnabled(!active)
+        cityInteractions?.setEnabled(citiesVisible && !active)
         setIsDrawMode(active)
       },
     })
@@ -281,6 +291,10 @@ function MapView({
 
     instance.on('load', () => {
       historicalHover = enableHistoricalHover(instance, HISTORICAL_ENTITIES, !isDrawing)
+      if (instance.getLayer('city-circles')) {
+        const popup = new Popup({ closeOnClick: false, offset: 12, className: 'city-popup' })
+        cityInteractions = enableCityInteractions(instance, popup, citiesVisible && !isDrawing)
+      }
       // Collapse the attribution control to its small icon on load; by
       // default it opens expanded even with `compact: true` (that option
       // only forces the compact *pill* styling, not a closed initial
@@ -298,6 +312,7 @@ function MapView({
 
     return () => {
       historicalHover?.remove()
+      cityInteractions?.remove()
       instance.remove()
       mapRef.current = null
       drawControlRef.current = null

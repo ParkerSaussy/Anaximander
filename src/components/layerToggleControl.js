@@ -19,6 +19,7 @@ export class LayerToggleControl {
       iconClassName,
       onAriaLabel,
       offAriaLabel,
+      onVisibilityChange,
     } = {},
   ) {
     this._layerIds = layerIds
@@ -28,6 +29,7 @@ export class LayerToggleControl {
     this._iconClassName = iconClassName
     this._onAriaLabel = onAriaLabel
     this._offAriaLabel = offAriaLabel
+    this._onVisibilityChange = onVisibilityChange
     this._onClick = this._onClick.bind(this)
   }
 
@@ -57,6 +59,7 @@ export class LayerToggleControl {
 
     if (map.isStyleLoaded()) {
       this._applyVisibility()
+      this._onVisibilityChange?.(this._visible)
     } else {
       map.once('load', () => this._applyVisibility())
     }
