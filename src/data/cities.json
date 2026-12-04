@@ -822,5 +822,85 @@
     "long": 33.7492,
     "size": 3,
     "founded": "800 BCE"
+  },
+  {
+    "name": "Xi'an",
+    "description": "Xi'an is an ancient city in present-day China, known for its historical significance and as the starting point of the Silk Road.",
+    "lat": 34.3416,
+    "long": 108.9398,
+    "size": 3,
+    "founded": "11th century BCE"
+  },
+  {
+    "name": "Luoyang",
+    "description": "Luoyang is an ancient city in present-day China, known for its historical significance and as a major cultural center.",
+    "lat": 34.6197,
+    "long": 112.454,
+    "size": 3,
+    "founded": "11th century BCE"
+  },
+  {
+    "name": "Argos",
+    "description": "Argos is an ancient city in present-day Greece, known for its historical significance and as a major center in Mycenaean civilization.",
+    "lat": 37.6386,
+    "long": 22.7258,
+    "size": 2,
+    "founded": "3rd millennium BCE"
+  },
+  {
+    "name": "Corinth",
+    "description": "Corinth is an ancient city in present-day Greece, known for its historical significance and as a major center in classical antiquity.",
+    "lat": 37.9408,
+    "long": 22.9322,
+    "size": 2,
+    "founded": "8th century BCE"
+  },
+  {
+    "name": "Mycenae",
+    "description": "Mycenae is an ancient city in present-day Greece, known for its historical significance and as a major center in Mycenaean civilization.",
+    "lat": 37.7281,
+    "long": 22.754,
+    "size": 3,
+    "founded": "16th century BCE"
+  },
+  {
+    "name": "Ephesus",
+    "description": "Ephesus is an ancient city in present-day Turkey, known for its historical significance and as a major center in classical antiquity.",
+    "lat": 37.9391,
+    "long": 27.341,
+    "size": 3,
+    "founded": "10th century BCE"
+  },
+  {
+    "name": "Smyrna",
+    "description": "Smyrna is an ancient city in present-day Turkey, known for its historical significance and as a major center in classical antiquity.",
+    "lat": 38.4237,
+    "long": 27.1428,
+    "size": 3,
+    "founded": "3rd millennium BCE"
+  },
+  {
+    "name": "Naxos",
+    "description": "Naxos is an ancient city in present-day Greece, known for its historical significance and as a major center in classical antiquity.",
+    "lat": 37.105,
+    "long": 25.376,
+    "size": 2,
+    "founded": "3rd millennium BCE"
+  },
+  {
+    "name": "Stageira",
+    "description": "Stageira is an ancient city in present-day Greece, known for its historical significance and as the birthplace of Aristotle.",
+    "lat": 40.6167,
+    "long": 23.75,
+    "size": 2,
+    "founded": "7th century BCE"
+  },
+  {
+    "name": "Ancona",
+    "description": "Ancona is an ancient city in present-day Italy, known for its historical significance and as a major port in the Adriatic Sea.",
+    "lat": 43.6158,
+    "long": 13.5189,
+    "size": 2,
+    "founded": "4th century BCE"
   }
 ]
