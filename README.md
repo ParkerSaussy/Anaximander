@@ -67,7 +67,8 @@ index automatically.
 ## Adding a city
 
 Add a record to [src/data/cities.json](./src/data/cities.json) with a name,
-numeric `lat` and `long` fields in degrees, and an integer `size` from 1 to 5.
+a brief historical `description`, numeric `lat` and `long` fields in degrees,
+and an integer `size` from 1 to 5.
 The size controls the circle's radius, from 1.8 to 9 pixels. City
 locations are approximate; verify coordinates against your sources.
 

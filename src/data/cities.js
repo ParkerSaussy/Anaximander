@@ -1,6 +1,7 @@
 /**
  * @typedef {object} City
  * @property {string} name
+ * @property {string} description Brief historical summary.
  * @property {number} lat Latitude in degrees.
  * @property {number} long Longitude in degrees.
  * @property {1 | 2 | 3 | 4 | 5} size Marker size.
