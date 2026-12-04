@@ -902,5 +902,77 @@
     "long": 13.5189,
     "size": 2,
     "founded": "4th century BCE"
+  },
+  {
+    "name": "Bibracte",
+    "description": "Bibracte is an ancient city in present-day France, known for its historical significance and as a major center in Gallic civilization.",
+    "lat": 46.9833,
+    "long": 4.1167,
+    "size": 2,
+    "founded": "1st millennium BCE"
+  },
+  {
+    "name": "Burdigala",
+    "description": "Burdigala is an ancient city in present-day France, known for its historical significance and as a major center in Gallic civilization.",
+    "lat": 44.8378,
+    "long": -0.5792,
+    "size": 3,
+    "founded": "1st millennium BCE"
+  },
+  {
+    "name": "Corduba",
+    "description": "Corduba is an ancient city in present-day Spain, known for its historical significance and as a major center in Roman Hispania.",
+    "lat": 37.8882,
+    "long": -4.7794,
+    "size": 3,
+    "founded": "2nd century BCE"
+  },
+  {
+    "name": "Tarraco",
+    "description": "Tarraco is an ancient city in present-day Spain, known for its historical significance and as a major center in Roman Hispania.",
+    "lat": 41.1167,
+    "long": 1.25,
+    "size": 3,
+    "founded": "3rd century BCE"
+  },
+  {
+    "name": "Emerita Augusta",
+    "description": "Emerita Augusta is an ancient city in present-day Spain, known for its historical significance and as a major center in Roman Hispania.",
+    "lat": 38.9167,
+    "long": -6.3333,
+    "size": 2,
+    "founded": "25 BCE"
+  },
+  {
+    "name": "Aleria",
+    "description": "Aleria is an ancient city in present-day Corsica, known for its historical significance and as a major center in Corsican history.",
+    "lat": 42.0333,
+    "long": 9.3667,
+    "size": 1,
+    "founded": "1st millennium BCE"
+  },
+  {
+    "name": "Beneventum",
+    "description": "Beneventum is an ancient city in present-day Italy, known for its historical significance and as a major center in Roman Campania.",
+    "lat": 41.1292,
+    "long": 14.7828,
+    "size": 2,
+    "founded": "3rd century BCE"
+  },
+  {
+    "name": "Capua",
+    "description": "Capua is an ancient city in present-day Italy, known for its historical significance and as a major center in Roman Campania.",
+    "lat": 41.0833,
+    "long": 14.2333,
+    "size": 2,
+    "founded": "6th century BCE"
+  },
+  {
+    "name": "Utica",
+    "description": "Utica is an ancient city in present-day Tunisia, known for its historical significance and as a major center in Phoenician and Roman North Africa.",
+    "lat": 37.2833,
+    "long": 9.8667,
+    "size": 3,
+    "founded": "9th century BCE"
   }
 ]
