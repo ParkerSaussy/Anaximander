@@ -141,7 +141,7 @@
     "lat": 33.5138,
     "long": 36.291,
     "size": 3,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Jerusalem",
@@ -197,7 +197,7 @@
     "lat": 21.4225,
     "long": 39.8262,
     "size": 4,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Tenochtitlan",
@@ -357,7 +357,7 @@
     "lat": 36.9178,
     "long": 34.8928,
     "size": 2,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Ancyra",
@@ -365,7 +365,7 @@
     "lat": 39.9334,
     "long": 32.8597,
     "size": 3,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Croton",
@@ -381,7 +381,7 @@
     "lat": 36.8667,
     "long": 7.7667,
     "size": 3,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Sardica",
@@ -389,7 +389,7 @@
     "lat": 42.6975,
     "long": 23.3238,
     "size": 2,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Adrianople",
@@ -437,7 +437,7 @@
     "lat": 44.4184,
     "long": 12.2035,
     "size": 3,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Mediolanum",
@@ -485,7 +485,7 @@
     "lat": 38.8,
     "long": 22.5333,
     "size": 2,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Thessalonica",
@@ -637,7 +637,7 @@
     "lat": -7.5667,
     "long": 112.2333,
     "size": 3,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Gobekli Tepe",
@@ -685,7 +685,7 @@
     "lat": 51.8897,
     "long": 0.904,
     "size": 2,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Cyrene",
@@ -701,7 +701,7 @@
     "lat": 30.3285,
     "long": 35.4444,
     "size": 2,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Palmyra",
@@ -709,7 +709,7 @@
     "lat": 34.5486,
     "long": 38.2769,
     "size": 3,
-    "founded": "unknown"
+    "founded": null
   },
   {
     "name": "Kaminaljuyu",
@@ -733,6 +733,6 @@
     "lat": 32.9236,
     "long": 35.0818,
     "size": 2,
-    "founded": "unknown"
+    "founded": null
   }
 ]

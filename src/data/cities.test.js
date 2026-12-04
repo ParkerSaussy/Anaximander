@@ -13,6 +13,11 @@ test('converts city records to GeoJSON points, preserving size and coordinate or
   })
 })
 
+test('preserves null for an unknown founding date', () => {
+  const [feature] = citiesToGeoJSON([{ name: 'Damascus', description: 'An ancient city.', founded: null, lat: 33.5, long: 36.3, size: 1 }]).features
+  assert.equal(feature.properties.founded, null)
+})
+
 test('rejects invalid names, coordinates and marker sizes', () => {
   const city = { name: 'Rome', description: 'An ancient city.', founded: '800 BCE - 701 BCE', lat: 41.9028, long: 12.4964, size: 1 }
   for (const invalid of [
@@ -20,6 +25,7 @@ test('rejects invalid names, coordinates and marker sizes', () => {
     { ...city, description: '' },
     { ...city, description: undefined },
     { ...city, founded: '' },
+    { ...city, founded: ' ' },
     { ...city, founded: undefined },
     { ...city, long: 181 },
     { ...city, lat: -91 },

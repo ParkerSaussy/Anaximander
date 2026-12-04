@@ -72,10 +72,10 @@ a brief historical `description`, a `founded` date, numeric `lat` and `long`
 fields in degrees, and an integer `size` from 1 to 5. Express founding dates
 as a year (for example, `331 BCE`), an approximate range in chronological
 order (for example, `800 BCE - 701 BCE`), a century (for example,
-`12th century BCE`), or `unknown`. A range or century represents an estimate,
+`12th century BCE`), or JSON `null` when unknown. A range or century represents an estimate,
 not an exact founding date. For archaeological sites and regions rather than
 individual cities, dates may describe early occupation or construction;
-natural features without a meaningful founding date are marked `unknown`.
+natural features without a meaningful founding date are marked `null`.
 The size controls the circle's radius, from 1.8 to 9 pixels. City
 locations are approximate; verify coordinates against your sources.
 

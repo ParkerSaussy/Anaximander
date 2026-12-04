@@ -52,12 +52,17 @@ test('city interactions show a pointer and a closable popup, and stop when disab
   handlers['click:city-circles'](romeClick)
   assert.equal(popup.isOpen(), true)
   const ctesiphonClick = {
-    features: [{ id: 1, geometry: { coordinates: [44.575, 33.093] }, properties: { name: 'Ctesiphon', founded: 'unknown', description: 'A Persian capital.' } }],
+    features: [{ id: 1, geometry: { coordinates: [44.575, 33.093] }, properties: { name: 'Ctesiphon', founded: null, description: 'A Persian capital.' } }],
     lngLat: { lng: 44.575 },
   }
   handlers['click:city-circles'](ctesiphonClick)
   assert.equal(popup.isOpen(), true)
   assert.equal(popup.content.children[0].textContent, 'Ctesiphon')
+  assert.equal(popup.content.children.length, 2)
+  assert.equal(popup.content.children[1].textContent, 'A Persian capital.')
+  delete ctesiphonClick.features[0].properties.founded
+  popup.remove()
+  handlers['click:city-circles'](ctesiphonClick)
   assert.equal(popup.content.children.length, 2)
   assert.equal(popup.content.children[1].textContent, 'A Persian capital.')
   popup.remove()
@@ -72,7 +77,7 @@ test('city interactions show a pointer and a closable popup, and stop when disab
   handlers['mouseenter:city-circles']()
   interactions.setEnabled(false)
   assert.equal(canvas.style.cursor, '')
-  assert.equal(popup.removed, 3)
+  assert.equal(popup.removed, 4)
   handlers['mouseenter:city-circles']()
   handlers['click:city-circles']({ features: [] })
   assert.equal(canvas.style.cursor, '')
@@ -81,7 +86,7 @@ test('city interactions show a pointer and a closable popup, and stop when disab
   assert.equal(canvas.style.cursor, 'pointer')
   interactions.remove()
   assert.equal(canvas.style.cursor, '')
-  assert.equal(popup.removed, 4)
+  assert.equal(popup.removed, 5)
   assert.deepEqual(handlers, {})
 })
 
