@@ -523,5 +523,124 @@
     "lat": 35.7806,
     "long": -5.3667,
     "size": 3
+  },
+  {
+    "name": "Dyrhachium",
+    "description": "Dyrhachium, now Durrës in Albania, was an ancient city on the Adriatic coast. It was an important port and trading center under Roman rule.",
+    "lat": 41.3231,
+    "long": 19.4414,
+    "size": 3
+  },
+  {
+    "name": "Salonae",
+    "description": "Salonae, now Solin in Croatia, was an ancient city and the capital of the Roman province of Dalmatia. It was an important administrative and commercial center.",
+    "lat": 43.5333,
+    "long": 16.4833,
+    "size": 2
+  },
+  {
+    "name": "Artaxata",
+    "description": "Artaxata, now Artashat in Armenia, was an ancient city founded by King Artaxias I. It served as a major political and economic center in the region.",
+    "lat": 39.9500,
+    "long": 44.9500,
+    "size": 3
+  },
+  {
+    "name": "Teotihuacan",
+    "description": "Teotihuacan was an ancient Mesoamerican city located in the Basin of Mexico. It is known for its large pyramidal structures and complex urban layout.",
+    "lat": 19.6925,
+    "long": -98.8433,
+    "size": 3
+  },
+  {
+    "name": "Trowulan",
+    "description": "Trowulan was an ancient city in Java, Indonesia, and the capital of the Majapahit Empire. It was a major political and economic center with extensive urban infrastructure.",
+    "lat": -7.5667,
+    "long": 112.2333,
+    "size": 3
+  },
+  {
+    "name": "Gobekli Tepe",
+    "description": "Gobekli Tepe is an archaeological site in southeastern Turkey, dating back to the Pre-Pottery Neolithic period. It is known for its massive stone pillars and early ceremonial structures.",
+    "lat": 37.2231,
+    "long": 38.9226,
+    "size": 2
+  },
+  {
+    "name": "Nineveh",
+    "description": "Nineveh was an ancient Assyrian city located on the eastern bank of the Tigris River in present-day Iraq. It served as the capital of the Neo-Assyrian Empire and was known for its impressive walls and palaces.",
+    "lat": 36.3500,
+    "long": 43.1500,
+    "size": 3
+  },
+  {
+    "name": "Ur",
+    "description": "Ur was an important Sumerian city-state in ancient Mesopotamia, located in present-day Iraq. It was known for its ziggurat and as a major center of trade and culture.",
+    "lat": 30.9631,
+    "long": 46.1033,
+    "size": 3
+  },
+  {
+    "name": "Colonia Agrippina",
+    "description": "Colonia Agrippina, now Cologne in Germany, was a Roman city founded by Agrippina the Younger. It became an important administrative and commercial center in the Roman province of Germania Inferior.",
+    "lat": 50.9375,
+    "long": 6.9603,
+    "size": 2
+  },
+  {
+    "name": "Lugidunum",
+    "description": "Lugidunum, now Lyon in France, was an important Roman city and a major center of trade and administration in the Roman province of Gallia Lugdunensis.",
+    "lat": 45.7640,
+    "long": 4.8357,
+    "size": 2
+  },
+  {
+    "name": "Camulodunum",
+    "description": "Camulodunum, now Colchester in England, was an important Roman city and the first capital of Roman Britain. It was known for its military and administrative significance.",
+    "lat": 51.8897,
+    "long": 0.9040,
+    "size": 2
+  },
+  {
+    "name": "Cyrene",
+    "description": "Cyrene was an ancient Greek and later Roman city near present-day Shahhat, Libya. It was known for its intellectual and cultural achievements, as well as its strategic location.",
+    "lat": 32.8275,
+    "long": 21.8558,
+    "size": 3
+  },
+  {
+    "name": "Petra",
+    "description": "Petra was an ancient city in present-day Jordan, famous for its rock-cut architecture and water conduit system. It was the capital of the Nabataean Kingdom and an important trading hub.",
+    "lat": 30.3285,
+    "long": 35.4444,
+    "size": 2
+  },
+  {
+    "name": "Palmyra",
+    "description": "Palmyra was an ancient city in present-day Syria, known for its monumental architecture and as a major trading hub in the Roman Empire.",
+    "lat": 34.5486,
+    "long": 38.2769,
+    "size": 3
+  },
+  {
+    "name": "Kaminaljuyu",
+    "description": "Kaminaljuyu was a pre-Columbian city in the Valley of Guatemala, known for its impressive ceremonial architecture and as a major center of the Maya civilization.",
+    "lat": 14.6349,
+    "long": -90.5228,
+    "size": 3
+  },
+  {
+    "name": "Antioch",
+    "description": "Antioch was an ancient city located near the Orontes River in present-day Turkey. It was a major center of Hellenistic culture and later an important city in the Roman and Byzantine Empires.",
+    "lat": 36.2021,
+    "long": 36.1600,
+    "size": 3
+  },
+  {
+    "name": "Acre",
+    "description": "Acre was an ancient city located in present-day Israel, known for its strategic coastal location and as a major port in various historical periods.",
+    "lat": 32.9236,
+    "long": 35.0818,
+    "size": 2
   }
 ]
