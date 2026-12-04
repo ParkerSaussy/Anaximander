@@ -292,7 +292,12 @@ function MapView({
     instance.on('load', () => {
       historicalHover = enableHistoricalHover(instance, HISTORICAL_ENTITIES, !isDrawing)
       if (instance.getLayer('city-circles')) {
-        const popup = new Popup({ closeOnClick: false, offset: 12, className: 'city-popup' })
+        const popup = new Popup({
+          closeOnClick: false,
+          offset: 12,
+          className: 'city-popup',
+          maxWidth: 'min(300px, calc(100vw - 32px))',
+        })
         cityInteractions = enableCityInteractions(instance, popup, citiesVisible && !isDrawing)
       }
       // Collapse the attribution control to its small icon on load; by

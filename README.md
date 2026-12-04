@@ -31,7 +31,8 @@ The map currently supports:
   map.
 - **City markers and names**, initially visible and independently toggleable,
   currently including Rome and Ctesiphon. Click a city marker to open its
-  name in a popup; click the marker again or use the close button to dismiss it.
+  name and historical description in a popup; click the marker again or use
+  the close button to dismiss it.
 - **One historical overlay so far**: the Achaemenid (Persian) Empire at its
   approximate extent around 500 BCE, shown as a filled, labeled region with
   a dashed border (dashed to flag that the underlying data marks this

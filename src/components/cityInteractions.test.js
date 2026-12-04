@@ -2,9 +2,15 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { enableCityInteractions } from './cityInteractions.js'
 
+const document = {
+  createElement(tag) {
+    return { tag, children: [], append(...nodes) { this.children.push(...nodes) } }
+  },
+}
+
 test('city interactions show a pointer and a closable popup, and stop when disabled', () => {
   const handlers = {}
-  const canvas = { style: { cursor: '' } }
+  const canvas = { style: { cursor: '' }, ownerDocument: document }
   const map = {
     getCanvas: () => canvas,
     doubleClickZoom: { isEnabled: () => true, disable() {}, enable() {} },
@@ -16,7 +22,7 @@ test('city interactions show a pointer and a closable popup, and stop when disab
     open: false,
     isOpen() { return this.open },
     setLngLat(coordinates) { this.coordinates = coordinates; return this },
-    setText(text) { this.text = text; return this },
+    setDOMContent(content) { this.content = content; return this },
     addTo(target) { this.map = target; this.open = true; return this },
     remove() { this.removed += 1; this.open = false; return this },
   }
@@ -26,13 +32,16 @@ test('city interactions show a pointer and a closable popup, and stop when disab
 
   const coordinates = [12.5, 41.9]
   const romeClick = {
-    features: [{ id: 0, geometry: { coordinates }, properties: { name: 'Rome' } }],
+    features: [{ id: 0, geometry: { coordinates }, properties: { name: 'Rome', description: 'A <historic> city.' } }],
     lngLat: { lng: 372.5 },
   }
   handlers['click:city-circles'](romeClick)
   assert.deepEqual(popup.coordinates, [372.5, 41.9])
   assert.deepEqual(coordinates, [12.5, 41.9])
-  assert.equal(popup.text, 'Rome')
+  assert.equal(popup.content.children[0].tag, 'strong')
+  assert.equal(popup.content.children[0].textContent, 'Rome')
+  assert.equal(popup.content.children[1].tag, 'p')
+  assert.equal(popup.content.children[1].textContent, 'A <historic> city.')
   assert.equal(popup.map, map)
 
   handlers['click:city-circles'](romeClick)
@@ -40,18 +49,19 @@ test('city interactions show a pointer and a closable popup, and stop when disab
   handlers['click:city-circles'](romeClick)
   assert.equal(popup.isOpen(), true)
   const ctesiphonClick = {
-    features: [{ id: 1, geometry: { coordinates: [44.575, 33.093] }, properties: { name: 'Ctesiphon' } }],
+    features: [{ id: 1, geometry: { coordinates: [44.575, 33.093] }, properties: { name: 'Ctesiphon', description: 'A Persian capital.' } }],
     lngLat: { lng: 44.575 },
   }
   handlers['click:city-circles'](ctesiphonClick)
   assert.equal(popup.isOpen(), true)
-  assert.equal(popup.text, 'Ctesiphon')
+  assert.equal(popup.content.children[0].textContent, 'Ctesiphon')
+  assert.equal(popup.content.children[1].textContent, 'A Persian capital.')
   popup.remove()
   handlers['click:city-circles'](ctesiphonClick)
   assert.equal(popup.isOpen(), true)
   handlers['click:city-circles'](romeClick)
   assert.equal(popup.isOpen(), true)
-  assert.equal(popup.text, 'Rome')
+  assert.equal(popup.content.children[0].textContent, 'Rome')
 
   handlers['mouseleave:city-circles']()
   assert.equal(canvas.style.cursor, '')
@@ -75,7 +85,7 @@ test('city taps toggle the popup without zoom or duplicate clicks; drags do not 
   const handlers = {}
   let zoomEnabled = true
   const map = {
-    getCanvas: () => ({ style: { cursor: '' } }),
+    getCanvas: () => ({ style: { cursor: '' }, ownerDocument: document }),
     doubleClickZoom: {
       isEnabled: () => zoomEnabled,
       disable: () => { zoomEnabled = false },
@@ -88,12 +98,12 @@ test('city taps toggle the popup without zoom or duplicate clicks; drags do not 
     open: false,
     isOpen() { return this.open },
     setLngLat() { return this },
-    setText() { return this },
+    setDOMContent() { return this },
     addTo() { this.open = true; return this },
     remove() { this.open = false; return this },
   }
   const interactions = enableCityInteractions(map, popup)
-  const feature = { id: 0, geometry: { coordinates: [12.5, 41.9] }, properties: { name: 'Rome' } }
+  const feature = { id: 0, geometry: { coordinates: [12.5, 41.9] }, properties: { name: 'Rome', description: 'An ancient city.' } }
   const touchEvent = (time, count, point = { x: 20, y: 30 }) => ({
     features: [feature], point, lngLat: { lng: 12.5 },
     originalEvent: { timeStamp: time, touches: Array(count), cancelable: true, preventDefault() { this.prevented = true } },

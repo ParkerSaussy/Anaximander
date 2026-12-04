@@ -39,7 +39,16 @@ export function enableCityInteractions(map, popup, initiallyEnabled = true) {
     while (Math.abs(lng - coordinates[0]) > 180) {
       coordinates[0] += lng > coordinates[0] ? 360 : -360
     }
-    popup.setLngLat(coordinates).setText(feature.properties.name).addTo(map)
+    const document = canvas.ownerDocument
+    const content = document.createElement('div')
+    const title = document.createElement('strong')
+    title.className = 'city-popup__title'
+    title.textContent = feature.properties.name
+    const description = document.createElement('p')
+    description.className = 'city-popup__description'
+    description.textContent = feature.properties.description
+    content.append(title, description)
+    popup.setLngLat(coordinates).setDOMContent(content).addTo(map)
   }
 
   function onClick(event) {

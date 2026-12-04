@@ -22,6 +22,18 @@
   padding: 8px 28px 8px 10px;
   color: #1a1a1a;
   font-size: 13px;
+  line-height: 1.4;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.city-popup__title {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.city-popup__description {
+  margin: 0;
 }
 
 .city-popup .maplibregl-popup-close-button {
