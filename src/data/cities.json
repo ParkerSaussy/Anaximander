@@ -2,7 +2,7 @@
   {
     "name": "Rome",
     "coordinates": [12.4964, 41.9028],
-    "size": 4
+    "size": 5
   },
   {
     "name": "Ctesiphon",
@@ -292,6 +292,31 @@
   {
     "name": "Caesarea",
     "coordinates": [34.8916, 32.5019],
+    "size": 2
+  },
+  {
+    "name": "Sparta",
+    "coordinates": [22.4306, 36.875],
+    "size": 3
+  },
+  {
+    "name": "Thermopylae",
+    "coordinates": [22.5333, 38.8],
+    "size": 2
+  },
+  {
+    "name": "Thessalonica",
+    "coordinates": [22.9444, 40.6401],
+    "size": 3
+  },
+  {
+    "name": "Delphi",
+    "coordinates": [22.501, 38.482],
+    "size": 2
+  },
+  {
+    "name": "Chaco Canyon",
+    "coordinates": [-106.057, 36.057],
     "size": 2
   }
 ]
