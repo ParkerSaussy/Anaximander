@@ -31,8 +31,8 @@ The map currently supports:
   map.
 - **City markers and names**, initially visible and independently toggleable,
   currently including Rome and Ctesiphon. Click a city marker to open its
-  name and historical description in a popup; click the marker again or use
-  the close button to dismiss it.
+  name, known founding date, and historical description in a popup; click
+  the marker again or use the close button to dismiss it.
 - **One historical overlay so far**: the Achaemenid (Persian) Empire at its
   approximate extent around 500 BCE, shown as a filled, labeled region with
   a dashed border (dashed to flag that the underlying data marks this
@@ -68,8 +68,14 @@ index automatically.
 ## Adding a city
 
 Add a record to [src/data/cities.json](./src/data/cities.json) with a name,
-a brief historical `description`, numeric `lat` and `long` fields in degrees,
-and an integer `size` from 1 to 5.
+a brief historical `description`, a `founded` date, numeric `lat` and `long`
+fields in degrees, and an integer `size` from 1 to 5. Express founding dates
+as a year (for example, `331 BCE`), an approximate range in chronological
+order (for example, `800 BCE - 701 BCE`), a century (for example,
+`12th century BCE`), or `unknown`. A range or century represents an estimate,
+not an exact founding date. For archaeological sites and regions rather than
+individual cities, dates may describe early occupation or construction;
+natural features without a meaningful founding date are marked `unknown`.
 The size controls the circle's radius, from 1.8 to 9 pixels. City
 locations are approximate; verify coordinates against your sources.
 
@@ -164,6 +170,56 @@ npm run preview  # preview a production build locally
 - **Favicon**: the "globe-alt" icon from
   [Heroicons](https://heroicons.com/) (MIT License), recolored to a dark
   navy.
+
+### City and site history
+
+The city descriptions and founding dates are brief historical summaries, not
+transcriptions. Dates may be traditional, approximate, or based on the earliest
+known settlement rather than the beginning of a later city. In particular,
+Göbekli Tepe's range dates its monumental structures, Mesa Verde's dates early
+Pueblo dwellings, and Constantinople's dates Constantine's development of an
+imperial capital at the earlier site of Byzantium. The following references
+were consulted for this data; they do not individually verify every record.
+Additional source review is needed for entries not covered below.
+
+- **UNESCO World Heritage Centre**: [Göbekli Tepe](https://whc.unesco.org/en/list/1572/),
+  [Mesa Verde](https://whc.unesco.org/en/list/27/),
+  [L'Anse aux Meadows](https://whc.unesco.org/en/list/4/),
+  [Cahokia Mounds](https://whc.unesco.org/en/list/198/),
+  [Timbuktu](https://whc.unesco.org/en/list/119/), and
+  [Teotihuacan](https://whc.unesco.org/en/list/414/).
+- **Encyclopaedia Britannica**: [Alexandria](https://www.britannica.com/place/Alexandria-Egypt/History),
+  [Aquileia](https://www.britannica.com/place/Aquileia),
+  [Baghdad](https://www.britannica.com/place/Baghdad/History),
+  [Khartoum](https://www.britannica.com/place/Khartoum),
+  [Kyoto](https://www.britannica.com/place/Kyoto-Japan/History),
+  [Nineveh](https://www.britannica.com/place/Nineveh-ancient-city-Iraq),
+  [Persepolis](https://www.britannica.com/place/Persepolis),
+  [Rhodes](https://www.britannica.com/place/Rhodes-Greece),
+  [Teotihuacan](https://www.britannica.com/place/Teotihuacan), and
+  [Timbuktu](https://www.britannica.com/place/Timbuktu-Mali).
+- **Wikipedia** (including its cited references): [Artaxata](https://en.wikipedia.org/wiki/Artaxata),
+  [Camulodunum](https://en.wikipedia.org/wiki/Camulodunum),
+  [Carthago Nova](https://en.wikipedia.org/wiki/Cartagena,_Spain),
+  [Constantinople](https://en.wikipedia.org/wiki/Constantinople),
+  [Cuzco](https://en.wikipedia.org/wiki/Cusco),
+  [Dublin](https://en.wikipedia.org/wiki/Dublin),
+  [Dyrhachium](https://en.wikipedia.org/wiki/Durr%C3%ABs),
+  [Gwynedd](https://en.wikipedia.org/wiki/Kingdom_of_Gwynedd),
+  [Karakorum](https://en.wikipedia.org/wiki/Karakorum),
+  [Knossos](https://en.wikipedia.org/wiki/Knossos),
+  [Londinium](https://en.wikipedia.org/wiki/Londinium),
+  [Lugdunum](https://en.wikipedia.org/wiki/Lugdunum),
+  [Lutetia](https://en.wikipedia.org/wiki/Lutetia),
+  [Mohenjo-daro](https://en.wikipedia.org/wiki/Mohenjo-daro),
+  [Reykjavik](https://en.wikipedia.org/wiki/Reykjav%C3%ADk),
+  [Salona](https://en.wikipedia.org/wiki/Salona),
+  [Samarkand](https://en.wikipedia.org/wiki/Samarkand),
+  [Timbuktu's history](https://en.wikipedia.org/wiki/History_of_Timbuktu),
+  [Trapezus](https://en.wikipedia.org/wiki/Trabzon),
+  [Troy](https://en.wikipedia.org/wiki/Troy),
+  [Ur](https://en.wikipedia.org/wiki/Ur), and
+  [Volubilis](https://en.wikipedia.org/wiki/Volubilis).
 
 As more historical entities are added, prefer sourcing them the same way
 (an open dataset where possible, with its license and attribution recorded

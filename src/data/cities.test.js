@@ -3,22 +3,24 @@ import assert from 'node:assert/strict'
 import { citiesToGeoJSON } from './cities.js'
 
 test('converts city records to GeoJSON points, preserving size and coordinate order', () => {
-  assert.deepEqual(citiesToGeoJSON([{ name: 'Rome', description: 'An ancient city.', lat: 41.9028, long: 12.4964, size: 5 }]), {
+  assert.deepEqual(citiesToGeoJSON([{ name: 'Rome', description: 'An ancient city.', founded: '800 BCE - 701 BCE', lat: 41.9028, long: 12.4964, size: 5 }]), {
     type: 'FeatureCollection',
     features: [{
       type: 'Feature',
-      properties: { name: 'Rome', description: 'An ancient city.', size: 5 },
+      properties: { name: 'Rome', description: 'An ancient city.', founded: '800 BCE - 701 BCE', size: 5 },
       geometry: { type: 'Point', coordinates: [12.4964, 41.9028] },
     }],
   })
 })
 
 test('rejects invalid names, coordinates and marker sizes', () => {
-  const city = { name: 'Rome', description: 'An ancient city.', lat: 41.9028, long: 12.4964, size: 1 }
+  const city = { name: 'Rome', description: 'An ancient city.', founded: '800 BCE - 701 BCE', lat: 41.9028, long: 12.4964, size: 1 }
   for (const invalid of [
     { ...city, name: ' ' },
     { ...city, description: '' },
     { ...city, description: undefined },
+    { ...city, founded: '' },
+    { ...city, founded: undefined },
     { ...city, long: 181 },
     { ...city, lat: -91 },
     { ...city, lat: undefined },

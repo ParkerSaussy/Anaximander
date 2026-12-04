@@ -44,10 +44,17 @@ export function enableCityInteractions(map, popup, initiallyEnabled = true) {
     const title = document.createElement('strong')
     title.className = 'city-popup__title'
     title.textContent = feature.properties.name
+    content.append(title)
+    if (feature.properties.founded !== 'unknown') {
+      const founded = document.createElement('p')
+      founded.className = 'city-popup__founded'
+      founded.textContent = `Founded ${feature.properties.founded}`
+      content.append(founded)
+    }
     const description = document.createElement('p')
     description.className = 'city-popup__description'
     description.textContent = feature.properties.description
-    content.append(title, description)
+    content.append(description)
     popup.setLngLat(coordinates).setDOMContent(content).addTo(map)
   }
 

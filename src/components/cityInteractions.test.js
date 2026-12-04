@@ -32,7 +32,7 @@ test('city interactions show a pointer and a closable popup, and stop when disab
 
   const coordinates = [12.5, 41.9]
   const romeClick = {
-    features: [{ id: 0, geometry: { coordinates }, properties: { name: 'Rome', description: 'A <historic> city.' } }],
+    features: [{ id: 0, geometry: { coordinates }, properties: { name: 'Rome', founded: '800 BCE - 701 BCE', description: 'A <historic> city.' } }],
     lngLat: { lng: 372.5 },
   }
   handlers['click:city-circles'](romeClick)
@@ -41,7 +41,10 @@ test('city interactions show a pointer and a closable popup, and stop when disab
   assert.equal(popup.content.children[0].tag, 'strong')
   assert.equal(popup.content.children[0].textContent, 'Rome')
   assert.equal(popup.content.children[1].tag, 'p')
-  assert.equal(popup.content.children[1].textContent, 'A <historic> city.')
+  assert.equal(popup.content.children[1].className, 'city-popup__founded')
+  assert.equal(popup.content.children[1].textContent, 'Founded 800 BCE - 701 BCE')
+  assert.equal(popup.content.children[2].tag, 'p')
+  assert.equal(popup.content.children[2].textContent, 'A <historic> city.')
   assert.equal(popup.map, map)
 
   handlers['click:city-circles'](romeClick)
@@ -49,12 +52,13 @@ test('city interactions show a pointer and a closable popup, and stop when disab
   handlers['click:city-circles'](romeClick)
   assert.equal(popup.isOpen(), true)
   const ctesiphonClick = {
-    features: [{ id: 1, geometry: { coordinates: [44.575, 33.093] }, properties: { name: 'Ctesiphon', description: 'A Persian capital.' } }],
+    features: [{ id: 1, geometry: { coordinates: [44.575, 33.093] }, properties: { name: 'Ctesiphon', founded: 'unknown', description: 'A Persian capital.' } }],
     lngLat: { lng: 44.575 },
   }
   handlers['click:city-circles'](ctesiphonClick)
   assert.equal(popup.isOpen(), true)
   assert.equal(popup.content.children[0].textContent, 'Ctesiphon')
+  assert.equal(popup.content.children.length, 2)
   assert.equal(popup.content.children[1].textContent, 'A Persian capital.')
   popup.remove()
   handlers['click:city-circles'](ctesiphonClick)
@@ -103,7 +107,7 @@ test('city taps toggle the popup without zoom or duplicate clicks; drags do not 
     remove() { this.open = false; return this },
   }
   const interactions = enableCityInteractions(map, popup)
-  const feature = { id: 0, geometry: { coordinates: [12.5, 41.9] }, properties: { name: 'Rome', description: 'An ancient city.' } }
+  const feature = { id: 0, geometry: { coordinates: [12.5, 41.9] }, properties: { name: 'Rome', founded: '800 BCE - 701 BCE', description: 'An ancient city.' } }
   const touchEvent = (time, count, point = { x: 20, y: 30 }) => ({
     features: [feature], point, lngLat: { lng: 12.5 },
     originalEvent: { timeStamp: time, touches: Array(count), cancelable: true, preventDefault() { this.prevented = true } },

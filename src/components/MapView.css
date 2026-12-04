@@ -32,6 +32,11 @@
   margin-bottom: 4px;
 }
 
+.city-popup__founded {
+  margin: 0 0 4px;
+  color: #666;
+}
+
 .city-popup__description {
   margin: 0;
 }
