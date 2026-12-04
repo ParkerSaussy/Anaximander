@@ -363,5 +363,15 @@
     "name": "Caralis",
     "coordinates": [9.1167, 39.2167],
     "size": 2
+  },
+  {
+    "name": "Tharros",
+    "coordinates": [8.4167, 39.6167],
+    "size": 2
+  },
+  {
+    "name": "Tingis",
+    "coordinates": [-5.3667, 35.7806],
+    "size": 3
   }
 ]
