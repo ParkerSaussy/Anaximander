@@ -179,7 +179,7 @@ const DEFAULT_STYLE = {
         'text-font': ['Open Sans Semibold'],
         'text-size': 12,
         'text-anchor': 'top',
-        'text-offset': [0, 1.1],
+        'text-offset': [0, 0.8],
       },
       paint: {
         'text-color': '#1a1a1a',
