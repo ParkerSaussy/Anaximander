@@ -1,377 +1,452 @@
 [
   {
     "name": "Rome",
-    "coordinates": [12.4964, 41.9028],
+    "lat": 41.9028,
+    "long": 12.4964,
     "size": 5
   },
   {
     "name": "Ctesiphon",
-    "coordinates": [44.575, 33.093],
+    "lat": 33.093,
+    "long": 44.575,
     "size": 4
   },
   {
     "name": "Persepolis",
-    "coordinates": [53.196, 29.935],
+    "lat": 29.935,
+    "long": 53.196,
     "size": 4
   },
   {
     "name": "Babylon",
-    "coordinates": [44.423, 32.536],
+    "lat": 32.536,
+    "long": 44.423,
     "size": 4
   },
   {
     "name": "Carthage",
-    "coordinates": [10.3308, 36.853],
+    "lat": 36.853,
+    "long": 10.3308,
     "size": 4
   },
   {
     "name": "Alexandria",
-    "coordinates": [29.9187, 31.2001],
+    "lat": 31.2001,
+    "long": 29.9187,
     "size": 3
   },
   {
     "name": "Athens",
-    "coordinates": [23.7275, 37.9838],
+    "lat": 37.9838,
+    "long": 23.7275,
     "size": 4
   },
   {
     "name": "Constantinople",
-    "coordinates": [28.9784, 41.0082],
+    "lat": 41.0082,
+    "long": 28.9784,
     "size": 4
   },
   {
     "name": "Leptis Magna",
-    "coordinates": [14.2906, 32.6392],
+    "lat": 32.6392,
+    "long": 14.2906,
     "size": 3
   },
   {
     "name": "Troy",
-    "coordinates": [26.238, 39.957],
+    "lat": 39.957,
+    "long": 26.238,
     "size": 3
   },
   {
     "name": "Miletus",
-    "coordinates": [27.277, 37.529],
+    "lat": 37.529,
+    "long": 27.277,
     "size": 2
   },
   {
     "name": "Knossos",
-    "coordinates": [25.159, 35.298],
+    "lat": 35.298,
+    "long": 25.159,
     "size": 2
   },
   {
     "name": "Karakorum",
-    "coordinates": [103.617, 47.918],
+    "lat": 47.918,
+    "long": 103.617,
     "size": 3
   },
   {
     "name": "Samarkand",
-    "coordinates": [66.972, 39.654],
+    "lat": 39.654,
+    "long": 66.972,
     "size": 3
   },
   {
     "name": "Trapezus",
-    "coordinates": [39.720, 41.005],
+    "lat": 41.005,
+    "long": 39.720,
     "size": 3
   },
   {
     "name": "Kiev",
-    "coordinates": [30.5234, 50.4501],
+    "lat": 50.4501,
+    "long": 30.5234,
     "size": 3
   },
   {
     "name": "Baghdad",
-    "coordinates": [44.3661, 33.3152],
+    "lat": 33.3152,
+    "long": 44.3661,
     "size": 3
   },
   {
     "name": "Damascus",
-    "coordinates": [36.291, 33.5138],
+    "lat": 33.5138,
+    "long": 36.291,
     "size": 3
   },
   {
     "name": "Jerusalem",
-    "coordinates": [35.2137, 31.7683],
+    "lat": 31.7683,
+    "long": 35.2137,
     "size": 3
   },
   {
     "name": "L'Anse aux Meadows",
-    "coordinates": [-55.608, 51.599],
+    "lat": 51.599,
+    "long": -55.608,
     "size": 2
   },
   {
     "name": "Trondheim",
-    "coordinates": [10.3951, 63.4305],
+    "lat": 63.4305,
+    "long": 10.3951,
     "size": 3
   },
   {
     "name": "Reykjavik",
-    "coordinates": [-21.8277, 64.1355],
+    "lat": 64.1355,
+    "long": -21.8277,
     "size": 2
   },
   {
     "name": "Bergen",
-    "coordinates": [5.3221, 60.3913],
+    "lat": 60.3913,
+    "long": 5.3221,
     "size": 2
   },
   {
     "name": "Kiel",
-    "coordinates": [10.1228, 54.3233],
+    "lat": 54.3233,
+    "long": 10.1228,
     "size": 2
   },
   {
     "name": "Mecca",
-    "coordinates": [39.8262, 21.4225],
+    "lat": 21.4225,
+    "long": 39.8262,
     "size": 4
   },
   {
     "name": "Tenochtitlan",
-    "coordinates": [-99.1332, 19.4326],
+    "lat": 19.4326,
+    "long": -99.1332,
     "size": 4
   },
   {
     "name": "Chichen Itza",
-    "coordinates": [-88.5678, 20.6843],
+    "lat": 20.6843,
+    "long": -88.5678,
     "size": 4
   },
   {
     "name": "Timbuktu",
-    "coordinates": [-3.0026, 16.7666],
+    "lat": 16.7666,
+    "long": -3.0026,
     "size": 3
   },
   {
     "name": "Great Zimbabwe",
-    "coordinates": [30.9333, -20.2667],
+    "lat": -20.2667,
+    "long": 30.9333,
     "size": 3
   },
   {
     "name": "Cuzco",
-    "coordinates": [-71.9675, -13.5319],
+    "lat": -13.5319,
+    "long": -71.9675,
     "size": 3
   },
   {
     "name": "Cahokia",
-    "coordinates": [-90.062, 38.655],
+    "lat": 38.655,
+    "long": -90.062,
     "size": 3
   },
   {
     "name": "Kyoto",
-    "coordinates": [135.7681, 35.0116],
+    "lat": 35.0116,
+    "long": 135.7681,
     "size": 3
   },
   {
     "name": "Angkor",
-    "coordinates": [103.8667, 13.4125],
+    "lat": 13.4125,
+    "long": 103.8667,
     "size": 3
   },
   {
     "name": "Harappa",
-    "coordinates": [71.5236, 29.5833],
+    "lat": 29.5833,
+    "long": 71.5236,
     "size": 2
   },
   {
     "name": "Mohenjo-daro",
-    "coordinates": [68.135, 27.3294],
+    "lat": 27.3294,
+    "long": 68.135,
     "size": 2
   },
   {
     "name": "Alesia",
-    "coordinates": [4.3833, 47.3833],
+    "lat": 47.3833,
+    "long": 4.3833,
     "size": 3
   },
   {
     "name": "Dal Riàta",
-    "coordinates": [-5.0, 56.0],
+    "lat": 56.0,
+    "long": -5.0,
     "size": 2
   },
   {
     "name": "Gwynedd",
-    "coordinates": [-4.1, 53.2],
+    "lat": 53.2,
+    "long": -4.1,
     "size": 2
   },
   {
     "name": "Dublin",
-    "coordinates": [-6.2603, 53.3498],
+    "lat": 53.3498,
+    "long": -6.2603,
     "size": 3
   },
   {
     "name": "Carthago Nova",
-    "coordinates": [-0.8667, 37.6167],
+    "lat": 37.6167,
+    "long": -0.8667,
     "size": 2
   },
   {
     "name": "Massilia",
-    "coordinates": [5.3698, 43.2965],
+    "lat": 43.2965,
+    "long": 5.3698,
     "size": 2
   },
   {
     "name": "Sabratha",
-    "coordinates": [12.485, 32.795],
+    "lat": 32.795,
+    "long": 12.485,
     "size": 2
   },
   {
     "name": "Syracuse",
-    "coordinates": [15.2866, 37.0755],
+    "lat": 37.0755,
+    "long": 15.2866,
     "size": 3
   },
   {
     "name": "Hamadan",
-    "coordinates": [48.5146, 34.7986],
+    "lat": 34.7986,
+    "long": 48.5146,
     "size": 2
   },
   {
     "name": "Tarsus",
-    "coordinates": [34.8928, 36.9178],
+    "lat": 36.9178,
+    "long": 34.8928,
     "size": 2
   },
   {
     "name": "Ancyra",
-    "coordinates": [32.8597, 39.9334],
+    "lat": 39.9334,
+    "long": 32.8597,
     "size": 3
   },
   {
     "name": "Croton",
-    "coordinates": [17.0833, 39.0833],
+    "lat": 39.0833,
+    "long": 17.0833,
     "size": 2
   },
   {
     "name": "Hippo Regius",
-    "coordinates": [7.7667, 36.8667],
+    "lat": 36.8667,
+    "long": 7.7667,
     "size": 3
   },
   {
     "name": "Sardica",
-    "coordinates": [23.3238, 42.6975],
+    "lat": 42.6975,
+    "long": 23.3238,
     "size": 2
   },
   {
     "name": "Adrianople",
-    "coordinates": [26.565, 41.6833],
+    "lat": 41.6833,
+    "long": 26.565,
     "size": 3
   },
   {
     "name": "Rhodes",
-    "coordinates": [28.2278, 36.4342],
+    "lat": 36.4342,
+    "long": 28.2278,
     "size": 2
   },
   {
     "name": "Memphis",
-    "coordinates": [31.2613, 29.8717],
+    "lat": 29.8717,
+    "long": 31.2613,
     "size": 3
   },
   {
     "name": "Khartoum",
-    "coordinates": [32.5599, 15.5007],
+    "lat": 15.5007,
+    "long": 32.5599,
     "size": 3
   },
   {
     "name": "Aquileia",
-    "coordinates": [13.3636, 45.7597],
+    "lat": 45.7597,
+    "long": 13.3636,
     "size": 2
   },
   {
     "name": "Ravenna",
-    "coordinates": [12.2035, 44.4184],
+    "lat": 44.4184,
+    "long": 12.2035,
     "size": 3
   },
   {
     "name": "Mediolanum",
-    "coordinates": [9.19, 45.4642],
+    "lat": 45.4642,
+    "long": 9.19,
     "size": 3
   },
   {
     "name": "Genua",
-    "coordinates": [8.9463, 44.4056],
+    "lat": 44.4056,
+    "long": 8.9463,
     "size": 3
   },
   {
     "name": "Tarentum",
-    "coordinates": [17.2381, 40.4667],
+    "lat": 40.4667,
+    "long": 17.2381,
     "size": 2
   },
   {
     "name": "Caesarea",
-    "coordinates": [34.8916, 32.5019],
+    "lat": 32.5019,
+    "long": 34.8916,
     "size": 2
   },
   {
     "name": "Sparta",
-    "coordinates": [22.4306, 36.875],
+    "lat": 36.875,
+    "long": 22.4306,
     "size": 3
   },
   {
     "name": "Thermopylae",
-    "coordinates": [22.5333, 38.8],
+    "lat": 38.8,
+    "long": 22.5333,
     "size": 2
   },
   {
     "name": "Thessalonica",
-    "coordinates": [22.9444, 40.6401],
+    "lat": 40.6401,
+    "long": 22.9444,
     "size": 3
   },
   {
     "name": "Delphi",
-    "coordinates": [22.501, 38.482],
+    "lat": 38.482,
+    "long": 22.501,
     "size": 2
   },
   {
     "name": "Chaco Canyon",
-    "coordinates": [-106.057, 36.057],
+    "lat": 36.057,
+    "long": -106.057,
     "size": 2
   },
   {
     "name": "Mesa Verde",
-    "coordinates": [-108.4618, 37.2309],
+    "lat": 37.2309,
+    "long": -108.4618,
     "size": 2
   },
   {
     "name": "Volubilis",
-    "coordinates": [-5.537, 34.073],
+    "lat": 34.073,
+    "long": -5.537,
     "size": 1
   },
   {
     "name": "Londinium",
-    "coordinates": [-0.1276, 51.5074],
+    "lat": 51.5074,
+    "long": -0.1276,
     "size": 3
   },
   {
     "name": "Eboracum",
-    "coordinates": [-1.0827, 53.959],
+    "lat": 53.959,
+    "long": -1.0827,
     "size": 2
   },
   {
     "name": "Pompeii",
-    "coordinates": [14.4875, 40.7497],
+    "lat": 40.7497,
+    "long": 14.4875,
     "size": 2
   },
   {
     "name": "Herculaneum",
-    "coordinates": [14.426, 40.8006],
+    "lat": 40.8006,
+    "long": 14.426,
     "size": 1
   },
   {
     "name": "Lutetia",
-    "coordinates": [2.3522, 48.8566],
+    "lat": 48.8566,
+    "long": 2.3522,
     "size": 3
   },
   {
     "name": "Olbia",
-    "coordinates": [9.5167, 40.9167],
+    "lat": 40.9167,
+    "long": 9.5167,
     "size": 2
   },
   {
     "name": "Caralis",
-    "coordinates": [9.1167, 39.2167],
+    "lat": 39.2167,
+    "long": 9.1167,
     "size": 2
   },
   {
     "name": "Tharros",
-    "coordinates": [8.4167, 39.6167],
+    "lat": 39.6167,
+    "long": 8.4167,
     "size": 2
   },
   {
     "name": "Tingis",
-    "coordinates": [-5.3667, 35.7806],
+    "lat": 35.7806,
+    "long": -5.3667,
     "size": 3
   }
 ]
