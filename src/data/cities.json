@@ -198,5 +198,100 @@
     "name": "Carthago Nova",
     "coordinates": [-0.8667, 37.6167],
     "size": 2
+  },
+  {
+    "name": "Massilia",
+    "coordinates": [5.3698, 43.2965],
+    "size": 2
+  },
+  {
+    "name": "Sabratha",
+    "coordinates": [12.485, 32.795],
+    "size": 2
+  },
+  {
+    "name": "Syracuse",
+    "coordinates": [15.2866, 37.0755],
+    "size": 3
+  },
+  {
+    "name": "Hamadan",
+    "coordinates": [48.5146, 34.7986],
+    "size": 2
+  },
+  {
+    "name": "Tarsus",
+    "coordinates": [34.8928, 36.9178],
+    "size": 2
+  },
+  {
+    "name": "Ancyra",
+    "coordinates": [32.8597, 39.9334],
+    "size": 3
+  },
+  {
+    "name": "Croton",
+    "coordinates": [17.0833, 39.0833],
+    "size": 2
+  },
+  {
+    "name": "Hippo Regius",
+    "coordinates": [7.7667, 36.8667],
+    "size": 3
+  },
+  {
+    "name": "Sardica",
+    "coordinates": [23.3238, 42.6975],
+    "size": 2
+  },
+  {
+    "name": "Adrianople",
+    "coordinates": [26.565, 41.6833],
+    "size": 3
+  },
+  {
+    "name": "Rhodes",
+    "coordinates": [28.2278, 36.4342],
+    "size": 2
+  },
+  {
+    "name": "Memphis",
+    "coordinates": [31.2613, 29.8717],
+    "size": 3
+  },
+  {
+    "name": "Khartoum",
+    "coordinates": [32.5599, 15.5007],
+    "size": 3
+  },
+  {
+    "name": "Aquileia",
+    "coordinates": [13.3636, 45.7597],
+    "size": 2
+  },
+  {
+    "name": "Ravenna",
+    "coordinates": [12.2035, 44.4184],
+    "size": 3
+  },
+  {
+    "name": "Mediolanum",
+    "coordinates": [9.19, 45.4642],
+    "size": 3
+  },
+  {
+    "name": "Genua",
+    "coordinates": [8.9463, 44.4056],
+    "size": 3
+  },
+  {
+    "name": "Tarentum",
+    "coordinates": [17.2381, 40.4667],
+    "size": 2
+  },
+  {
+    "name": "Caesarea",
+    "coordinates": [34.8916, 32.5019],
+    "size": 2
   }
 ]
