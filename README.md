@@ -76,6 +76,9 @@ order (for example, `800 BCE - 701 BCE`), a century (for example,
 not an exact founding date. For archaeological sites and regions rather than
 individual cities, dates may describe early occupation or construction;
 natural features without a meaningful founding date are marked `null`.
+Keep descriptions to roughly four sentences or fewer, mentioning rulers or
+communities, the place's role, and a distinctive historical detail where
+known. Avoid repeating a founding date already shown in the popup.
 The size controls the circle's radius, from 1.8 to 9 pixels. City
 locations are approximate; verify coordinates against your sources.
 
@@ -186,13 +189,21 @@ Additional source review is needed for entries not covered below.
   [Mesa Verde](https://whc.unesco.org/en/list/27/),
   [L'Anse aux Meadows](https://whc.unesco.org/en/list/4/),
   [Cahokia Mounds](https://whc.unesco.org/en/list/198/),
-  [Timbuktu](https://whc.unesco.org/en/list/119/), and
+  [Timbuktu](https://whc.unesco.org/en/list/119/),
+  [Byblos](https://whc.unesco.org/en/list/295/),
+  [Tyre](https://whc.unesco.org/en/list/299/),
+  [Ephesus](https://whc.unesco.org/en/list/1018/),
+  [Mycenae](https://whc.unesco.org/en/list/941/),
+  [Longmen Grottoes near Luoyang](https://whc.unesco.org/en/list/1003/),
+  [Mérida](https://whc.unesco.org/en/list/664/),
+  [Troy](https://whc.unesco.org/en/list/849/), and
   [Teotihuacan](https://whc.unesco.org/en/list/414/).
 - **Encyclopaedia Britannica**: [Alexandria](https://www.britannica.com/place/Alexandria-Egypt/History),
   [Aquileia](https://www.britannica.com/place/Aquileia),
   [Baghdad](https://www.britannica.com/place/Baghdad/History),
   [Khartoum](https://www.britannica.com/place/Khartoum),
   [Kyoto](https://www.britannica.com/place/Kyoto-Japan/History),
+  [Melilla (Rusadir)](https://www.britannica.com/place/Melilla),
   [Nineveh](https://www.britannica.com/place/Nineveh-ancient-city-Iraq),
   [Persepolis](https://www.britannica.com/place/Persepolis),
   [Rhodes](https://www.britannica.com/place/Rhodes-Greece),
@@ -220,6 +231,19 @@ Additional source review is needed for entries not covered below.
   [Troy](https://en.wikipedia.org/wiki/Troy),
   [Ur](https://en.wikipedia.org/wiki/Ur), and
   [Volubilis](https://en.wikipedia.org/wiki/Volubilis).
+- **Additional Wikipedia articles**: [Bibracte](https://en.wikipedia.org/wiki/Bibracte),
+  [Corinth](https://en.wikipedia.org/wiki/Ancient_Corinth),
+  [Ephesus](https://en.wikipedia.org/wiki/Ephesus),
+  [Medina](https://en.wikipedia.org/wiki/Medina),
+  [Meroë](https://en.wikipedia.org/wiki/Mero%C3%AB),
+  [Mycenae](https://en.wikipedia.org/wiki/Mycenae),
+  [Napata](https://en.wikipedia.org/wiki/Napata),
+  [Naxos](https://en.wikipedia.org/wiki/Naxos_%28city%29),
+  [Oran](https://en.wikipedia.org/wiki/Oran),
+  [Rusadir](https://en.wikipedia.org/wiki/Rusadir),
+  [Smyrna](https://en.wikipedia.org/wiki/Smyrna),
+  [Utica](https://en.wikipedia.org/wiki/Utica,_Tunisia), and
+  [Xi'an](https://en.wikipedia.org/wiki/Xi%27an).
 
 As more historical entities are added, prefer sourcing them the same way
 (an open dataset where possible, with its license and attribution recorded

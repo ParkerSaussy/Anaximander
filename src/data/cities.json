@@ -1,7 +1,7 @@
 [
   {
     "name": "Rome",
-    "description": "Rome grew from an ancient city-state into the center of the Roman Republic and Empire. It later became the seat of the papacy and is the capital of modern Italy.",
+    "description": "Rome grew from an independent city-state into the center of the Roman Republic and then the Roman Empire. Its roads and institutions connected territories across Europe, North Africa, and western Asia. It later became the seat of the papacy and the capital of Italy.",
     "lat": 41.9028,
     "long": 12.4964,
     "size": 5,
@@ -9,7 +9,7 @@
   },
   {
     "name": "Ctesiphon",
-    "description": "Ctesiphon, on the Tigris in present-day Iraq, served as a major capital of the Parthian and Sasanian empires. Arab forces captured it in 637 CE during the conquest of the Sasanian Empire.",
+    "description": "Ctesiphon served as a royal capital under the Parthian and Sasanian empires on the Tigris in present-day Iraq. Its position opposite Seleucia helped make the area a major commercial center. The enormous brick arch of the Taq Kasra survives from the Sasanian period.",
     "lat": 33.093,
     "long": 44.575,
     "size": 4,
@@ -17,7 +17,7 @@
   },
   {
     "name": "Persepolis",
-    "description": "Persepolis was a ceremonial center of the Achaemenid Persian Empire, developed under Darius I and his successors. Its palaces were burned after Alexander the Great captured the site in 330 BCE.",
+    "description": "Persepolis was a ceremonial center of the Achaemenid Persian kings, developed under Darius I and his successors. Palace reliefs depict delegations bringing gifts from across their empire. Alexander the Great's forces captured the complex, whose palaces later burned.",
     "lat": 29.935,
     "long": 53.196,
     "size": 4,
@@ -25,7 +25,7 @@
   },
   {
     "name": "Babylon",
-    "description": "Babylon was a major city of ancient Mesopotamia and the capital of kingdoms ruled by Hammurabi and later Nebuchadnezzar II. It fell to the Achaemenid king Cyrus II in 539 BCE.",
+    "description": "Babylon was ruled by kings including Hammurabi and, later, Nebuchadnezzar II before its conquest by Cyrus II of Persia. It was a political and religious center of Mesopotamia on the Euphrates. Its famous Ishtar Gate was decorated with glazed-brick animals.",
     "lat": 32.536,
     "long": 44.423,
     "size": 4,
@@ -33,7 +33,7 @@
   },
   {
     "name": "Carthage",
-    "description": "Carthage was a Phoenician-founded city in present-day Tunisia and the center of a Mediterranean maritime power. Rome destroyed it in 146 BCE after the Third Punic War and later rebuilt it as a Roman city.",
+    "description": "Carthage began as a Phoenician settlement and became the center of a maritime power in North Africa. Its merchants and fleets linked ports across the western Mediterranean. Rome destroyed the city after the Third Punic War and later rebuilt it as a Roman colony.",
     "lat": 36.853,
     "long": 10.3308,
     "size": 4,
@@ -41,7 +41,7 @@
   },
   {
     "name": "Alexandria",
-    "description": "Alexandria became the capital of Egypt's Ptolemaic kingdom. Its ancient library and lighthouse made it a prominent center of learning and maritime trade.",
+    "description": "Alexandria was founded by Alexander the Great and became the capital of Egypt's Ptolemaic kings before passing to Roman rule. Its harbor connected the Nile valley to Mediterranean trade. The city was home to both the ancient Library of Alexandria and the Pharos lighthouse.",
     "lat": 31.2001,
     "long": 29.9187,
     "size": 3,
@@ -49,7 +49,7 @@
   },
   {
     "name": "Athens",
-    "description": "Athens was an ancient Greek city-state known for its democratic institutions, philosophy, and maritime power. It fought Sparta in the Peloponnesian War and is now the capital of Greece.",
+    "description": "Athens was an independent Greek city-state before coming under Macedonian and Roman control. Its port and naval power supported a far-reaching maritime network. Athenian citizens developed a form of democracy that excluded women, enslaved people, and resident foreigners.",
     "lat": 37.9838,
     "long": 23.7275,
     "size": 4,
@@ -57,7 +57,7 @@
   },
   {
     "name": "Constantinople",
-    "description": "Constantinople was established as an imperial capital by Constantine I at the site of Byzantium. It was the capital of the Byzantine and later Ottoman empires and is now known as Istanbul.",
+    "description": "Constantine I developed Constantinople on the site of Byzantium as an imperial capital. It remained the capital of the Eastern Roman, or Byzantine, Empire and later the Ottoman Empire. Its position on the Bosporus connected the Black Sea with the Mediterranean.",
     "lat": 41.0082,
     "long": 28.9784,
     "size": 4,
@@ -65,7 +65,7 @@
   },
   {
     "name": "Leptis Magna",
-    "description": "Leptis Magna was an ancient coastal city in present-day Libya that prospered under Roman rule. It was the birthplace of the Roman emperor Septimius Severus, who sponsored major building projects there.",
+    "description": "Leptis Magna developed as a Punic city and later came under Roman rule in present-day Libya. Its Mediterranean port linked the coast with inland trade routes. The Roman emperor Septimius Severus was born there and sponsored grand new buildings.",
     "lat": 32.6392,
     "long": 14.2906,
     "size": 3,
@@ -73,7 +73,7 @@
   },
   {
     "name": "Troy",
-    "description": "Troy was an ancient settlement in northwestern Anatolia occupied over many centuries. It is associated with the Trojan War of Greek tradition, although the historical basis of that story remains debated.",
+    "description": "Troy was occupied by successive communities in northwestern Anatolia and later became a Greek and Roman city. Its location near the Dardanelles placed it between the Aegean and Black Sea routes. The connection between its archaeological layers and the Trojan War of Greek tradition remains debated.",
     "lat": 39.957,
     "long": 26.238,
     "size": 3,
@@ -81,7 +81,7 @@
   },
   {
     "name": "Miletus",
-    "description": "Miletus was an ancient Greek city on the western coast of Anatolia and a center of trade and philosophical inquiry. Its revolt against Persian rule helped lead to the Ionian Revolt in the early fifth century BCE.",
+    "description": "Miletus was a Greek city on the Anatolian coast that came under Persian and later Roman rule. Its merchants and settlers established connections around the Mediterranean and Black Sea. It was also home to Anaximander and other early Greek philosophers.",
     "lat": 37.529,
     "long": 27.277,
     "size": 2,
@@ -89,7 +89,7 @@
   },
   {
     "name": "Knossos",
-    "description": "Knossos was a major Bronze Age center on Crete associated with the Minoan civilization. Its extensive palace complex was excavated in the early twentieth century.",
+    "description": "Knossos was a major center of Minoan Crete before later Greek and Roman occupation. Its palace complex served administrative, economic, and ceremonial purposes. Greek traditions associated the site with King Minos and the labyrinth of the Minotaur.",
     "lat": 35.298,
     "long": 25.159,
     "size": 2,
@@ -97,7 +97,7 @@
   },
   {
     "name": "Karakorum",
-    "description": "Karakorum was a capital of the Mongol Empire, developed under Ögedei Khan. It hosted a diverse population and diplomatic visitors from across Eurasia.",
+    "description": "Karakorum was a capital of the Mongol Empire, developed under Ögedei Khan. It brought together merchants, craftspeople, and envoys from across Eurasia. The Franciscan traveler William of Rubruck described its religious diversity and a remarkable silver drinking fountain.",
     "lat": 47.918,
     "long": 103.617,
     "size": 3,
@@ -105,7 +105,7 @@
   },
   {
     "name": "Samarkand",
-    "description": "Samarkand is an ancient Central Asian city that became a major center of trade along the Silk Roads. It served as the capital of Timur's empire in the late fourteenth and early fifteenth centuries.",
+    "description": "Samarkand passed through the hands of Sogdian, Persian, Turkic, and Mongol rulers before Timur made it his capital. Its position on Silk Road networks supported trade and scholarship. The Registan's monumental madrasas reflect the city's later Timurid and Uzbek history.",
     "lat": 39.654,
     "long": 66.972,
     "size": 3,
@@ -113,7 +113,7 @@
   },
   {
     "name": "Trapezus",
-    "description": "Trapezus, now Trabzon in Türkiye, began as an ancient Greek settlement on the Black Sea. It later became the capital of the Empire of Trebizond from 1204 to 1461.",
+    "description": "Trapezus, now Trabzon, began as a Greek settlement and later passed through Roman and Byzantine rule. Its Black Sea harbor connected maritime routes with inland trade. After the Fourth Crusade, it became the capital of the Empire of Trebizond.",
     "lat": 41.005,
     "long": 39.72,
     "size": 3,
@@ -121,7 +121,7 @@
   },
   {
     "name": "Kiev",
-    "description": "Kiev, also known as Kyiv, was a major center of Kyivan Rus in the medieval period. The city is now the capital of Ukraine.",
+    "description": "Kyiv, also known as Kiev, was a major center of Kyivan Rus and is now the capital of Ukraine. Its position on the Dnieper linked river routes between the Baltic and Black seas. Saint Sophia Cathedral preserves mosaics and frescoes from the medieval city.",
     "lat": 50.4501,
     "long": 30.5234,
     "size": 3,
@@ -129,7 +129,7 @@
   },
   {
     "name": "Baghdad",
-    "description": "Baghdad served as the capital of the Abbasid Caliphate. It became a major center of trade and scholarship before its capture by Mongol forces in 1258.",
+    "description": "Baghdad was founded by the Abbasid caliph al-Mansur as his capital and later passed under several other dynasties. It became a center of commerce and scholarship linking regions across the Islamic world. Mongol forces captured and devastated the city in 1258.",
     "lat": 33.3152,
     "long": 44.3661,
     "size": 3,
@@ -137,7 +137,7 @@
   },
   {
     "name": "Damascus",
-    "description": "Damascus is an ancient city in Syria that has been inhabited for millennia. It served as the capital of the Umayyad Caliphate from 661 to 750 CE.",
+    "description": "Damascus has been governed by many powers, including the Romans, Umayyads, and Ottomans, and is now Syria's capital. Its oasis and caravan connections supported trade across the region. The Umayyad Mosque stands near the site of earlier Roman and Christian religious buildings.",
     "lat": 33.5138,
     "long": 36.291,
     "size": 3,
@@ -145,7 +145,7 @@
   },
   {
     "name": "Jerusalem",
-    "description": "Jerusalem is an ancient city sacred to Judaism, Christianity, and Islam. It has been ruled by many powers, including ancient Jewish kingdoms, Rome, and successive Islamic and Christian dynasties.",
+    "description": "Jerusalem has been ruled by ancient Jewish kingdoms, Rome, and successive Islamic and Christian powers. The city is sacred to Judaism, Christianity, and Islam, and both Israelis and Palestinians claim it as a capital. Its Old City contains the Western Wall, the Church of the Holy Sepulchre, and the Haram al-Sharif, or Temple Mount.",
     "lat": 31.7683,
     "long": 35.2137,
     "size": 3,
@@ -153,7 +153,7 @@
   },
   {
     "name": "L'Anse aux Meadows",
-    "description": "L'Anse aux Meadows is an archaeological site in Newfoundland containing the remains of a Norse settlement. It provides evidence of Norse activity in North America before Columbus's voyages.",
+    "description": "L'Anse aux Meadows preserves the remains of a Norse settlement at the northern tip of Newfoundland. Its buildings provide evidence of voyages from Greenland to North America. Excavated timber cut in 1021 CE shows Norse activity there at that time.",
     "lat": 51.599,
     "long": -55.608,
     "size": 2,
@@ -161,7 +161,7 @@
   },
   {
     "name": "Trondheim",
-    "description": "Trondheim, historically known as Nidaros, served as a royal and religious center in Norway. Its cathedral became a pilgrimage destination associated with Saint Olaf.",
+    "description": "Trondheim, once called Nidaros, became a royal center of medieval Norway and later remained under Norwegian rule. Its cathedral made the city a major pilgrimage destination. The shrine of Saint Olaf drew travelers from across northern Europe.",
     "lat": 63.4305,
     "long": 10.3951,
     "size": 3,
@@ -169,7 +169,7 @@
   },
   {
     "name": "Reykjavik",
-    "description": "Reykjavik is Iceland's capital and is associated with early Norse settlement on the island. It developed into a town in the eighteenth century and later became the center of Iceland's government.",
+    "description": "Reykjavik grew from a Norse settlement into a town under Danish rule and is now the capital of Iceland. Its harbor helped it develop as a trading and fishing center. Iceland's parliament, the Althing, meets there today.",
     "lat": 64.1355,
     "long": -21.8277,
     "size": 2,
@@ -177,7 +177,7 @@
   },
   {
     "name": "Bergen",
-    "description": "Bergen was an important medieval Norwegian trading port and a royal center. Merchants of the Hanseatic League maintained a major trading office there for centuries.",
+    "description": "Bergen was a Norwegian royal center and a major port linking the North Atlantic with continental Europe. Merchants of the Hanseatic League traded stockfish and grain through its waterfront. The surviving wooden buildings of Bryggen recall that commercial history.",
     "lat": 60.3913,
     "long": 5.3221,
     "size": 2,
@@ -185,7 +185,7 @@
   },
   {
     "name": "Kiel",
-    "description": "Kiel is a port on the Baltic Sea in northern Germany. It became an important naval base and was a center of the sailors' mutiny that helped trigger the German Revolution in 1918.",
+    "description": "Kiel became a Baltic port under the rulers of Holstein and later an important German naval base. Its harbor is linked to the North Sea by the Kiel Canal. A sailors' mutiny there in 1918 helped spark the German Revolution.",
     "lat": 54.3233,
     "long": 10.1228,
     "size": 2,
@@ -193,7 +193,7 @@
   },
   {
     "name": "Mecca",
-    "description": "Mecca is a city in western Arabia and the birthplace of the Islamic prophet Muhammad. It is Islam's holiest city and the destination of the annual Hajj pilgrimage.",
+    "description": "Mecca was governed by the Quraysh in the time of Muhammad and later by successive Islamic rulers; it is now in Saudi Arabia. The city is Islam's holiest place and the destination of the annual Hajj pilgrimage. Muslims around the world face the Kaaba in Mecca during prayer.",
     "lat": 21.4225,
     "long": 39.8262,
     "size": 4,
@@ -201,7 +201,7 @@
   },
   {
     "name": "Tenochtitlan",
-    "description": "Tenochtitlan was the Mexica capital on an island in Lake Texcoco. Spanish forces and their Indigenous allies captured it in 1521, and Mexico City grew on its site.",
+    "description": "Tenochtitlan was the island capital of the Mexica and the leading city of the Aztec Empire. Causeways, canals, and a large market connected it with communities around Lake Texcoco. Spanish forces and their Indigenous allies captured the city in 1521, and Mexico City grew on its site.",
     "lat": 19.4326,
     "long": -99.1332,
     "size": 4,
@@ -209,7 +209,7 @@
   },
   {
     "name": "Chichen Itza",
-    "description": "Chichen Itza was a major Maya city in the northern Yucatán Peninsula. Its surviving monuments include the stepped pyramid known as El Castillo.",
+    "description": "Chichen Itza was a major Maya city in the northern Yucatán, governed by local elites whose political history is still debated. Its monuments show connections with other parts of Mesoamerica. At El Castillo, the play of light and shadow near the equinoxes resembles a descending serpent.",
     "lat": 20.6843,
     "long": -88.5678,
     "size": 4,
@@ -217,7 +217,7 @@
   },
   {
     "name": "Timbuktu",
-    "description": "Timbuktu was an important Saharan trade and scholarly center in present-day Mali. It came under the rule of the Mali and Songhai empires and is known for its historic manuscripts.",
+    "description": "Timbuktu came under the Mali and Songhai empires and is now a city in Mali. Its position on trans-Saharan routes supported trade in goods including salt and gold. Scholars and scribes produced and preserved manuscripts on religion, law, and other subjects.",
     "lat": 16.7666,
     "long": -3.0026,
     "size": 3,
@@ -225,7 +225,7 @@
   },
   {
     "name": "Great Zimbabwe",
-    "description": "Great Zimbabwe was a major stone-built settlement and political center in southern Africa. It was associated with regional trade networks and gave modern Zimbabwe its name.",
+    "description": "Great Zimbabwe was a political center of a society ancestral to modern Shona-speaking peoples. Its rulers participated in trade networks that reached the Indian Ocean coast. The site's great stone enclosures were built without mortar and gave modern Zimbabwe its name.",
     "lat": -20.2667,
     "long": 30.9333,
     "size": 3,
@@ -233,7 +233,7 @@
   },
   {
     "name": "Cuzco",
-    "description": "Cuzco, also spelled Cusco, was the capital of the Inca Empire in the Andes. Spanish forces occupied it in 1533 during the conquest of the empire.",
+    "description": "Cuzco was the capital of the Inca Empire before Spanish forces occupied it in 1533. Roads radiating from the city helped connect the empire across the Andes. Inca stonework remains visible beneath and alongside later colonial buildings.",
     "lat": -13.5319,
     "long": -71.9675,
     "size": 3,
@@ -241,7 +241,7 @@
   },
   {
     "name": "Cahokia",
-    "description": "Cahokia was a major Mississippian cultural and political center near present-day St. Louis. Its inhabitants built large earthworks, including Monks Mound, and the settlement peaked around the twelfth century.",
+    "description": "Cahokia was a major center of Mississippian communities near present-day St. Louis; the identities of its rulers are not known. Its residents built a network of plazas and earthwork mounds. Monks Mound is one of the largest prehistoric earthworks in the Americas.",
     "lat": 38.655,
     "long": -90.062,
     "size": 3,
@@ -249,7 +249,7 @@
   },
   {
     "name": "Kyoto",
-    "description": "Kyoto served as Japan's imperial capital for more than a thousand years. It remained an important cultural and religious center through periods of rule by different shogunates.",
+    "description": "Kyoto served as Japan's imperial capital while political power shifted among court families and military governments. It became a lasting center of Buddhist and Shinto institutions, crafts, and the arts. Its historic street plan preserves elements of the layout of Heian-kyo.",
     "lat": 35.0116,
     "long": 135.7681,
     "size": 3,
@@ -257,7 +257,7 @@
   },
   {
     "name": "Angkor",
-    "description": "Angkor was the center of the Khmer Empire in present-day Cambodia from the ninth to the fifteenth century. Its extensive archaeological remains include the temple complex of Angkor Wat.",
+    "description": "Angkor was a succession of capitals of the Khmer Empire in present-day Cambodia. Its rulers built temples and managed a vast network of reservoirs and canals. Angkor Wat was dedicated to Vishnu and later became an important Buddhist site.",
     "lat": 13.4125,
     "long": 103.8667,
     "size": 3,
@@ -265,7 +265,7 @@
   },
   {
     "name": "Harappa",
-    "description": "Harappa was a major city of the Indus civilization in present-day Pakistan during the third and early second millennia BCE. Its archaeological remains include planned streets, brick buildings, and evidence of long-distance trade.",
+    "description": "Harappa was a major city of the Indus civilization in present-day Pakistan; its political leadership remains poorly understood. Planned streets and brick buildings reflect sophisticated urban organization. Inscribed seals found there belong to a writing system that remains undeciphered.",
     "lat": 29.5833,
     "long": 71.5236,
     "size": 2,
@@ -273,7 +273,7 @@
   },
   {
     "name": "Mohenjo-daro",
-    "description": "Mohenjo-daro was a major urban center of the Indus civilization in present-day Pakistan. Its remains include planned streets, drainage systems, and the structure known as the Great Bath.",
+    "description": "Mohenjo-daro was a major city of the Indus civilization in present-day Pakistan, though its rulers are unknown. Its planned streets and drainage systems reveal substantial urban coordination. The Great Bath is one of its best-known surviving structures.",
     "lat": 27.3294,
     "long": 68.135,
     "size": 2,
@@ -281,7 +281,7 @@
   },
   {
     "name": "Alesia",
-    "description": "Alesia was a fortified settlement of the Mandubii in ancient Gaul. Julius Caesar's forces defeated a Gallic coalition led by Vercingetorix there in 52 BCE.",
+    "description": "Alesia was a fortified settlement of the Mandubii in ancient Gaul. Its hilltop position made it a defensible center. Julius Caesar's army besieged a Gallic coalition led by Vercingetorix there in 52 BCE.",
     "lat": 47.3833,
     "long": 4.3833,
     "size": 3,
@@ -289,7 +289,7 @@
   },
   {
     "name": "Dal Riàta",
-    "description": "Dál Riata was an early medieval Gaelic kingdom spanning parts of western Scotland and northeastern Ireland, rather than a single city. Its rulers included Áedán mac Gabráin, and its territories later became part of the developing Scottish kingdom.",
+    "description": "Dál Riata was a Gaelic kingdom spanning parts of western Scotland and northeastern Ireland, not a single city. Its rulers included Áedán mac Gabráin, and Dunadd is associated with its kings. Its history forms part of the development of the later kingdom of Alba.",
     "lat": 56,
     "long": -5,
     "size": 2,
@@ -297,7 +297,7 @@
   },
   {
     "name": "Gwynedd",
-    "description": "Gwynedd was a medieval Welsh kingdom centered in northwestern Wales, rather than a single city. Its rulers included Llywelyn ap Gruffudd, whose death in 1282 preceded the completion of Edward I's conquest of Wales.",
+    "description": "Gwynedd was a medieval Welsh kingdom centered in northwestern Wales, rather than a single city. Its rulers included Llywelyn ap Gruffudd, who held the title Prince of Wales. His death in 1282 preceded the completion of Edward I's conquest of Wales.",
     "lat": 53.2,
     "long": -4.1,
     "size": 2,
@@ -305,7 +305,7 @@
   },
   {
     "name": "Dublin",
-    "description": "Dublin developed as a Viking settlement and trading center. It later came under Anglo-Norman control and is now the capital of Ireland.",
+    "description": "Dublin developed from early Gaelic and Viking settlements and later came under Anglo-Norman rule. Its port made it a center of trade across the Irish Sea. Today it is the capital of Ireland.",
     "lat": 53.3498,
     "long": -6.2603,
     "size": 3,
@@ -313,7 +313,7 @@
   },
   {
     "name": "Carthago Nova",
-    "description": "Carthago Nova, now Cartagena in Spain, was an important Carthaginian port. Roman forces captured it during the Second Punic War in 209 BCE.",
+    "description": "Carthago Nova, now Cartagena in Spain, was founded by the Carthaginians and later ruled by Rome. Its harbor and nearby silver mines made it valuable in the western Mediterranean. Roman forces captured it during the Second Punic War.",
     "lat": 37.6167,
     "long": -0.8667,
     "size": 2,
@@ -321,7 +321,7 @@
   },
   {
     "name": "Massilia",
-    "description": "Massilia, now Marseille in France, was established by Greek settlers from Phocaea. It became a significant Mediterranean port and later came under Roman control.",
+    "description": "Massilia, now Marseille, was established by Greek settlers from Phocaea and later came under Roman rule. Its harbor made it a major Mediterranean trading center. Greek and local cultures met through its connections with communities farther inland.",
     "lat": 43.2965,
     "long": 5.3698,
     "size": 2,
@@ -329,7 +329,7 @@
   },
   {
     "name": "Sabratha",
-    "description": "Sabratha was an ancient coastal city in present-day Libya with Phoenician and later Roman connections. Its archaeological remains include a prominent Roman theater.",
+    "description": "Sabratha developed as a Phoenician trading settlement and later became a Roman city in present-day Libya. Its coastal position connected Mediterranean shipping with inland routes. Its restored Roman theater is among the most recognizable remains at the site.",
     "lat": 32.795,
     "long": 12.485,
     "size": 2,
@@ -337,7 +337,7 @@
   },
   {
     "name": "Syracuse",
-    "description": "Syracuse was an ancient Greek city-state on Sicily founded by settlers from Corinth. It was captured by Rome in 212 BCE after a siege during the Second Punic War.",
+    "description": "Syracuse was founded by Greek settlers from Corinth and later ruled by Rome and other powers. Its harbors and fleets made it a leading city of the ancient Mediterranean. The mathematician Archimedes helped defend it during the Roman siege in which he was killed.",
     "lat": 37.0755,
     "long": 15.2866,
     "size": 3,
@@ -345,7 +345,7 @@
   },
   {
     "name": "Hamadan",
-    "description": "Hamadan in western Iran is associated with ancient Ecbatana, a major center of the Median and Achaemenid realms. It remained an important city under later Iranian and Islamic dynasties.",
+    "description": "Hamadan is associated with ancient Ecbatana, a center of the Median kingdom and later the Achaemenid Empire. Its position in western Iran placed it on routes across the Iranian plateau. Persian kings used Ecbatana as a summer residence.",
     "lat": 34.7986,
     "long": 48.5146,
     "size": 2,
@@ -353,7 +353,7 @@
   },
   {
     "name": "Tarsus",
-    "description": "Tarsus is an ancient city in Cilicia, in present-day Türkiye, that came under Persian, Hellenistic, and Roman rule. It is traditionally identified as the birthplace of Paul the Apostle.",
+    "description": "Tarsus passed through Persian, Hellenistic, Roman, and later Islamic rule in the Cilician region of present-day Türkiye. Its location near routes through the Taurus Mountains supported commerce. It is traditionally identified as the birthplace of Paul the Apostle.",
     "lat": 36.9178,
     "long": 34.8928,
     "size": 2,
@@ -361,7 +361,7 @@
   },
   {
     "name": "Ancyra",
-    "description": "Ancyra, now Ankara in Türkiye, was an important city in ancient Galatia and later the Roman Empire. Its Temple of Augustus preserves a major inscription recording the achievements of Emperor Augustus.",
+    "description": "Ancyra, now Ankara, was a center of Galatia before becoming an important Roman city. Its position on Anatolian roads helped connect different parts of the empire. The Temple of Augustus preserves a long inscription describing the emperor's achievements.",
     "lat": 39.9334,
     "long": 32.8597,
     "size": 3,
@@ -369,7 +369,7 @@
   },
   {
     "name": "Croton",
-    "description": "Croton, now Crotone in southern Italy, was an ancient Greek city in Magna Graecia. It was associated with the philosopher Pythagoras and his community, as well as with Milo of Croton, a famous Olympian athlete from antiquity.",
+    "description": "Croton, now Crotone, was a Greek city in southern Italy and later came under Roman rule. It was one of the communities of Magna Graecia. The philosopher Pythagoras established a community there, and the wrestler Milo won fame at the Olympic Games.",
     "lat": 39.0833,
     "long": 17.0833,
     "size": 2,
@@ -377,7 +377,7 @@
   },
   {
     "name": "Hippo Regius",
-    "description": "Hippo Regius was an ancient North African city near modern Annaba in Algeria. Augustine served as its bishop in the late fourth and early fifth centuries CE.",
+    "description": "Hippo Regius, near modern Annaba in Algeria, came under Numidian, Roman, and Vandal rule. Its port linked North Africa with Mediterranean trade. Augustine served as its bishop and died during a Vandal siege.",
     "lat": 36.8667,
     "long": 7.7667,
     "size": 3,
@@ -385,7 +385,7 @@
   },
   {
     "name": "Sardica",
-    "description": "Sardica, on the site of modern Sofia in Bulgaria, was an important Roman city. It hosted a Christian church council in the fourth century CE.",
+    "description": "Sardica, on the site of modern Sofia, was a Roman city and later part of the Byzantine Empire. Its position on routes across the Balkans made it an administrative and commercial center. A Christian council met there in the fourth century CE.",
     "lat": 42.6975,
     "long": 23.3238,
     "size": 2,
@@ -393,7 +393,7 @@
   },
   {
     "name": "Adrianople",
-    "description": "Adrianople, now Edirne in Türkiye, was a Roman and Byzantine city. It became an Ottoman capital before the conquest of Constantinople in 1453.",
+    "description": "Adrianople, now Edirne, developed under Roman rule and later became an Ottoman capital. Its position in Thrace made it an important link between the Balkans and Anatolia. The Ottoman conquest of Constantinople eventually shifted the imperial capital eastward.",
     "lat": 41.6833,
     "long": 26.565,
     "size": 3,
@@ -401,7 +401,7 @@
   },
   {
     "name": "Rhodes",
-    "description": "Rhodes was an ancient Greek city and maritime center on the island of the same name. The city was home to the Colossus of Rhodes, a monumental statue destroyed by an earthquake in antiquity.",
+    "description": "Rhodes was an ancient Greek city-state that later came under Roman and other rule. Its harbor supported trade across the eastern Mediterranean. The Colossus of Rhodes, a giant statue of Helios, stood there until an earthquake brought it down.",
     "lat": 36.4342,
     "long": 28.2278,
     "size": 2,
@@ -409,7 +409,7 @@
   },
   {
     "name": "Memphis",
-    "description": "Memphis was an important capital and religious center of ancient Egypt near the Nile delta. It remained influential under successive Egyptian dynasties and later foreign rulers.",
+    "description": "Memphis was a capital and religious center under successive dynasties of ancient Egypt. Situated near the Nile delta, it helped connect Upper and Lower Egypt. The city was associated with the god Ptah and the nearby necropolis of Saqqara.",
     "lat": 29.8717,
     "long": 31.2613,
     "size": 3,
@@ -417,7 +417,7 @@
   },
   {
     "name": "Khartoum",
-    "description": "Khartoum developed at the confluence of the Blue and White Nile rivers in the nineteenth century. It became the capital of Sudan and has been a focal point of political and military conflicts.",
+    "description": "Khartoum grew from an Egyptian military camp and later served as the capital of Anglo-Egyptian Sudan and independent Sudan. Its location at the meeting of the Blue and White Nile made it a transport and administrative center. Mahdist forces captured the city after a siege in 1885.",
     "lat": 15.5007,
     "long": 32.5599,
     "size": 3,
@@ -425,7 +425,7 @@
   },
   {
     "name": "Aquileia",
-    "description": "Aquileia was a Roman colony in northeastern Italy. It became a major trading and early Christian center before being attacked by Attila's forces in 452 CE.",
+    "description": "Aquileia was a Roman colony in northeastern Italy and later an important Christian center. Roads connected its trading networks with the Adriatic and the Roman provinces to the north. Its early Christian basilica preserves extensive floor mosaics.",
     "lat": 45.7597,
     "long": 13.3636,
     "size": 2,
@@ -433,7 +433,7 @@
   },
   {
     "name": "Ravenna",
-    "description": "Ravenna served as a capital of the Western Roman Empire in the fifth century CE. It later became a center of Ostrogothic and Byzantine rule and is known for its early Christian mosaics.",
+    "description": "Ravenna served as a capital of the Western Roman Empire, the Ostrogothic kingdom, and Byzantine Italy. Its location near the Adriatic supported imperial administration and naval connections. Its churches preserve some of the finest surviving mosaics of late antiquity.",
     "lat": 44.4184,
     "long": 12.2035,
     "size": 3,
@@ -441,7 +441,7 @@
   },
   {
     "name": "Mediolanum",
-    "description": "Mediolanum, now Milan, was an important Roman city in northern Italy. It served as an imperial residence in the late Roman Empire and was associated with the Edict of Milan in 313 CE.",
+    "description": "Mediolanum, now Milan, was a Roman city that became an imperial residence in the late empire. Its position in northern Italy made it a crossroads for military and commercial routes. In 313 CE, emperors Constantine and Licinius met there and agreed on a policy of religious toleration.",
     "lat": 45.4642,
     "long": 9.19,
     "size": 3,
@@ -449,7 +449,7 @@
   },
   {
     "name": "Genua",
-    "description": "Genua was the ancient name of Genoa, a port on the Ligurian coast of Italy. In the Middle Ages, Genoa became the center of a maritime republic with extensive trading networks.",
+    "description": "Genua was a Ligurian port that came under Roman rule and later developed into medieval Genoa. Its harbor supported a maritime republic with trading networks across the Mediterranean. Genoese merchants also established trading settlements around the Black Sea.",
     "lat": 44.4056,
     "long": 8.9463,
     "size": 3,
@@ -457,7 +457,7 @@
   },
   {
     "name": "Tarentum",
-    "description": "Tarentum, now Taranto in southern Italy, was founded by Greek settlers from Sparta. It fought Rome in a conflict that brought King Pyrrhus of Epirus to Italy in the third century BCE.",
+    "description": "Tarentum, now Taranto, was founded by settlers from Sparta and later came under Roman rule. Its sheltered harbor helped make it a leading Greek city in southern Italy. Its conflict with Rome brought King Pyrrhus of Epirus to Italy.",
     "lat": 40.4667,
     "long": 17.2381,
     "size": 2,
@@ -465,7 +465,7 @@
   },
   {
     "name": "Caesarea",
-    "description": "Caesarea Maritima was a port city built by Herod the Great on the Mediterranean coast. It became an administrative center of Roman Judaea and later an important Christian center.",
+    "description": "Caesarea Maritima was built by Herod the Great and later served as a Roman administrative center in Judaea. Its artificial harbor supported trade along the Mediterranean coast. An inscription found there names Pontius Pilate, the Roman prefect of Judaea.",
     "lat": 32.5019,
     "long": 34.8916,
     "size": 2,
@@ -473,7 +473,7 @@
   },
   {
     "name": "Sparta",
-    "description": "Sparta was an ancient Greek city-state in the Peloponnese known for its military institutions. Its forces and allies defeated Athens in the Peloponnesian War in 404 BCE.",
+    "description": "Sparta was an independent Greek city-state ruled by two hereditary kings alongside other institutions. Its military system depended on the labor of an unfree population known as helots. Sparta and its allies defeated Athens in the Peloponnesian War.",
     "lat": 36.875,
     "long": 22.4306,
     "size": 3,
@@ -481,7 +481,7 @@
   },
   {
     "name": "Thermopylae",
-    "description": "Thermopylae is a mountain pass in central Greece, not a city. In 480 BCE, Greek forces led by the Spartan king Leonidas fought the invading Persian army there.",
+    "description": "Thermopylae is a mountain pass in central Greece, not a city. Its narrow coastal route made it a strategically important passage between regions. In 480 BCE, Greek forces led by the Spartan king Leonidas fought the invading Persian army there.",
     "lat": 38.8,
     "long": 22.5333,
     "size": 2,
@@ -489,7 +489,7 @@
   },
   {
     "name": "Thessalonica",
-    "description": "Thessalonica, now Thessaloniki in Greece, was founded under Macedonian rule. It later became an important Roman and Byzantine city.",
+    "description": "Thessalonica, now Thessaloniki, was established under Macedonian rule and later became an important Roman and Byzantine city. Its harbor and position on the Via Egnatia supported trade across the Balkans. Paul the Apostle wrote letters to its early Christian community.",
     "lat": 40.6401,
     "long": 22.9444,
     "size": 3,
@@ -497,7 +497,7 @@
   },
   {
     "name": "Delphi",
-    "description": "Delphi was an ancient Greek sanctuary associated with the oracle of Apollo. People and city-states consulted the oracle, and the site hosted the Pythian Games.",
+    "description": "Delphi was a Greek sanctuary administered by a regional association of communities rather than a conventional city-state. People and rulers traveled there to consult the oracle of Apollo. The sanctuary also hosted the Pythian Games, which included athletic and musical contests.",
     "lat": 38.482,
     "long": 22.501,
     "size": 2,
@@ -505,7 +505,7 @@
   },
   {
     "name": "Chaco Canyon",
-    "description": "Chaco Canyon in present-day New Mexico contains major ancestral Puebloan settlements and ceremonial structures. It was a regional center between roughly 850 and 1150 CE.",
+    "description": "Chaco Canyon was a center of Ancestral Pueblo communities in present-day New Mexico; its political organization remains debated. Great houses, roads, and ceremonial spaces connected it with a wider regional network. Builders aligned some structures with solar and lunar events.",
     "lat": 36.057,
     "long": -106.057,
     "size": 2,
@@ -513,7 +513,7 @@
   },
   {
     "name": "Mesa Verde",
-    "description": "Mesa Verde in present-day Colorado contains ancestral Puebloan archaeological sites, including cliff dwellings. Its inhabitants left the region in the late thirteenth century.",
+    "description": "Mesa Verde preserves the settlements of Ancestral Pueblo communities in present-day Colorado. Its residents farmed the mesa and built villages both on the plateau and beneath cliffs. Communities left the region in the late thirteenth century, while their descendants continue Pueblo traditions.",
     "lat": 37.2309,
     "long": -108.4618,
     "size": 2,
@@ -521,7 +521,7 @@
   },
   {
     "name": "Volubilis",
-    "description": "Volubilis was an ancient city in present-day Morocco that became a Roman provincial center. Its archaeological remains include houses, mosaics, and public buildings.",
+    "description": "Volubilis developed as an Amazigh settlement and later became a city of the kingdom of Mauretania and the Roman Empire. Agriculture, particularly olive growing, supported its prosperity. Its excavated houses preserve colorful Roman mosaics.",
     "lat": 34.073,
     "long": -5.537,
     "size": 1,
@@ -529,7 +529,7 @@
   },
   {
     "name": "Londinium",
-    "description": "Londinium was a Roman settlement on the site of modern London. It developed into a major commercial and administrative center of Roman Britain.",
+    "description": "Londinium was a Roman settlement on the site of modern London and became an important center of Roman Britain. Its bridge and port linked road and river trade. The city was destroyed during Boudica's rebellion and subsequently rebuilt.",
     "lat": 51.5074,
     "long": -0.1276,
     "size": 3,
@@ -537,7 +537,7 @@
   },
   {
     "name": "Eboracum",
-    "description": "Eboracum, now York in England, was a Roman fortress and city. The emperor Constantine was proclaimed emperor there in 306 CE.",
+    "description": "Eboracum began as a Roman fortress and developed into the city now known as York. It became a major military and administrative center in northern Britain. Constantine was proclaimed emperor there after the death of his father in 306 CE.",
     "lat": 53.959,
     "long": -1.0827,
     "size": 2,
@@ -545,7 +545,7 @@
   },
   {
     "name": "Pompeii",
-    "description": "Pompeii was a Roman city near the Bay of Naples. The eruption of Mount Vesuvius in 79 CE buried the city, preserving many buildings and objects.",
+    "description": "Pompeii was an Italian town that came under Roman rule near the Bay of Naples. Its streets, shops, and houses reveal much about daily life in the Roman world. Ash from Mount Vesuvius buried the city in 79 CE, preserving an unusually detailed archaeological record.",
     "lat": 40.7497,
     "long": 14.4875,
     "size": 2,
@@ -553,7 +553,7 @@
   },
   {
     "name": "Herculaneum",
-    "description": "Herculaneum was a Roman town near the Bay of Naples. It was buried during the eruption of Mount Vesuvius in 79 CE, preserving buildings and organic materials.",
+    "description": "Herculaneum was a Roman town on the Bay of Naples. The eruption of Vesuvius in 79 CE buried it along with nearby Pompeii. Volcanic deposits preserved wooden furnishings and a library of carbonized papyrus scrolls.",
     "lat": 40.8006,
     "long": 14.426,
     "size": 1,
@@ -561,7 +561,7 @@
   },
   {
     "name": "Lutetia",
-    "description": "Lutetia was a settlement of the Parisii that became a Roman city on the site of modern Paris. It later developed into a major center of the Frankish and French kingdoms.",
+    "description": "Lutetia was associated with the Gallic Parisii and later became a Roman city on the site of modern Paris. Its position on the Seine supported river crossings and trade. Roman remains include an amphitheater and public baths.",
     "lat": 48.8566,
     "long": 2.3522,
     "size": 3,
@@ -569,7 +569,7 @@
   },
   {
     "name": "Olbia",
-    "description": "Olbia is a city on the northeastern coast of Sardinia with ancient Punic and Roman connections. It developed as a port linking the island with wider Mediterranean networks.",
+    "description": "Olbia, on the northeastern coast of Sardinia, came under Punic and later Roman control. Its sheltered harbor connected the island with Mediterranean trade routes. Archaeological finds include the remains of ships from the Roman period.",
     "lat": 40.9167,
     "long": 9.5167,
     "size": 2,
@@ -577,7 +577,7 @@
   },
   {
     "name": "Caralis",
-    "description": "Caralis, now Cagliari in Sardinia, was an important settlement under Punic and Roman rule. Its harbor supported trade across the western Mediterranean.",
+    "description": "Caralis, now Cagliari, was a Punic and later Roman city on Sardinia. Its harbor and position on the southern coast made it an important gateway to the island. A Roman amphitheater survives in the modern city.",
     "lat": 39.2167,
     "long": 9.1167,
     "size": 2,
@@ -585,7 +585,7 @@
   },
   {
     "name": "Tharros",
-    "description": "Tharros was an ancient settlement on Sardinia's western coast with Phoenician, Punic, and Roman phases. Its remains include religious structures and urban buildings.",
+    "description": "Tharros was a Phoenician and Punic settlement on Sardinia's western coast that later came under Roman rule. Its position on a peninsula supported maritime connections. Excavations have revealed temples, baths, and streets from different periods.",
     "lat": 39.6167,
     "long": 8.4167,
     "size": 2,
@@ -593,7 +593,7 @@
   },
   {
     "name": "Tingis",
-    "description": "Tingis, now Tangier in Morocco, was an ancient city near the Strait of Gibraltar. Under Roman rule it became an important center in the province of Mauretania Tingitana.",
+    "description": "Tingis, now Tangier, was a North African city that came under Punic, Mauretanian, and Roman influence. Its location near the Strait of Gibraltar connected Atlantic and Mediterranean routes. Under Rome it became a center of the province of Mauretania Tingitana.",
     "lat": 35.7806,
     "long": -5.3667,
     "size": 3,
@@ -601,7 +601,7 @@
   },
   {
     "name": "Dyrhachium",
-    "description": "Dyrhachium, now Durrës in Albania, was an ancient city on the Adriatic coast. It was an important port and trading center under Roman rule.",
+    "description": "Dyrhachium, now Durrës, was a Greek colonial city that later came under Roman rule. Its Adriatic harbor served as a western starting point of the Via Egnatia across the Balkans. Julius Caesar and Pompey fought near the city during the Roman civil war.",
     "lat": 41.3231,
     "long": 19.4414,
     "size": 3,
@@ -609,7 +609,7 @@
   },
   {
     "name": "Salonae",
-    "description": "Salonae, now Solin in Croatia, was an ancient city and the capital of the Roman province of Dalmatia. It was an important administrative and commercial center.",
+    "description": "Salonae, near modern Solin in Croatia, became the capital of the Roman province of Dalmatia. Its coastal position supported commerce and administration across the region. The Roman emperor Diocletian built his retirement palace nearby, at what became Split.",
     "lat": 43.5333,
     "long": 16.4833,
     "size": 2,
@@ -617,7 +617,7 @@
   },
   {
     "name": "Artaxata",
-    "description": "Artaxata, now Artashat in Armenia, was an ancient city founded by King Artaxias I. It served as a major political and economic center in the region.",
+    "description": "Artaxata was founded by the Armenian king Artaxias I and served as a capital of the kingdom of Armenia. Its position near the Araks River supported regional commerce. The city was destroyed and rebuilt several times amid conflicts between Rome and neighboring powers.",
     "lat": 39.95,
     "long": 44.95,
     "size": 3,
@@ -625,7 +625,7 @@
   },
   {
     "name": "Teotihuacan",
-    "description": "Teotihuacan was an ancient Mesoamerican city located in the Basin of Mexico. It is known for its large pyramidal structures and complex urban layout.",
+    "description": "Teotihuacan was a major Mesoamerican city in the Basin of Mexico, although the identities of its rulers remain uncertain. Its influence spread through trade, art, and political contacts. The Pyramids of the Sun and Moon stand along its Avenue of the Dead.",
     "lat": 19.6925,
     "long": -98.8433,
     "size": 3,
@@ -633,7 +633,7 @@
   },
   {
     "name": "Trowulan",
-    "description": "Trowulan was an ancient city in Java, Indonesia, and the capital of the Majapahit Empire. It was a major political and economic center with extensive urban infrastructure.",
+    "description": "Trowulan in East Java is widely identified with the capital of the Majapahit kingdom. Its ruins include brick structures, canals, and evidence of an extensive urban settlement. Majapahit's connections reached across much of maritime Southeast Asia.",
     "lat": -7.5667,
     "long": 112.2333,
     "size": 3,
@@ -641,7 +641,7 @@
   },
   {
     "name": "Gobekli Tepe",
-    "description": "Gobekli Tepe is an archaeological site in southeastern Turkey, dating back to the Pre-Pottery Neolithic period. It is known for its massive stone pillars and early ceremonial structures.",
+    "description": "Göbekli Tepe is a Pre-Pottery Neolithic archaeological site in southeastern Türkiye, not a city with known rulers. Its monumental enclosures were built and used by early communities for purposes that remain debated. Carvings of animals decorate its distinctive T-shaped stone pillars.",
     "lat": 37.2231,
     "long": 38.9226,
     "size": 2,
@@ -649,7 +649,7 @@
   },
   {
     "name": "Nineveh",
-    "description": "Nineveh was an ancient Assyrian city located on the eastern bank of the Tigris River in present-day Iraq. It served as the capital of the Neo-Assyrian Empire and was known for its impressive walls and palaces.",
+    "description": "Nineveh became a capital of the Neo-Assyrian Empire under Sennacherib. Its palaces, walls, and irrigation works served a major imperial center on the Tigris. Thousands of clay tablets from Ashurbanipal's library were recovered there.",
     "lat": 36.35,
     "long": 43.15,
     "size": 3,
@@ -657,7 +657,7 @@
   },
   {
     "name": "Ur",
-    "description": "Ur was an important Sumerian city-state in ancient Mesopotamia, located in present-day Iraq. It was known for its ziggurat and as a major center of trade and culture.",
+    "description": "Ur was a Sumerian city-state in southern Mesopotamia, ruled by local dynasties and later incorporated into larger kingdoms. Its access to waterways supported regional and long-distance trade. The remains of its great ziggurat were dedicated to the moon god Nanna.",
     "lat": 30.9631,
     "long": 46.1033,
     "size": 3,
@@ -665,7 +665,7 @@
   },
   {
     "name": "Colonia Agrippina",
-    "description": "Colonia Agrippina, now Cologne in Germany, was a Roman city founded by Agrippina the Younger. It became an important administrative and commercial center in the Roman province of Germania Inferior.",
+    "description": "Colonia Agrippina, now Cologne, became a Roman colony associated with Agrippina the Younger. It was an administrative center on the Rhine frontier and capital of Germania Inferior. Parts of its Roman walls and monuments survive in the modern city.",
     "lat": 50.9375,
     "long": 6.9603,
     "size": 2,
@@ -673,7 +673,7 @@
   },
   {
     "name": "Lugidunum",
-    "description": "Lugidunum, now Lyon in France, was an important Roman city and a major center of trade and administration in the Roman province of Gallia Lugdunensis.",
+    "description": "Lugdunum, now Lyon, was a Roman colony and an administrative center of Roman Gaul. Its location at the meeting of the Rhône and Saône supported trade. The future emperor Claudius was born there.",
     "lat": 45.764,
     "long": 4.8357,
     "size": 2,
@@ -681,7 +681,7 @@
   },
   {
     "name": "Camulodunum",
-    "description": "Camulodunum, now Colchester in England, was an important Roman city and the first capital of Roman Britain. It was known for its military and administrative significance.",
+    "description": "Camulodunum, now Colchester, was a center of British tribes before becoming a Roman legionary base and colony. It served as an early capital of Roman Britain. Boudica's forces destroyed the Roman settlement during their revolt before it was rebuilt.",
     "lat": 51.8897,
     "long": 0.904,
     "size": 2,
@@ -689,7 +689,7 @@
   },
   {
     "name": "Cyrene",
-    "description": "Cyrene was an ancient Greek and later Roman city near present-day Shahhat, Libya. It was known for its intellectual and cultural achievements, as well as its strategic location.",
+    "description": "Cyrene was established by Greek settlers and later came under Roman rule in present-day Libya. Its fertile hinterland supported agriculture and Mediterranean commerce. The ancient city was associated with silphium, a prized plant used in food and medicine.",
     "lat": 32.8275,
     "long": 21.8558,
     "size": 3,
@@ -697,7 +697,7 @@
   },
   {
     "name": "Petra",
-    "description": "Petra was an ancient city in present-day Jordan, famous for its rock-cut architecture and water conduit system. It was the capital of the Nabataean Kingdom and an important trading hub.",
+    "description": "Petra was a capital of the Nabataean kingdom before it was annexed by Rome. Its position helped its rulers benefit from caravan trade across Arabia. Rock-cut tombs and an elaborate water system remain visible in the desert landscape.",
     "lat": 30.3285,
     "long": 35.4444,
     "size": 2,
@@ -705,7 +705,7 @@
   },
   {
     "name": "Palmyra",
-    "description": "Palmyra was an ancient city in present-day Syria, known for its monumental architecture and as a major trading hub in the Roman Empire.",
+    "description": "Palmyra was an oasis city that prospered under Roman rule through trade between the Mediterranean and regions farther east. Its ruler Zenobia briefly led a breakaway empire before Roman forces retook the city. Colonnaded streets and temples survive at the site.",
     "lat": 34.5486,
     "long": 38.2769,
     "size": 3,
@@ -713,7 +713,7 @@
   },
   {
     "name": "Kaminaljuyu",
-    "description": "Kaminaljuyu was a pre-Columbian city in the Valley of Guatemala, known for its impressive ceremonial architecture and as a major center of the Maya civilization.",
+    "description": "Kaminaljuyu was a major Maya center in the Valley of Guatemala, though much about its rulers remains uncertain. Its location supported exchange in obsidian and other goods. Excavations have revealed earthen platforms, tombs, and evidence of long-distance connections.",
     "lat": 14.6349,
     "long": -90.5228,
     "size": 3,
@@ -721,7 +721,7 @@
   },
   {
     "name": "Antioch",
-    "description": "Antioch was an ancient city located near the Orontes River in present-day Turkey. It was a major center of Hellenistic culture and later an important city in the Roman and Byzantine Empires.",
+    "description": "Antioch on the Orontes was founded by the Seleucids and later became a major Roman and Byzantine city. Its location near routes to the Mediterranean and inland Syria supported commerce. It was an early center of Christianity, where followers of Jesus were called Christians.",
     "lat": 36.2021,
     "long": 36.16,
     "size": 3,
@@ -729,7 +729,7 @@
   },
   {
     "name": "Acre",
-    "description": "Acre was an ancient city located in present-day Israel, known for its strategic coastal location and as a major port in various historical periods.",
+    "description": "Acre was ruled by successive powers including the Crusaders, Mamluks, and Ottomans. Its Mediterranean harbor made it a key port and stronghold. After the loss of Jerusalem, it served as a principal center of the Crusader Kingdom of Jerusalem.",
     "lat": 32.9236,
     "long": 35.0818,
     "size": 2,
@@ -737,7 +737,7 @@
   },
   {
     "name": "Messina",
-    "description": "Messina is a city in Sicily, Italy, known for its strategic location and historical significance as a port city.",
+    "description": "Messina began as the ancient city of Zancle and later passed through Roman, Byzantine, Arab, and Norman rule. Its harbor commands a crossing between Sicily and mainland Italy. A devastating earthquake and tsunami destroyed much of the city in 1908.",
     "lat": 38.1938,
     "long": 15.554,
     "size": 2,
@@ -745,7 +745,7 @@
   },
   {
     "name": "Neapolis",
-    "description": "Neapolis was an ancient city located in present-day Naples, Italy, known for its strategic coastal location and cultural significance.",
+    "description": "Neapolis, now Naples, grew as a Greek city and later came under Roman rule. Its port connected southern Italy with the wider Mediterranean. Greek cultural traditions remained influential there long after Rome gained control.",
     "lat": 40.8518,
     "long": 14.2681,
     "size": 3,
@@ -753,7 +753,7 @@
   },
   {
     "name": "Byblos",
-    "description": "Byblos is an ancient city in present-day Lebanon, known for its historical significance and as one of the oldest continuously inhabited cities in the world.",
+    "description": "Byblos was a Phoenician city governed by local kings and later by successive regional empires; it is now in Lebanon. Its port maintained close trade ties with ancient Egypt. Inscriptions from the city help document the early development of the Phoenician alphabet.",
     "lat": 34.1234,
     "long": 35.6512,
     "size": 3,
@@ -761,7 +761,7 @@
   },
   {
     "name": "Tyre",
-    "description": "Tyre is an ancient city in present-day Lebanon, known for its historical significance and as a major Phoenician port.",
+    "description": "Tyre was a Phoenician city ruled by local kings before coming under Persian, Macedonian, and Roman control. Its merchants and ships connected ports across the Mediterranean. During his siege of the island city, Alexander the Great built a causeway to reach it.",
     "lat": 33.2704,
     "long": 35.2034,
     "size": 3,
@@ -769,7 +769,7 @@
   },
   {
     "name": "Sidon",
-    "description": "Sidon is an ancient city in present-day Lebanon, known for its historical significance and as a major Phoenician port.",
+    "description": "Sidon was a Phoenician port ruled by local kings and later incorporated into Persian and other empires. Its merchants and craftspeople connected the Levant with Mediterranean markets. The elaborately carved Alexander Sarcophagus was discovered in its royal necropolis.",
     "lat": 33.5604,
     "long": 35.3729,
     "size": 3,
@@ -777,7 +777,7 @@
   },
   {
     "name": "Beirut",
-    "description": "Beirut is the capital and largest city of Lebanon, known for its historical significance and as a major cultural and economic center.",
+    "description": "Beirut was a Phoenician and later Roman city and is now the capital of Lebanon. Its port has long connected the Lebanese coast with Mediterranean trade. The city was a prominent center of Roman legal education before a major earthquake in 551 CE.",
     "lat": 33.8938,
     "long": 35.5018,
     "size": 3,
@@ -785,7 +785,7 @@
   },
   {
     "name": "Medina",
-    "description": "Medina is a city in present-day Saudi Arabia, known for its historical and religious significance in Islam.",
+    "description": "Medina, formerly known as Yathrib, was home to communities governed by Muhammad after his migration from Mecca and is now in Saudi Arabia. It became an early center of the Muslim community. The Prophet's Mosque contains Muhammad's burial place and remains a major pilgrimage destination.",
     "lat": 24.5247,
     "long": 39.5692,
     "size": 3,
@@ -793,7 +793,7 @@
   },
   {
     "name": "Muscat",
-    "description": "Muscat is the capital and largest city of Oman, known for its historical significance and as a major port city.",
+    "description": "Muscat was occupied by the Portuguese before coming under Omani rule and becoming Oman's capital. Its harbor connected the Arabian Peninsula with Indian Ocean trade. Forts overlooking the old harbor recall the city's maritime defenses.",
     "lat": 23.588,
     "long": 58.3829,
     "size": 3,
@@ -801,7 +801,7 @@
   },
   {
     "name": "Oran",
-    "description": "Oran is a city in present-day Algeria, known for its historical significance and as a major port city.",
+    "description": "Oran was established by merchants from al-Andalus and later ruled by North African dynasties, Spain, and the Ottoman Empire. Its harbor made it a major commercial center in western Algeria. The city grew substantially during French colonial rule and remains an important Algerian port.",
     "lat": 35.6971,
     "long": -0.6308,
     "size": 2,
@@ -809,7 +809,7 @@
   },
   {
     "name": "Napata",
-    "description": "Napata was an ancient city located in present-day Sudan, known for its historical significance as a center of the Kingdom of Kush.",
+    "description": "Napata was a center of the kingdom of Kush in present-day Sudan, after an earlier period of Egyptian control. Its rulers also governed Egypt during the Twenty-fifth Dynasty. The nearby mountain of Jebel Barkal was a major sacred site associated with the god Amun.",
     "lat": 18.5556,
     "long": 31.8333,
     "size": 3,
@@ -817,7 +817,7 @@
   },
   {
     "name": "Meroë",
-    "description": "Meroë was an ancient city located in present-day Sudan, known for its historical significance as a center of the Kingdom of Kush.",
+    "description": "Meroë was a capital of the kingdom of Kush in present-day Sudan. Its location near the Nile supported regional trade and access to resources. Royal cemeteries nearby contain numerous steep-sided pyramids.",
     "lat": 16.9375,
     "long": 33.7492,
     "size": 3,
@@ -825,7 +825,7 @@
   },
   {
     "name": "Xi'an",
-    "description": "Xi'an is an ancient city in present-day China, known for its historical significance and as the starting point of the Silk Road.",
+    "description": "Xi'an, known as Chang'an for much of its history, served as a capital under several Chinese dynasties, including the Han and Tang. It was a major eastern hub of Silk Road networks. The nearby tomb of China's first Qin emperor is guarded by the famous terracotta army.",
     "lat": 34.3416,
     "long": 108.9398,
     "size": 3,
@@ -833,7 +833,7 @@
   },
   {
     "name": "Luoyang",
-    "description": "Luoyang is an ancient city in present-day China, known for its historical significance and as a major cultural center.",
+    "description": "Luoyang served as a capital under several Chinese dynasties, including the Eastern Han and Northern Wei. Its location on the central plains made it an important political and cultural center. The nearby Longmen Grottoes contain thousands of Buddhist carvings.",
     "lat": 34.6197,
     "long": 112.454,
     "size": 3,
@@ -841,7 +841,7 @@
   },
   {
     "name": "Argos",
-    "description": "Argos is an ancient city in present-day Greece, known for its historical significance and as a major center in Mycenaean civilization.",
+    "description": "Argos was an ancient Greek city-state in the Peloponnese that later came under Roman rule. It was an important regional center and a frequent rival of Sparta. In Greek epic tradition, the name Argives could refer to the Greeks who fought at Troy.",
     "lat": 37.6386,
     "long": 22.7258,
     "size": 2,
@@ -849,7 +849,7 @@
   },
   {
     "name": "Corinth",
-    "description": "Corinth is an ancient city in present-day Greece, known for its historical significance and as a major center in classical antiquity.",
+    "description": "Corinth was a powerful Greek city-state on the isthmus joining the Peloponnese to mainland Greece. Its harbors and position between two seas supported commerce. Rome destroyed the city in 146 BCE and later rebuilt it as a colony.",
     "lat": 37.9408,
     "long": 22.9322,
     "size": 2,
@@ -857,7 +857,7 @@
   },
   {
     "name": "Mycenae",
-    "description": "Mycenae is an ancient city in present-day Greece, known for its historical significance and as a major center in Mycenaean civilization.",
+    "description": "Mycenae was a fortified center of Bronze Age Greek rulers in the Peloponnese. Its palaces and tombs testify to the wealth of Mycenaean society. The monumental Lion Gate still marks an entrance to the citadel.",
     "lat": 37.7281,
     "long": 22.754,
     "size": 3,
@@ -865,7 +865,7 @@
   },
   {
     "name": "Ephesus",
-    "description": "Ephesus is an ancient city in present-day Turkey, known for its historical significance and as a major center in classical antiquity.",
+    "description": "Ephesus was an Ionian Greek city that later came under Persian and Roman rule. Its harbor helped make it a major commercial center in western Anatolia. The nearby Temple of Artemis was counted among the Seven Wonders of the Ancient World.",
     "lat": 37.9391,
     "long": 27.341,
     "size": 3,
@@ -873,7 +873,7 @@
   },
   {
     "name": "Smyrna",
-    "description": "Smyrna is an ancient city in present-day Turkey, known for its historical significance and as a major center in classical antiquity.",
+    "description": "Smyrna was an ancient Greek city on the Aegean coast that later came under Roman and other rule; its modern successor is İzmir. Its harbor and inland routes supported regional trade. The ancient city was rebuilt at a new site in the Hellenistic period.",
     "lat": 38.4237,
     "long": 27.1428,
     "size": 3,
@@ -881,7 +881,7 @@
   },
   {
     "name": "Naxos",
-    "description": "Naxos is an ancient city in present-day Greece, known for its historical significance and as a major center in classical antiquity.",
+    "description": "Naxos was a Greek city on the Aegean island of the same name and later came under Roman and other rule. Its island supported agriculture, marble quarrying, and maritime connections. The unfinished marble gateway called the Portara remains a landmark of an ancient temple of Apollo.",
     "lat": 37.105,
     "long": 25.376,
     "size": 2,
@@ -889,7 +889,7 @@
   },
   {
     "name": "Stageira",
-    "description": "Stageira is an ancient city in present-day Greece, known for its historical significance and as the birthplace of Aristotle.",
+    "description": "Stageira was a Greek city on the Chalcidice peninsula that came under Macedonian influence. Its coastal position linked it with communities around the northern Aegean. The philosopher Aristotle was born there, and ancient sources say Philip II rebuilt the city.",
     "lat": 40.6167,
     "long": 23.75,
     "size": 2,
@@ -897,7 +897,7 @@
   },
   {
     "name": "Ancona",
-    "description": "Ancona is an ancient city in present-day Italy, known for its historical significance and as a major port in the Adriatic Sea.",
+    "description": "Ancona was established by Greek settlers and later became a Roman port on Italy's Adriatic coast. Its harbor connected the peninsula with routes across the sea. A triumphal arch honors the emperor Trajan, who improved the port.",
     "lat": 43.6158,
     "long": 13.5189,
     "size": 2,
@@ -905,7 +905,7 @@
   },
   {
     "name": "Bibracte",
-    "description": "Bibracte is an ancient city in present-day France, known for its historical significance and as a major center in Gallic civilization.",
+    "description": "Bibracte was a fortified center of the Aedui, a Gallic people, before the Roman conquest. Its workshops and trade made it an important Iron Age settlement. Vercingetorix was chosen as leader of a Gallic coalition there in 52 BCE.",
     "lat": 46.9833,
     "long": 4.1167,
     "size": 2,
@@ -913,7 +913,7 @@
   },
   {
     "name": "Burdigala",
-    "description": "Burdigala is an ancient city in present-day France, known for its historical significance and as a major center in Gallic civilization.",
+    "description": "Burdigala, now Bordeaux, was a settlement of the Bituriges Vivisci that became a Roman city. Its position on the Garonne supported river and Atlantic trade. The poet Ausonius, who later tutored a Roman emperor, was born there.",
     "lat": 44.8378,
     "long": -0.5792,
     "size": 3,
@@ -921,7 +921,7 @@
   },
   {
     "name": "Corduba",
-    "description": "Corduba is an ancient city in present-day Spain, known for its historical significance and as a major center in Roman Hispania.",
+    "description": "Corduba, now Córdoba, was a Roman city and later became the capital of an Umayyad emirate and caliphate in al-Andalus. It prospered as a center of administration, trade, and learning. Its Great Mosque, later converted into a cathedral, reflects the city's layered history.",
     "lat": 37.8882,
     "long": -4.7794,
     "size": 3,
@@ -929,7 +929,7 @@
   },
   {
     "name": "Tarraco",
-    "description": "Tarraco is an ancient city in present-day Spain, known for its historical significance and as a major center in Roman Hispania.",
+    "description": "Tarraco, now Tarragona, was a Roman city and capital of the province of Hispania Tarraconensis. Its port and road connections supported imperial administration and trade. Augustus governed parts of the empire from the city during campaigns in Hispania.",
     "lat": 41.1167,
     "long": 1.25,
     "size": 3,
@@ -937,7 +937,7 @@
   },
   {
     "name": "Emerita Augusta",
-    "description": "Emerita Augusta is an ancient city in present-day Spain, known for its historical significance and as a major center in Roman Hispania.",
+    "description": "Emerita Augusta, now Mérida, was established as a Roman colony for veterans and became the capital of Lusitania. Its roads and bridge over the Guadiana connected the province. The city's Roman theater is still used for performances.",
     "lat": 38.9167,
     "long": -6.3333,
     "size": 2,
@@ -945,7 +945,7 @@
   },
   {
     "name": "Aleria",
-    "description": "Aleria is an ancient city in present-day Corsica, known for its historical significance and as a major center in Corsican history.",
+    "description": "Aleria on Corsica developed as the Greek settlement of Alalia and later came under Roman rule. Its eastern coastal position supported Mediterranean trade. A naval battle fought near Alalia involved Greek, Etruscan, and Carthaginian fleets.",
     "lat": 42.0333,
     "long": 9.3667,
     "size": 1,
@@ -953,7 +953,7 @@
   },
   {
     "name": "Beneventum",
-    "description": "Beneventum is an ancient city in present-day Italy, known for its historical significance and as a major center in Roman Campania.",
+    "description": "Beneventum, now Benevento, was a town of the Samnites before becoming a Roman colony. Its position on the Via Appia made it a crossroads in southern Italy. The nearby Roman victory over Pyrrhus helped end his campaign in Italy.",
     "lat": 41.1292,
     "long": 14.7828,
     "size": 2,
@@ -961,7 +961,7 @@
   },
   {
     "name": "Capua",
-    "description": "Capua is an ancient city in present-day Italy, known for its historical significance and as a major center in Roman Campania.",
+    "description": "Ancient Capua, near modern Santa Maria Capua Vetere, came under Roman rule after periods of local and Samnite control. Its fertile surroundings and roads made it a wealthy center of Campania. The gladiator Spartacus began his revolt after escaping from a training school there.",
     "lat": 41.0833,
     "long": 14.2333,
     "size": 2,
@@ -969,10 +969,18 @@
   },
   {
     "name": "Utica",
-    "description": "Utica is an ancient city in present-day Tunisia, known for its historical significance and as a major center in Phoenician and Roman North Africa.",
+    "description": "Utica was a Phoenician city in North Africa that later came under Carthaginian and Roman influence. Its position near the mouth of the Medjerda supported Mediterranean trade. Sediment carried by the river has since left the ancient harbor site inland.",
     "lat": 37.2833,
     "long": 9.8667,
     "size": 3,
     "founded": "9th century BCE"
+  },
+  {
+    "name": "Rusadir",
+    "description": "Rusadir was a Punic and later Roman town at the site of present-day Melilla on the North African coast. Under Rome it was part of the province of Mauretania Tingitana. Melilla is now administered by Spain and claimed by Morocco.",
+    "lat": 35.294,
+    "long": -2.933,
+    "size": 3,
+    "founded": "6th century BCE"
   }
 ]
