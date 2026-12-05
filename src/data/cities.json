@@ -1214,5 +1214,173 @@
     "long": 39.0,
     "size": 1,
     "founded": "Prehistoric period"
+  },
+  {
+    "name": "Nagoya",
+    "description": "Nagoya is a major city in Aichi Prefecture, Japan. It is known for its automotive industry, historical sites such as Nagoya Castle, and its role as a cultural and economic hub.",
+    "lat": 35.1815,
+    "long": 136.9066,
+    "size": 3,
+    "founded": "17th century"
+  },
+  {
+    "name": "Gifu",
+    "description": "Gifu is a city located in Gifu Prefecture, Japan. It is known for its historical sites, including Gifu Castle, and its role as a cultural and economic center in the region.",
+    "lat": 35.4233,
+    "long": 136.7606,
+    "size": 2,
+    "founded": "16th century"
+  },
+  {
+    "name": "Kaesong",
+    "description": "Kaesong is a city in North Korea, known for its historical significance as the capital of the Goryeo Dynasty and its well-preserved traditional architecture.",
+    "lat": 38.0391,
+    "long": 125.7625,
+    "size": 3,
+    "founded": "10th century"
+  },
+  {
+    "name": "Busan",
+    "description": "Busan is a large port city in South Korea, known for its beaches, mountains, and temples. It is the second-largest city in the country and a major economic and cultural hub.",
+    "lat": 35.1796,
+    "long": 129.0756,
+    "size": 2,
+    "founded": "15th century"
+  },
+  {
+    "name": "Izuhara",
+    "description": "Izuhara is a town located on Tsushima Island in Nagasaki Prefecture, Japan. It is known for its historical sites and scenic coastal views.",
+    "lat": 34.2333,
+    "long": 129.3,
+    "size": 1,
+    "founded": "16th century"
+  },
+  {
+    "name": "Hanyang",
+    "description": "Hanyang is the historical name for the city now known as Seoul, South Korea. It served as the capital during the Joseon Dynasty and is known for its rich cultural heritage.",
+    "lat": 37.5665,
+    "long": 126.978,
+    "size": 3,
+    "founded": "14th century"
+  },
+  {
+    "name": "Pyongyang",
+    "description": "Pyongyang is the capital and largest city of North Korea. It is known for its monumental architecture, historical sites, and role as the political and cultural center of the country.",
+    "lat": 39.0392,
+    "long": 125.7625,
+    "size": 3,
+    "founded": "3rd century BCE"
+  },
+  {
+    "name": "Nanjing",
+    "description": "Nanjing is a major city in eastern China, known for its historical significance as the capital of several Chinese dynasties and its cultural heritage.",
+    "lat": 32.0603,
+    "long": 118.7969,
+    "size": 3,
+    "founded": "3rd century"
+  },
+  {
+    "name": "Kaifeng",
+    "description": "Kaifeng is a city in Henan Province, China, known for its historical significance as a former capital of several Chinese dynasties and its cultural heritage.",
+    "lat": 34.797,
+    "long": 114.307,
+    "size": 3,
+    "founded": "7th century"
+  },
+  {
+    "name": "Hangzhou",
+    "description": "Hangzhou is the capital of Zhejiang Province in China, known for its historical and cultural heritage, including the famous West Lake.",
+    "lat": 30.2741,
+    "long": 120.1551,
+    "size": 3,
+    "founded": "7th century"
+  },
+  {
+    "name": "Suzhou",
+    "description": "Suzhou is a city in Jiangsu Province, China, known for its classical gardens, canals, and silk industry.",
+    "lat": 31.2989,
+    "long": 120.5853,
+    "size": 3,
+    "founded": "6th century"
+  },
+  {
+    "name": "Beijing",
+    "description": "Beijing is the capital of China, known for its historical landmarks such as the Forbidden City, Tiananmen Square, and the Great Wall nearby.",
+    "lat": 39.9042,
+    "long": 116.4074,
+    "size": 4,
+    "founded": "3rd century BCE"
+  },
+  {
+    "name": "Etzanoa",
+    "description": "Etzanoa was a historical settlement of the Wichita people located in present-day Kansas, USA. It was known for its large size and complex community structure.",
+    "lat": 37.0,
+    "long": -97.0,
+    "size": 2,
+    "founded": "15th century"
+  },
+  {
+    "name": "Hopewell",
+    "description": "Hopewell was a historical settlement of the Hopewell culture located in present-day Ohio, USA. It was known for its earthworks and mound-building practices, as well as for the Great Hopewell Road, an almost-perfectly straight ceremonial road connecting various Hopewell sites.",
+    "lat": 39.0,
+    "long": -83.0,
+    "size": 2,
+    "founded": "1st century BCE"
+  },
+  {
+    "name": "Aztalan",
+    "description": "Aztalan was a historical settlement of the Mississippian culture located in present-day Wisconsin, USA. It was known for its earthworks, mounds, and fortified structures.",
+    "lat": 43.0,
+    "long": -88.5,
+    "size": 2,
+    "founded": "10th century"
+  },
+  {
+    "name": "Onondaga",
+    "description": "Onondaga was a historical settlement of the Iroquois Confederacy located in present-day New York, USA. It was known for its central role in the political and cultural life of the Iroquois people.",
+    "lat": 43.0,
+    "long": -75.0,
+    "size": 3,
+    "founded": "12th century"
+  },
+  {
+    "name": "Werowocomoco",
+    "description": "Werowocomoco was a historical settlement of the Powhatan Confederacy located in present-day Virginia, USA. It was known as the political and ceremonial center of the Powhatan chiefdom.",
+    "lat": 37.6,
+    "long": -76.8,
+    "size": 2,
+    "founded": "13th century"
+  },
+  {
+    "name": "Mound Key",
+    "description": "Mound Key was a historical settlement of the Calusa people located in present-day Florida, USA. It was known for its shell mounds and as the political center of the Calusa chiefdom.",
+    "lat": 25.9,
+    "long": -81.5,
+    "size": 2,
+    "founded": "10th century"
+  },
+  {
+    "name": "Satsuma",
+    "description": "Satsuma was a historical settlement located in present-day Japan. It was known for its role in regional politics and trade.",
+    "lat": 31.6,
+    "long": 130.3,
+    "size": 3,
+    "founded": "7th century"
+  },
+  {
+    "name": "Shimoda",
+    "description": "Shimoda was a historical settlement located in present-day Japan. It was known for its role in regional politics and trade.",
+    "lat": 34.7,
+    "long": 138.9,
+    "size": 3,
+    "founded": "7th century"
+  },
+  {
+    "name": "Hakodate",
+    "description": "Hakodate was a historical settlement located in present-day Japan. It was known for its strategic location and trade.",
+    "lat": 41.8,
+    "long": 140.7,
+    "size": 3,
+    "founded": "7th century"
   }
 ]
